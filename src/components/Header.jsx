@@ -16,7 +16,7 @@ export function LangSwitch({ className = '' }) {
   const go = (l) => {
     if (l === lang) return;
     storeLang(l);
-    nav(loc.pathname.replace(/^\/(bn|tr)/, `/${l}`) + loc.search, { replace: false });
+    nav(loc.pathname.replace(/^\/(en|tr)/, `/${l}`) + loc.search, { replace: false });
   };
   const btn = (l, label) => (
     <button
@@ -31,7 +31,7 @@ export function LangSwitch({ className = '' }) {
   );
   return (
     <div role="group" aria-label={t('common.language')} className={`inline-flex items-center rounded-full bg-white/10 p-0.5 ring-1 ring-white/20 ${className}`}>
-      {btn('bn', 'বাংলা')}
+      {btn('en', 'English')}
       {btn('tr', 'Türkçe')}
     </div>
   );

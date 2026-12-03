@@ -1,10 +1,10 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
-import bn from './locales/bn.js';
+import en from './locales/en.js';
 import tr from './locales/tr.js';
 
-export const LANGS = ['bn', 'tr'];
-export const DEFAULT_LANG = 'bn';
+export const LANGS = ['en', 'tr'];
+export const DEFAULT_LANG = 'en';
 const KEY = 'bader-lang';
 
 export function getStoredLang() {
@@ -19,7 +19,7 @@ export function storeLang(l) {
 }
 
 i18n.use(initReactI18next).init({
-  resources: { bn: { translation: bn }, tr: { translation: tr } },
+  resources: { en: { translation: en }, tr: { translation: tr } },
   lng: getStoredLang(),
   fallbackLng: 'tr',
   interpolation: { escapeValue: false },

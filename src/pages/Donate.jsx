@@ -97,7 +97,7 @@ export default function CategoryPage() {
           <ol className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {t(`${k}.steps`).map((s, i) => (
               <li key={i} className="relative rounded-xl border border-sand-200 bg-white p-6">
-                <span className="font-display text-4xl font-bold text-gold-500">{new Intl.NumberFormat(document.documentElement.lang === 'bn' ? 'bn-BD' : 'tr-TR').format(i + 1)}</span>
+                <span className="font-display text-4xl font-bold text-gold-500">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
                 <h3 className="mt-2 font-bold text-pine-900">{s.t}</h3><p className="mt-1 text-sm text-ink-soft">{s.d}</p>
               </li>
             ))}

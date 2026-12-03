@@ -93,7 +93,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
   };
   const reset = () => { setStep(0); setDone(null); setDonor({ name: '', email: '', phone: '', note: '' }); setCard(TEST); setCustom(''); setErrors({}); setMethod('card'); };
 
-  const dateStr = useMemo(() => (done ? new Intl.DateTimeFormat(lang === 'bn' ? 'bn-BD' : 'tr-TR', { dateStyle: 'long' }).format(done.date) : ''), [done, lang]);
+  const dateStr = useMemo(() => (done ? new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'tr-TR', { dateStyle: 'long' }).format(done.date) : ''), [done, lang]);
   const cardDigits = card.number.replace(/\D/g, '').padEnd(16, '•').replace(/(.{4})/g, '$1 ').trim();
 
   return (

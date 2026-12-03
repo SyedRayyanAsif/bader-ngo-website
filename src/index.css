@@ -5,12 +5,6 @@
 @import "@fontsource/inter/700.css";
 @import "@fontsource/source-serif-4/600.css";
 @import "@fontsource/source-serif-4/700.css";
-@import "@fontsource/noto-sans-bengali/400.css";
-@import "@fontsource/noto-sans-bengali/500.css";
-@import "@fontsource/noto-sans-bengali/600.css";
-@import "@fontsource/noto-sans-bengali/700.css";
-@import "@fontsource/noto-serif-bengali/600.css";
-@import "@fontsource/noto-serif-bengali/700.css";
 
 @theme {
   --color-pine-950: #07302c;
@@ -29,13 +23,8 @@
   --color-ink: #1b2a28;
   --color-ink-soft: #4b5c59;
   --color-clay: #c4552d;
-  --font-sans: "Inter", "Noto Sans Bengali", system-ui, sans-serif;
-  --font-display: "Source Serif 4", "Noto Serif Bengali", Georgia, serif;
-}
-
-html[lang="bn"] {
-  --font-sans: "Noto Sans Bengali", "Inter", system-ui, sans-serif;
-  --font-display: "Noto Serif Bengali", "Source Serif 4", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Source Serif 4", Georgia, serif;
 }
 
 html { scroll-behavior: smooth; }
@@ -45,10 +34,7 @@ body {
   background: var(--color-sand-50);
   -webkit-font-smoothing: antialiased;
 }
-html[lang="bn"] body { line-height: 1.8; }
-html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3 { line-height: 1.45; }
 h1, h2, h3, .font-display { font-family: var(--font-display); letter-spacing: -0.01em; }
-html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3, html[lang="bn"] .font-display { letter-spacing: 0; }
 
 :focus-visible { outline: 3px solid var(--color-gold-500); outline-offset: 2px; }
 
@@ -72,7 +58,6 @@ html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3, html[lang="bn"] .fon
 .btn-outline:hover { background: var(--color-pine-800); color: white; }
 
 .eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--color-gold-700); }
-html[lang="bn"] .eyebrow { letter-spacing: .02em; text-transform: none; font-size: .9rem; }
 
 .reveal { animation: rise .7s ease both; }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
