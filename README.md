@@ -1,0 +1,34 @@
+# BADER NGO Website (design preview)
+
+Bengali (default) and Turkish website for BADER, built with React, Vite, Tailwind CSS, React Router and i18next.
+The donation flow is a DEMO only. No payment is processed and no card data is stored or sent anywhere.
+
+## Run locally
+    npm install
+    npm run dev          # development
+    npm run build        # production build into /dist
+
+## Publish on GitHub Pages
+1. Create a PUBLIC repository named `bader-ngo-website` (the name must match `base` in `vite.config.js`;
+   if you use another name, change `base` to `/<your-repo-name>/`).
+2. Push this project to the `main` branch.
+3. In the repository go to Settings > Pages and set Source to "GitHub Actions".
+4. The workflow in `.github/workflows/deploy.yml` builds and deploys on every push.
+   The site will be at https://<your-username>.github.io/bader-ngo-website/
+
+## Replace the placeholder artwork with real photos
+Every image slot shows original illustrated artwork until a photo is mapped.
+Put photos in `public/photos/` and map them in `src/data/photos.js`, for example:
+    'cat-water': 'photos/water-well.jpg'
+Slot names are listed at the top of that file. Set `LOGO_FILE` there for BADER's real logo.
+
+## Translations
+`src/locales/bn.js` (Bengali) and `src/locales/tr.js` (Turkish) have identical keys.
+Have a native Bengali speaker proofread bn.js before the client sees it.
+
+## Content that BADER must confirm
+- Preset donation amounts, Qurban/well/Quran prices and sponsorship terms (none are published on bader.org.tr)
+- Impact statistics (only founding years and verifiable facts are shown)
+- Categories not on BADER's current site: General, Zakat, Sadaqah, Food, Emergency, Education, Health (marked in the UI)
+- Vision text (paraphrased) and the board list
+- Bank accounts are copied from bader.org.tr; the account holder name there is "Birlikte Adil Yaşam ve Dayanışma Derneği"
