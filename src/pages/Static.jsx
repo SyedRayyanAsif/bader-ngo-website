@@ -22,10 +22,10 @@ export function About() {
       <section className="bg-white py-16">
         <div className="container-x">
           <SectionHeading title={t('about.historyTitle')} />
-          <ol className="relative space-y-8 border-s-2 border-gold-500/60 ps-8">
+          <ol className="relative space-y-8 border-s-2 border-crimson-500/60 ps-8">
             {t('about.history').map((h, i) => (
               <li key={i} className="relative">
-                <span className="absolute -start-[41px] top-1 h-4 w-4 rounded-full border-4 border-white bg-gold-500" aria-hidden="true" />
+                <span className="absolute -start-[41px] top-1 h-4 w-4 rounded-full border-4 border-white bg-crimson-500" aria-hidden="true" />
                 <p className="font-display text-xl font-bold text-pine-800">{h.year}</p>
                 <p className="mt-1 max-w-2xl text-ink-soft">{h.text}</p>
               </li>
@@ -45,7 +45,7 @@ export function About() {
         </div>
       </section>
       <section className="bg-pine-900 py-14 text-center text-white">
-        <div className="container-x"><h2 className="mb-6 text-2xl font-bold md:text-3xl">{t('about.ctaTitle')}</h2><Link to={lp('/donate')} className="btn btn-gold">{t('common.donateNow')}</Link></div>
+        <div className="container-x"><h2 className="mb-6 text-2xl font-bold md:text-3xl">{t('about.ctaTitle')}</h2><Link to={lp('/donate')} className="btn btn-red">{t('common.donateNow')}</Link></div>
       </section>
     </>
   );
@@ -86,7 +86,7 @@ export function Mission() {
           <ol className="space-y-6">
             {t('mission.items').map((it, i) => (
               <li key={i} className="flex gap-5 rounded-xl border border-sand-200 bg-white p-6 md:p-8">
-                <span className="font-display text-5xl font-bold leading-none text-gold-500">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
+                <span className="font-display text-5xl font-bold leading-none text-azure-700">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
                 <p className="text-lg text-pine-900 md:text-xl">{it}</p>
               </li>
             ))}
@@ -114,7 +114,7 @@ export function Board() {
             {members.map((m) => (
               <li key={m.name} className="overflow-hidden rounded-xl border border-sand-200 bg-white text-center card-lift">
                 <div className="grid aspect-[4/3] place-items-center bg-gradient-to-br from-pine-100 to-sand-100"><span className="grid h-24 w-24 place-items-center rounded-full bg-pine-800 text-white"><UserRound className="h-12 w-12" aria-hidden="true" /></span></div>
-                <div className="p-6"><h2 className="text-xl font-bold text-pine-900" lang="tr">{m.name}</h2><p className="mt-1 font-medium text-gold-700">{t(`board.roles.${m.role}`)}</p></div>
+                <div className="p-6"><h2 className="text-xl font-bold text-pine-900" lang="tr">{m.name}</h2><p className="mt-1 font-medium text-crimson-700">{t(`board.roles.${m.role}`)}</p></div>
               </li>
             ))}
           </ul>

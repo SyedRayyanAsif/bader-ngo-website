@@ -67,9 +67,9 @@ export function Videos() {
                 <div className="relative aspect-video overflow-hidden zoom-img">
                   <Img slot={`video-${i + 1}`} scene={scenes[i]} seed={i + 6} alt="" />
                   <span className="absolute inset-0 bg-pine-950/40" />
-                  <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-full bg-gold-500 text-pine-950 transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
+                  <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-full bg-crimson-500 text-white transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
                 </div>
-                <div className="p-5"><p className="text-xs font-semibold uppercase tracking-wider text-gold-700">{t('videos.demo')}</p><h2 className="mt-1 text-lg font-bold text-pine-900">{v}</h2></div>
+                <div className="p-5"><p className="text-xs font-semibold uppercase tracking-wider text-crimson-700">{t('videos.demo')}</p><h2 className="mt-1 text-lg font-bold text-pine-900">{v}</h2></div>
               </button>
             ))}
           </div>

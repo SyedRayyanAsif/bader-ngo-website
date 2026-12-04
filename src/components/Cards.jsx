@@ -14,10 +14,10 @@ export function CategoryTile({ cat, seed = 0, tall = false }) {
       <div className="absolute inset-0 -z-10 zoom-img"><Img slot={`cat-${cat.key}`} scene={cat.scene} seed={seed} alt="" /></div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-pine-950 via-pine-950/70 via-45% to-pine-950/0" />
       <div className="flex h-full flex-col justify-end p-5 text-white">
-        <span className="mb-3 grid h-10 w-10 place-items-center rounded-lg bg-gold-500 text-pine-950"><CatIcon name={cat.icon} /></span>
+        <span className="mb-3 grid h-10 w-10 place-items-center rounded-lg bg-crimson-500 text-white"><CatIcon name={cat.icon} /></span>
         <h3 className="text-xl font-bold md:text-2xl">{t(`cats.${cat.key}.name`)}</h3>
         <p className="mt-1 text-sm text-white/80">{t(`cats.${cat.key}.short`)}</p>
-        <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-gold-500">{t('common.donate')}<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180" aria-hidden="true" /></span>
+        <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-crimson-300">{t('common.donate')}<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180" aria-hidden="true" /></span>
       </div>
     </Link>
   );
@@ -31,7 +31,7 @@ export function ProjectCard({ cat, seed = 0, preview = false }) {
     <Link to={lp(`/donate/${cat.slug}`)} className="group flex flex-col overflow-hidden rounded-xl border border-sand-200 bg-white card-lift">
       <div className="relative aspect-[16/10] overflow-hidden zoom-img">
         <Img slot={`cat-${cat.key}`} scene={cat.scene} seed={seed} alt="" />
-        {preview && <span className="absolute start-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold text-gold-700">{t('demo.pendingTitle')}</span>}
+        {preview && <span className="absolute start-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold text-crimson-700">{t('demo.pendingTitle')}</span>}
       </div>
       <div className="flex flex-1 flex-col p-5">
         <div className="mb-2 flex items-center gap-2 text-pine-700"><CatIcon name={cat.icon} className="h-5 w-5" /><span className="eyebrow !text-pine-700">{t(`cats.${cat.key}.short`)}</span></div>
@@ -51,7 +51,7 @@ export function NewsCard({ item, featured = false }) {
     <a href={item.url} target="_blank" rel="noopener noreferrer" className={`group flex flex-col overflow-hidden rounded-xl border border-sand-200 bg-white card-lift ${featured ? 'md:col-span-2 md:flex-row' : ''}`}>
       <div className={`relative overflow-hidden zoom-img ${featured ? 'aspect-[16/10] md:w-1/2' : 'aspect-[16/10]'}`}>
         <Img slot={`news-${item.id}`} scene={item.scene} seed={item.id.length} alt="" />
-        <span className="absolute start-3 top-3 rounded-full bg-pine-900 px-3 py-1 text-xs font-semibold text-white">{t(`newsPage.types.${item.type}`)}</span>
+        <span className="absolute start-3 top-3 rounded-full bg-azure-700 px-3 py-1 text-xs font-semibold text-white">{t(`newsPage.types.${item.type}`)}</span>
       </div>
       <div className={`flex flex-1 flex-col p-5 ${featured ? 'md:justify-center md:p-8' : ''}`}>
         <p className="flex items-center gap-1.5 text-sm text-ink-soft"><Calendar className="h-4 w-4" aria-hidden="true" />{fmtDate(item.date, item.precision, months, lang)}</p>
@@ -71,7 +71,7 @@ export function CampaignBanner({ eyebrow, title, text, scene, slot, to, seed = 0
       <div className={`absolute inset-0 -z-10 bg-gradient-to-t from-pine-950/95 via-pine-950/70 to-pine-950/30 ${flip ? 'md:bg-gradient-to-l' : 'md:bg-gradient-to-r'} md:from-pine-950/90 md:via-pine-950/60 md:to-transparent`} />
       <div className={`container-x flex min-h-[380px] items-center py-14 ${flip ? 'justify-end' : ''}`}>
         <div className={`max-w-xl ${flip ? 'md:text-end' : ''}`}>
-          <p className="eyebrow mb-3 !text-gold-500">{eyebrow}</p>
+          <p className="eyebrow mb-3 !text-crimson-300">{eyebrow}</p>
           <h2 className="text-3xl font-bold text-white md:text-5xl">{title}</h2>
           <p className="mt-4 text-lg text-white/85">{text}</p>
           <div className={`mt-7 flex flex-wrap gap-3 ${flip ? 'md:justify-end' : ''}`}>{to}</div>

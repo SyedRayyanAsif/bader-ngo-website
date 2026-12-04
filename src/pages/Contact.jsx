@@ -37,8 +37,8 @@ export function Contact() {
             <ul className="space-y-5">
               {rows.map(([I, k, v], i) => (
                 <li key={i} className="flex gap-4 rounded-xl border border-sand-200 bg-white p-5">
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-pine-800 text-gold-500"><I className="h-5 w-5" aria-hidden="true" /></span>
-                  <div><p className="text-sm font-semibold uppercase tracking-wider text-gold-700">{k}</p><p className="mt-0.5 font-medium text-pine-900">{v}</p></div>
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-pine-800 text-crimson-300"><I className="h-5 w-5" aria-hidden="true" /></span>
+                  <div><p className="text-sm font-semibold uppercase tracking-wider text-crimson-700">{k}</p><p className="mt-0.5 font-medium text-pine-900">{v}</p></div>
                 </li>
               ))}
             </ul>
@@ -55,7 +55,7 @@ export function Contact() {
               <div><label htmlFor="c-email" className="mb-1.5 block text-sm font-semibold">{t('contact.email')}</label><input id="c-email" type="email" className={input} value={f.email} aria-invalid={!!err.email} aria-describedby={err.email ? 'c-email-err' : undefined} onChange={(e) => setF({ ...f, email: e.target.value })} /><E id="email" /></div>
               <div><label htmlFor="c-subject" className="mb-1.5 block text-sm font-semibold">{t('contact.subject')}</label><input id="c-subject" className={input} value={f.subject} onChange={(e) => setF({ ...f, subject: e.target.value })} /></div>
               <div><label htmlFor="c-message" className="mb-1.5 block text-sm font-semibold">{t('contact.message')}</label><textarea id="c-message" rows={5} className={input} value={f.message} aria-invalid={!!err.message} aria-describedby={err.message ? 'c-message-err' : undefined} onChange={(e) => setF({ ...f, message: e.target.value })} /><E id="message" /></div>
-              <button type="submit" className="btn btn-gold">{t('contact.submit')}</button>
+              <button type="submit" className="btn btn-red">{t('contact.submit')}</button>
             </div>
           </form>
         </div>
@@ -86,7 +86,7 @@ export function Bank() {
               <article key={i} className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <h2 className="text-xl font-bold text-pine-900">{a.bank}</h2>
-                  {a.orphan && <span className="rounded-full bg-gold-500/20 px-3 py-1 text-sm font-semibold text-gold-700">{t('bank.onlyOrphans')}</span>}
+                  {a.orphan && <span className="rounded-full bg-crimson-500/20 px-3 py-1 text-sm font-semibold text-crimson-700">{t('bank.onlyOrphans')}</span>}
                 </div>
                 <dl className="mt-5 space-y-4">
                   <div><dt className="text-sm text-ink-soft">{t('bank.holder')}</dt><dd lang="tr" className="font-semibold">{a.holder}</dd></div>
@@ -100,7 +100,7 @@ export function Bank() {
               </article>
             ))}
           </div>
-          <p className="mt-6 rounded-lg bg-gold-500/15 p-4 text-sm">{t('bank.note')}</p>
+          <p className="mt-6 rounded-lg bg-crimson-500/15 p-4 text-sm">{t('bank.note')}</p>
         </div>
       </section>
     </>

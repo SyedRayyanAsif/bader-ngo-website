@@ -194,7 +194,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
 
               {CARD_METHODS.includes(method) && (
                 <div className="space-y-4">
-                  <p className="flex items-start gap-2 rounded-lg bg-gold-500/15 p-3 text-sm"><Lock className="mt-0.5 h-4 w-4 shrink-0 text-gold-700" aria-hidden="true" />{t('wizard.testNote')}</p>
+                  <p className="flex items-start gap-2 rounded-lg bg-crimson-500/15 p-3 text-sm"><Lock className="mt-0.5 h-4 w-4 shrink-0 text-crimson-700" aria-hidden="true" />{t('wizard.testNote')}</p>
                   <Field id="w-cnum" label={t('wizard.cardNumber')} error={errors.number}>
                     <input id="w-cnum" inputMode="numeric" autoComplete="off" className={input} value={card.number} aria-invalid={!!errors.number} aria-describedby={errors.number ? 'w-cnum-err' : undefined} onChange={(e) => setCard({ ...card, number: e.target.value.replace(/[^\d ]/g, '').slice(0, 19) })} />
                   </Field>
@@ -217,9 +217,9 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
 
             <aside className="space-y-4" aria-label={t('wizard.summary')}>
               <div dir="ltr" className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-pine-800 to-pine-950 p-5 text-white shadow-lg">
-                <span className="absolute -end-8 -top-8 h-32 w-32 rounded-full bg-gold-500/20" aria-hidden="true" />
+                <span className="absolute -end-8 -top-8 h-32 w-32 rounded-full bg-crimson-500/20" aria-hidden="true" />
                 <div className="mb-8 flex items-center justify-between">
-                  <span className="h-8 w-11 rounded bg-gradient-to-br from-gold-500 to-gold-700" aria-hidden="true" />
+                  <span className="h-8 w-11 rounded bg-gradient-to-br from-crimson-500 to-crimson-700" aria-hidden="true" />
                   <span className="rounded bg-white/15 px-2 py-0.5 text-[10px] font-bold tracking-widest">TEST</span>
                 </div>
                 <p className="font-mono text-lg tracking-wider">{cardDigits}</p>
@@ -271,8 +271,8 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
             <div className="text-sm"><span className="text-ink-soft">{t('wizard.total')}: </span><strong className="text-lg text-pine-900">{Number.isFinite(finalAmount) ? money(finalAmount, lang) : '-'}</strong></div>
             <div className="flex gap-3">
               {step > 0 && <button type="button" className="btn btn-outline" onClick={back}><ArrowLeft className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />{t('wizard.back')}</button>}
-              {step < 2 && <button type="button" className="btn btn-gold" onClick={next}>{t('wizard.next')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></button>}
-              {step === 2 && <button type="button" className="btn btn-gold" onClick={pay}><Lock className="h-4 w-4" aria-hidden="true" />{t('wizard.pay')}</button>}
+              {step < 2 && <button type="button" className="btn btn-red" onClick={next}>{t('wizard.next')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></button>}
+              {step === 2 && <button type="button" className="btn btn-red" onClick={pay}><Lock className="h-4 w-4" aria-hidden="true" />{t('wizard.pay')}</button>}
             </div>
           </div>
         )}

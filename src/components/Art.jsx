@@ -4,11 +4,11 @@ import { useId } from 'react';
    Each scene is drawn on an 800x500 canvas and cropped with "slice" so it fills any ratio. */
 
 const THEMES = {
-  dawn:  { sky: ['#cde6dd', '#f7e8c4'], sun: '#f2c262', far: '#a6cfc3', mid: '#63a898', near: '#1f7d70', deep: '#0f4c45', warm: '#e9b44c', clay: '#c4552d', light: '#fbf8f2' },
-  sky:   { sky: ['#b9daf0', '#eef7f6'], sun: '#fbe08a', far: '#a8d3cc', mid: '#6bb3a1', near: '#2c8a77', deep: '#0f4c45', warm: '#e9b44c', clay: '#c4552d', light: '#fbf8f2' },
-  sand:  { sky: ['#f6dfb2', '#fcf3df'], sun: '#f0b94d', far: '#e2c79a', mid: '#cfa66c', near: '#a97d45', deep: '#5a3f1f', warm: '#e9b44c', clay: '#c4552d', light: '#fbf8f2' },
-  night: { sky: ['#0a2530', '#1c5560'], sun: '#f6e3a1', far: '#1f5560', mid: '#16424c', near: '#0d2f38', deep: '#071d25', warm: '#e9b44c', clay: '#e08a5b', light: '#fbf8f2', stars: true },
-  warm:  { sky: ['#f4cfb2', '#fcefe0'], sun: '#f0a24d', far: '#e6b690', mid: '#cf9068', near: '#9c5f3c', deep: '#4d2a17', warm: '#e9b44c', clay: '#c4552d', light: '#fbf8f2' },
+  dawn:  { sky: ['#d6efdc', '#f7e8c4'], sun: '#f2c262', far: '#b9dcc3', mid: '#5fae78', near: '#2c7c37', deep: '#156133', warm: '#e9b44c', clay: '#d4202f', light: '#fbf8f2' },
+  sky:   { sky: ['#b9daf0', '#eef7f6'], sun: '#fbe08a', far: '#b9dcc3', mid: '#5fae78', near: '#2f8a45', deep: '#156133', warm: '#e9b44c', clay: '#d4202f', light: '#fbf8f2' },
+  sand:  { sky: ['#f6dfb2', '#fcf3df'], sun: '#f0b94d', far: '#e2c79a', mid: '#cfa66c', near: '#a97d45', deep: '#5a3f1f', warm: '#e9b44c', clay: '#d4202f', light: '#fbf8f2' },
+  night: { sky: ['#06240f', '#1c5a34'], sun: '#f6e3a1', far: '#1d5a35', mid: '#154528', near: '#0d3320', deep: '#06240f', warm: '#e9b44c', clay: '#ff5d6c', light: '#fbf8f2', stars: true },
+  warm:  { sky: ['#f4cfb2', '#fcefe0'], sun: '#f0a24d', far: '#e6b690', mid: '#cf9068', near: '#9c5f3c', deep: '#4d2a17', warm: '#e9b44c', clay: '#d4202f', light: '#fbf8f2' },
 };
 
 const SCENE_THEME = {
@@ -135,10 +135,10 @@ const SCENES = {
         <rect x="-70" y="-110" width="140" height="110" fill="#efe6d2" />
         <path d="M-84 -110 L0 -170 L84 -110Z" fill={c.clay} />
         <rect x="-16" y="-62" width="32" height="62" rx="3" fill={c.deep} />
-        <rect x="-56" y="-88" width="26" height="26" rx="2" fill={c.sky ? c.sky[0] : '#cde6dd'} />
-        <rect x="30" y="-88" width="26" height="26" rx="2" fill="#cde6dd" />
+        <rect x="-56" y="-88" width="26" height="26" rx="2" fill={c.sky ? c.sky[0] : '#d6efdc'} />
+        <rect x="30" y="-88" width="26" height="26" rx="2" fill="#d6efdc" />
       </g>
-      <Kid x={230} h={108} body="#3f8fb0" skin={SKIN[0]} />
+      <Kid x={230} h={108} body="#2a63b0" skin={SKIN[0]} />
       <Kid x={320} h={130} body={c.clay} skin={SKIN[1]} girl />
       <Kid x={410} h={98} body={c.warm} skin={SKIN[2]} />
       <path d="M255 360 L295 358 M345 360 L385 362" stroke={SKIN[0]} strokeWidth="7" strokeLinecap="round" />
@@ -275,7 +275,7 @@ const SCENES = {
         <rect x="-40" y="-78" width="80" height="14" rx="2" fill={c.clay} /><rect x="-36" y="-64" width="72" height="14" rx="2" fill={c.warm} />
       </g>
       <Kid x={560} h={118} body={c.warm} skin={SKIN[1]} girl />
-      <Kid x={650} h={104} body="#3f8fb0" skin={SKIN[0]} />
+      <Kid x={650} h={104} body="#2a63b0" skin={SKIN[0]} />
     </g>
   ),
   health: (c) => (
@@ -299,7 +299,7 @@ const SCENES = {
   globe: (c) => (
     <g>
       <g transform="translate(400 235)">
-        <circle r="140" fill="#3f8fb0" />
+        <circle r="140" fill="#2a63b0" />
         <g fill={c.near}>
           <path d="M-96 -52c20-34 60-44 90-32c14 6 6 28 -10 32c-18 4 -20 24 -40 28c-22 4 -50 -8 -40 -28z" />
           <path d="M30 -10c28-8 60 4 70 30c8 24 -8 52 -30 62c-22 10 -34 -14 -34 -34c0 -22 -20 -30 -6 -58z" />
@@ -395,7 +395,7 @@ const SCENES = {
       </g>
       <Kid x={400} h={122} body={c.warm} skin={SKIN[1]} girl />
       <Kid x={470} h={104} body={c.clay} skin={SKIN[0]} />
-      <Kid x={335} h={108} body="#3f8fb0" skin={SKIN[2]} />
+      <Kid x={335} h={108} body="#2a63b0" skin={SKIN[2]} />
     </g>
   ),
 };

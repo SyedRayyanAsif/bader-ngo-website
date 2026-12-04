@@ -1,7 +1,7 @@
 import { LOGO_FILE } from '../data/photos';
 
 export function LogoMark({ className = 'h-10 w-10' }) {
-  if (LOGO_FILE) return <img src={`${import.meta.env.BASE_URL}${LOGO_FILE}`} alt="" className={className} />;
+  if (LOGO_FILE) return <img src={`${import.meta.env.BASE_URL}${LOGO_FILE}`} alt="" className={`${className} rounded-full bg-white object-contain`} />;
   return (
     <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
       <rect width="64" height="64" rx="14" fill="#0f4c45" />

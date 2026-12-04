@@ -7,4 +7,4 @@
 export const PHOTOS = {};
 
 // Replace with BADER's real logo file (placed in /public/) when available, e.g. 'bader-logo.png'.
-export const LOGO_FILE = null;
+export const LOGO_FILE = 'logo.png';

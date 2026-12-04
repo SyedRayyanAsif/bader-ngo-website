@@ -24,7 +24,7 @@ export function LangSwitch({ className = '' }) {
       lang={l}
       onClick={() => go(l)}
       aria-pressed={lang === l}
-      className={`rounded-full px-3 py-1 text-sm font-semibold transition-colors ${lang === l ? 'bg-gold-500 text-pine-950' : 'text-white/85 hover:text-white'}`}
+      className={`rounded-full px-3 py-1 text-sm font-semibold transition-colors ${lang === l ? 'bg-crimson-500 text-white' : 'text-white/85 hover:text-white'}`}
     >
       {label}
     </button>
@@ -106,14 +106,14 @@ export default function Header() {
             <a href="tel:+905399441387" className="flex items-center gap-1.5 hover:text-white"><Phone className="h-3.5 w-3.5" aria-hidden="true" />+90 539 944 13 87</a>
             <a href="mailto:info@bader.org.tr" className="flex items-center gap-1.5 hover:text-white"><Mail className="h-3.5 w-3.5" aria-hidden="true" />info@bader.org.tr</a>
           </div>
-          <p className="hidden truncate text-xs text-gold-500 sm:block md:text-[13px]">{t('org.tagline')}</p>
+          <p className="hidden truncate text-xs text-crimson-300 sm:block md:text-[13px]">{t('org.tagline')}</p>
           <LangSwitch />
         </div>
       </div>
 
       <div className="container-x flex items-center justify-between py-3">
         <Link to={lp('')} className="flex items-center gap-3" aria-label="BADER">
-          <LogoMark className="h-11 w-11" />
+          <LogoMark className="h-14 w-14" />
           <span className="leading-tight">
             <span className="block font-display text-2xl font-bold tracking-wide text-pine-900">BADER</span>
             <span className="hidden text-[11px] font-medium uppercase tracking-wider text-ink-soft sm:block">Bangladesh · Arakan</span>
@@ -132,7 +132,7 @@ export default function Header() {
           </Dropdown>
           <NavLink to={lp('/activities')} className={link}>{t('nav.activities')}</NavLink>
           <Dropdown id="donate" label={t('nav.donate')} open={open} setOpen={setOpen} panelClass="w-[640px]">
-            <p className="px-3 pb-2 pt-1 text-xs font-bold uppercase tracking-wider text-gold-700">{t('nav.allCategories')}</p>
+            <p className="px-3 pb-2 pt-1 text-xs font-bold uppercase tracking-wider text-crimson-700">{t('nav.allCategories')}</p>
             <div className="grid grid-cols-2 gap-x-2">
               {CATEGORIES.map((c) => (
                 <Link key={c.key} to={lp(`/donate/${c.slug}`)} className="flex items-center gap-3 rounded-md px-3 py-2 text-sm hover:bg-pine-50">
@@ -155,7 +155,7 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link to={lp('/donate')} className="btn btn-gold !px-4 !py-2.5 text-sm md:text-base"><Heart className="h-4 w-4" aria-hidden="true" />{t('common.donate')}</Link>
+          <Link to={lp('/donate')} className="btn btn-red !px-4 !py-2.5 text-sm md:text-base"><Heart className="h-4 w-4" aria-hidden="true" />{t('common.donate')}</Link>
           <button type="button" className="grid h-11 w-11 place-items-center rounded-md text-pine-900 hover:bg-pine-50 lg:hidden" aria-expanded={mobile} aria-controls="mobile-nav" aria-label={mobile ? t('common.closeMenu') : t('common.openMenu')} onClick={() => setMobile((v) => !v)}>
             {mobile ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>

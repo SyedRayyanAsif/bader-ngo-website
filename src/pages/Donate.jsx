@@ -82,7 +82,7 @@ export default function CategoryPage() {
           <div className="grid gap-5 md:grid-cols-3">
             {t(`${k}.items`).map((it, i) => (
               <article key={i} className="rounded-xl border border-sand-200 bg-sand-50 p-6 card-lift">
-                <span className="mb-4 grid h-11 w-11 place-items-center rounded-lg bg-pine-800 text-gold-500"><CatIcon name={cat.icon} className="h-5 w-5" /></span>
+                <span className="mb-4 grid h-11 w-11 place-items-center rounded-lg bg-pine-800 text-crimson-300"><CatIcon name={cat.icon} className="h-5 w-5" /></span>
                 <h3 className="mb-2 text-lg font-bold text-pine-900">{it.t}</h3><p className="text-ink-soft">{it.d}</p>
               </article>
             ))}
@@ -97,7 +97,7 @@ export default function CategoryPage() {
           <ol className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {t(`${k}.steps`).map((s, i) => (
               <li key={i} className="relative rounded-xl border border-sand-200 bg-white p-6">
-                <span className="font-display text-4xl font-bold text-gold-500">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
+                <span className="font-display text-4xl font-bold text-azure-700">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
                 <h3 className="mt-2 font-bold text-pine-900">{s.t}</h3><p className="mt-1 text-sm text-ink-soft">{s.d}</p>
               </li>
             ))}
@@ -135,7 +135,7 @@ export default function CategoryPage() {
     <>
       <PageHero tall title={t(`${k}.name`)} lead={t(`${k}.tagline`)} scene={cat.scene} seed={idx} slot={`cat-${cat.key}`}
         crumbs={[{ label: t('nav.donate'), to: lp('/donate') }, { label: t(`${k}.name`) }]}>
-        <a href="#donate" className="btn btn-gold">{t('common.donateNow')}</a>
+        <a href="#donate" className="btn btn-red">{t('common.donateNow')}</a>
       </PageHero>
       {cat.blocks.map((b) => blocks[b]())}
       <section className="bg-white py-16">

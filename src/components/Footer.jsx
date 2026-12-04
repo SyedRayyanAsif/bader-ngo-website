@@ -8,17 +8,17 @@ import { LogoMark } from './Logo';
 export default function Footer() {
   const { t } = useTranslation();
   const lp = useLp();
-  const li = 'text-white/75 transition-colors hover:text-gold-500';
+  const li = 'text-white/75 transition-colors hover:text-crimson-300';
   return (
     <footer className="bg-pine-950 text-white">
       <div className="container-x grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div>
           <Link to={lp('')} className="mb-4 flex items-center gap-3">
-            <LogoMark className="h-12 w-12" />
+            <LogoMark className="h-16 w-16" />
             <span className="font-display text-2xl font-bold tracking-wide">BADER</span>
           </Link>
           <p className="text-sm text-white/75">{t('footer.about')}</p>
-          <p className="mt-3 text-sm font-medium text-gold-500">{t('org.tagline')}</p>
+          <p className="mt-3 text-sm font-medium text-crimson-300">{t('org.tagline')}</p>
         </div>
 
         <div>
@@ -43,17 +43,17 @@ export default function Footer() {
             {CATEGORIES.map((c) => (
               <li key={c.key}><Link className={li} to={lp(`/donate/${c.slug}`)}>{t(`cats.${c.key}.name`)}</Link></li>
             ))}
-            <li><Link className={`${li} font-semibold !text-gold-500`} to={lp('/bank-accounts')}>{t('nav.bank')}</Link></li>
+            <li><Link className={`${li} font-semibold !text-crimson-300`} to={lp('/bank-accounts')}>{t('nav.bank')}</Link></li>
           </ul>
         </div>
 
         <div>
           <h2 className="mb-4 text-lg font-bold">{t('footer.contact')}</h2>
           <ul className="space-y-3 text-sm text-white/75">
-            <li className="flex gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold-500" aria-hidden="true" />{t('contact.addressValue')}</li>
-            <li className="flex gap-3"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold-500" aria-hidden="true" /><a href="tel:+905399441387" className="hover:text-gold-500">+90 539 944 13 87</a></li>
-            <li className="flex gap-3"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-gold-500" aria-hidden="true" /><a href="mailto:info@bader.org.tr" className="hover:text-gold-500">info@bader.org.tr</a></li>
-            <li className="flex gap-3"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-gold-500" aria-hidden="true" />{t('contact.hoursValue')}</li>
+            <li className="flex gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" />{t('contact.addressValue')}</li>
+            <li className="flex gap-3"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" /><a href="tel:+905399441387" className="hover:text-crimson-300">+90 539 944 13 87</a></li>
+            <li className="flex gap-3"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" /><a href="mailto:info@bader.org.tr" className="hover:text-crimson-300">info@bader.org.tr</a></li>
+            <li className="flex gap-3"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" />{t('contact.hoursValue')}</li>
           </ul>
         </div>
       </div>
