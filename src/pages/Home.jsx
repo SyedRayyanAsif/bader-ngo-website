@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowRight, Quote, Play } from 'lucide-react';
@@ -9,44 +8,8 @@ import Img from '../components/Img';
 import SectionHeading from '../components/SectionHeading';
 import { CampaignBanner, CategoryTile, NewsCard } from '../components/Cards';
 import Gallery from '../components/Gallery';
-
-function Hero() {
-  const { t } = useTranslation();
-  const lp = useLp();
-  const slides = t('home.heroSlides');
-  const [i, setI] = useState(0);
-  useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
-    const id = setInterval(() => setI((v) => (v + 1) % slides.length), 6500);
-    return () => clearInterval(id);
-  }, [slides.length]);
-  return (
-    <section className="relative isolate overflow-hidden bg-pine-950">
-      {slides.map((s, k) => (
-        <div key={k} className={`absolute inset-0 -z-10 transition-opacity duration-1000 ${k === i ? 'opacity-100' : 'opacity-0'}`} aria-hidden="true">
-          <Img slot={k === 0 ? 'hero' : `hero-${k + 1}`} scene={s.scene} seed={k} alt="" />
-        </div>
-      ))}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-pine-950/95 via-pine-950/75 to-pine-950/40 md:bg-gradient-to-r md:from-pine-950/92 md:via-pine-950/70 md:to-pine-950/15" />
-      <div className="container-x flex min-h-[560px] flex-col justify-center py-16 md:min-h-[680px]">
-        <p className="eyebrow reveal mb-4 !text-crimson-300">{t('home.heroEyebrow')}</p>
-        <h1 className="reveal max-w-3xl text-4xl font-bold text-white md:text-6xl" style={{ animationDelay: '.08s' }}>{t('home.heroTitle')}</h1>
-        <p className="reveal mt-6 max-w-2xl text-lg text-white/85" style={{ animationDelay: '.16s' }}>{t('home.heroText')}</p>
-        <div className="reveal mt-8 flex flex-wrap gap-3" style={{ animationDelay: '.24s' }}>
-          <Link to={lp('/donate')} className="btn btn-red !px-7 !py-3.5 text-lg">{t('common.donateNow')}</Link>
-          <Link to={lp('/activities')} className="btn btn-ghost !px-7 !py-3.5 text-lg">{t('home.heroSecondary')}</Link>
-        </div>
-        <div className="mt-12 flex flex-wrap items-center gap-3">
-          {slides.map((s, k) => (
-            <button key={k} type="button" onClick={() => setI(k)} aria-pressed={k === i} className={`rounded-full border px-4 py-2 text-sm font-medium backdrop-blur transition-colors ${k === i ? 'border-crimson-500 bg-crimson-500 text-white' : 'border-white/40 bg-white/10 text-white hover:bg-white/20'}`}>
-              {s.kicker}
-            </button>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
+import HeroSlideshow from '../components/HeroSlideshow';
+import ContactInfo from '../components/ContactInfo';
 
 export default function Home() {
   const { t } = useTranslation();
@@ -56,7 +19,7 @@ export default function Home() {
   const water = byKey('water');
   return (
     <>
-      <Hero />
+      <HeroSlideshow />
 
       <section className="py-20">
         <div className="container-x">
@@ -194,7 +157,7 @@ export default function Home() {
             <SectionHeading eyebrow={t('home.galleryEyebrow')} title={t('home.galleryTitle')} />
             <Link to={lp('/gallery')} className="mb-10 inline-flex items-center gap-1.5 font-semibold text-pine-800 hover:underline">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
           </div>
-          <Gallery count={8} />
+          <Gallery />
         </div>
       </section>
 
@@ -218,9 +181,12 @@ export default function Home() {
       </section>
 
       <section className="relative isolate overflow-hidden bg-pine-800 py-16 text-white">
-        <div className="container-x flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-          <div className="max-w-xl"><h2 className="text-2xl font-bold md:text-3xl">{t('home.ctaTitle')}</h2><p className="mt-2 text-white/80">{t('home.ctaText')}</p></div>
-          <div className="flex flex-wrap gap-3"><Link to={lp('/contact')} className="btn btn-red">{t('home.ctaButton')}</Link><Link to={lp('/bank-accounts')} className="btn btn-ghost">{t('home.ctaBank')}</Link></div>
+        <div className="container-x grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <h2 className="text-2xl font-bold md:text-3xl">{t('home.ctaTitle')}</h2><p className="mt-2 max-w-xl text-white/80">{t('home.ctaText')}</p>
+            <div className="mt-6 flex flex-wrap gap-3"><Link to={lp('/contact')} className="btn btn-red">{t('home.ctaButton')}</Link><Link to={lp('/bank-accounts')} className="btn btn-ghost">{t('home.ctaBank')}</Link></div>
+          </div>
+          <div className="rounded-2xl bg-white/10 p-6 ring-1 ring-white/20 text-white/85"><ContactInfo linkClass="hover:text-crimson-300" directions /></div>
         </div>
       </section>
     </>

@@ -29,10 +29,12 @@ export default {
     heroText: 'BADER is an aid association that reaches people in need without distinction of nationality or ethnic origin. From water wells to Qurban, from orphan support to Quran distribution, you can support all of our activities here.',
     heroSecondary: 'Our Activities',
     heroSlides: [
-      { kicker: 'Water Wells', title: 'Clean water is the source of life', scene: 'water', cat: 'water' },
-      { kicker: 'Orphan Support', title: 'Let no child of the ummah stand alone', scene: 'children', cat: 'orphan' },
-      { kicker: 'Mosque Construction', title: 'Let us build a place for prostration', scene: 'mosque', cat: 'mosque' },
+      { kicker: 'Orphan Support', title: 'Smiles of the children we stand beside', scene: 'children', cat: 'orphan' },
+      { kicker: 'Orphan Sponsorship', title: 'Our volunteers at a sponsorship distribution', scene: 'sponsor', cat: 'sponsor' },
+      { kicker: 'Food Aid', title: 'Food parcels delivered to families', scene: 'food', cat: 'food' },
+      { kicker: 'Aid Distribution', title: 'Children receiving their gifts', scene: 'sponsor', cat: 'sponsor' },
     ],
+    slideshow: 'Featured photographs', slidePause: 'Pause slideshow', slidePlay: 'Play slideshow',
     catsEyebrow: 'Donation Categories', catsTitle: 'Where would you like to help?',
     catsText: 'We have prepared a separate page for each activity. Choose the one closest to your heart.',
     aboutEyebrow: 'About BADER', aboutTitle: '“A Muslim is the brother of a Muslim.”',
@@ -131,7 +133,7 @@ export default {
     newDonation: 'New Demo Donation', print: 'Print Receipt', donor_: 'Donor',
     errors: {
       amount: 'Please enter a valid amount (at least 10).', name: 'Please enter your full name.', email: 'Please enter a valid email address.',
-      phone: 'Please enter a valid phone number.', method: 'Please choose a payment method.', card: 'The card number must have 16 digits.',
+    phone: 'Please enter a valid phone number.', method: 'Please choose a payment method.', card: 'The card number must have 16 digits.',
       expiry: 'The expiry date must be in MM/YY format.', cvc: 'The CVC must have 3 digits.', cardName: 'Enter the name on the card.',
     },
   },
@@ -149,7 +151,7 @@ export default {
       projeler: 'Aid Projects',
     },
   },
-  gallery: { title: 'Photo Gallery', lead: 'Selected snapshots from our areas of activity.', note: 'The images shown are placeholder illustrations; BADER’s real photographs will be added.', close: 'Close', items: ['Water well work', 'Mosque construction', 'Orphan support', 'Quran aid', 'Qurban aid', 'Ramadan aid', 'Food aid', 'Emergency relief', 'Education support', 'Healthcare aid', 'Humanitarian aid', 'Sadaqah'] },
+  gallery: { title: 'Photo Gallery', lead: 'Selected snapshots from our areas of activity.', note: 'Photographs from BADER’s aid work. Captions describe what is visible and should be confirmed by BADER.', close: 'Close', photos: ['Children smiling and making peace signs', 'A man holding a young child', 'Volunteers in BADER vests at a sponsorship distribution (2024)', 'Children receiving cash gifts at the sponsorship distribution', 'Boys receiving cash gifts', 'Volunteers handing over a sponsorship parcel', 'A boy with a food parcel and a cash note', 'A food parcel with a blanket and cooking oil', 'A volunteer with a food parcel and a maroon blanket'], items: ['Water well work', 'Mosque construction', 'Orphan support', 'Quran aid', 'Qurban aid', 'Ramadan aid', 'Food aid', 'Emergency relief', 'Education support', 'Healthcare aid', 'Humanitarian aid', 'Sadaqah'] },
   videos: { title: 'Videos', lead: 'Videos about BADER’s activities.', note: 'Video links will be added to these slots once they are received from BADER.', demo: 'Sample video slot', items: ['Our water well work', 'Brotherhood Meetings', 'Call to sponsor an orphan'], modalText: 'This is a video placeholder. It will play here once a real video link is added.' },
   faqPage: {
     title: 'Frequently Asked Questions', lead: 'Short answers to what you may be wondering.',
@@ -164,7 +166,8 @@ export default {
   },
   contact: {
     title: 'Contact', lead: 'Reach us with your questions and volunteer applications.',
-    address: 'Address', addressValue: 'Kalenderhane Mahallesi, Ankara Caddesi No: 50/D, Karatay, Konya, Türkiye',
+    address: 'Address', addressValue: 'Nida Sitesi, Kalenderhane Mahallesi, Ankara Caddesi No: 50, 42050 Karatay / Konya, Türkiye',
+    emails: 'Email addresses', mapTitle: 'Our Location', directions: 'Get Directions', openMap: 'Open in Google Maps',
     phone: 'Phone', email: 'Email', hours: 'Working Hours', hoursValue: 'Monday to Saturday, 09:00 to 16:00',
     formTitle: 'Write to us', name: 'Full name', subject: 'Subject', message: 'Your message', submit: 'Send',
     errName: 'Please enter your name.', errEmail: 'Please enter a valid email.', errMessage: 'Please write your message.',

@@ -29,10 +29,12 @@ export default {
     heroText: 'BADER, millet ve etnik köken ayrımı yapmadan ihtiyaç sahiplerine uzanan bir yardım derneğidir. Su kuyusundan kurbana, yetim desteğinden Kur’an-ı Kerim ikramına kadar tüm faaliyetlerimize buradan destek olabilirsiniz.',
     heroSecondary: 'Faaliyetlerimiz',
     heroSlides: [
-      { kicker: 'Su Kuyusu', title: 'Temiz su, hayatın kaynağıdır', scene: 'water', cat: 'water' },
-      { kicker: 'Yetim Yardımı', title: 'Ümmetin çocukları yalnız kalmasın', scene: 'children', cat: 'orphan' },
-      { kicker: 'Camii Yapımı', title: 'Secdenin değeceği bir yer kuralım', scene: 'mosque', cat: 'mosque' },
+      { kicker: 'Yetim Yardımı', title: 'Yanında durduğumuz çocukların gülüşleri', scene: 'children', cat: 'orphan' },
+      { kicker: 'Yetim Hamiliği', title: 'Hamilik dağıtımında gönüllülerimiz', scene: 'sponsor', cat: 'sponsor' },
+      { kicker: 'Gıda Yardımı', title: 'Ailelere ulaştırılan gıda kolileri', scene: 'food', cat: 'food' },
+      { kicker: 'Yardım Dağıtımı', title: 'Hediyelerini alan çocuklar', scene: 'sponsor', cat: 'sponsor' },
     ],
+    slideshow: 'Öne çıkan fotoğraflar', slidePause: 'Gösteriyi duraklat', slidePlay: 'Gösteriyi oynat',
     catsEyebrow: 'Bağış Kategorileri', catsTitle: 'Nereye destek olmak istersiniz?',
     catsText: 'Her faaliyet için ayrı bir sayfa hazırladık. Size en yakın gelen alanı seçin.',
     aboutEyebrow: 'BADER Hakkında', aboutTitle: '“Müslüman Müslümanın kardeşidir.”',
@@ -131,7 +133,7 @@ export default {
     newDonation: 'Yeni Demo Bağış', print: 'Makbuzu Yazdır', donor_: 'Bağışçı',
     errors: {
       amount: 'Lütfen geçerli bir tutar girin (en az 10).', name: 'Lütfen adınızı ve soyadınızı girin.', email: 'Lütfen geçerli bir e-posta adresi girin.',
-      phone: 'Lütfen geçerli bir telefon numarası girin.', method: 'Lütfen bir ödeme yöntemi seçin.', card: 'Kart numarası 16 haneli olmalıdır.',
+    phone: 'Lütfen geçerli bir telefon numarası girin.', method: 'Lütfen bir ödeme yöntemi seçin.', card: 'Kart numarası 16 haneli olmalıdır.',
       expiry: 'Son kullanma tarihi AA/YY biçiminde olmalıdır.', cvc: 'CVC 3 haneli olmalıdır.', cardName: 'Kart üzerindeki adı girin.',
     },
   },
@@ -149,7 +151,7 @@ export default {
       projeler: 'Yardım Projeleri',
     },
   },
-  gallery: { title: 'Fotoğraf Galerisi', lead: 'Faaliyet alanlarımızdan seçilmiş kareler.', note: 'Gösterilen görseller yer tutucu illüstrasyonlardır; BADER’in gerçek fotoğrafları eklenecektir.', close: 'Kapat', items: ['Su kuyusu çalışması', 'Camii yapımı', 'Yetim yardımı', 'Kur’an-ı Kerim ikramı', 'Kurban yardımı', 'Ramazan yardımı', 'Gıda yardımı', 'Acil yardım', 'Eğitim desteği', 'Sağlık yardımı', 'İnsani yardım', 'Sadaka'] },
+  gallery: { title: 'Fotoğraf Galerisi', lead: 'Faaliyet alanlarımızdan seçilmiş kareler.', note: 'BADER’in yardım çalışmalarından fotoğraflar. Alt yazılar görüneni anlatır; BADER tarafından doğrulanmalıdır.', close: 'Kapat', photos: ['Gülümseyen ve barış işareti yapan çocuklar', 'Küçük bir çocuğu kucağında tutan bir adam', 'Hamilik dağıtımında BADER yelekli gönüllüler (2024)', 'Hamilik dağıtımında harçlık alan çocuklar', 'Harçlık alan erkek çocuklar', 'Hamilik kolisini teslim eden gönüllüler', 'Gıda kolisi ve harçlıkla bir çocuk', 'Battaniye ve yağ bulunan gıda kolisi', 'Gıda kolisi ve bordo battaniyeyle bir gönüllü'], items: ['Su kuyusu çalışması', 'Camii yapımı', 'Yetim yardımı', 'Kur’an-ı Kerim ikramı', 'Kurban yardımı', 'Ramazan yardımı', 'Gıda yardımı', 'Acil yardım', 'Eğitim desteği', 'Sağlık yardımı', 'İnsani yardım', 'Sadaka'] },
   videos: { title: 'Videolar', lead: 'BADER’in faaliyetlerini anlatan videolar.', note: 'Video bağlantıları BADER’den alındığında bu alanlara eklenecektir.', demo: 'Örnek video alanı', items: ['Su kuyusu çalışmalarımız', 'Kardeşlik Buluşmaları', 'Yetim hamiliği çağrısı'], modalText: 'Bu alan bir video yer tutucusudur. Gerçek video bağlantısı eklendiğinde burada oynatılacaktır.' },
   faqPage: {
     title: 'Sıkça Sorulan Sorular', lead: 'Merak ettikleriniz için kısa yanıtlar.',
@@ -164,7 +166,8 @@ export default {
   },
   contact: {
     title: 'İletişim', lead: 'Sorularınız ve gönüllülük başvurularınız için bize ulaşın.',
-    address: 'Adres', addressValue: 'Kalenderhane Mahallesi, Ankara Caddesi No: 50/D, Karatay, Konya, Türkiye',
+    address: 'Adres', addressValue: 'Nida Sitesi, Kalenderhane Mahallesi, Ankara Caddesi No: 50, 42050 Karatay / Konya, Türkiye',
+    emails: 'E-posta adresleri', mapTitle: 'Konumumuz', directions: 'Yol Tarifi Al', openMap: 'Google Haritalar’da Aç',
     phone: 'Telefon', email: 'E-posta', hours: 'Çalışma Saatleri', hoursValue: 'Pazartesi – Cumartesi, 09:00 – 16:00',
     formTitle: 'Bize yazın', name: 'Ad Soyad', subject: 'Konu', message: 'Mesajınız', submit: 'Gönder',
     errName: 'Lütfen adınızı girin.', errEmail: 'Lütfen geçerli bir e-posta girin.', errMessage: 'Lütfen mesajınızı yazın.',

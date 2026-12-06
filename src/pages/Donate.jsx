@@ -5,6 +5,7 @@ import { CATEGORIES, bySlug } from '../data/categories';
 import { useLp, usePageTitle } from '../lib/lp';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
+import { PHOTOS } from '../data/photos';
 import Img from '../components/Img';
 import DonationWizard from '../components/DonationWizard';
 import FaqList from '../components/FaqList';
@@ -59,6 +60,7 @@ export default function CategoryPage() {
   const others = CATEGORIES.filter((c) => c !== cat).slice(idx % 6, (idx % 6) + 3);
   const extraScene = { water: 'children', mosque: 'children', orphan: 'school', food: 'qurban', humanitarian: 'tents' }[cat.key] || cat.scene;
 
+  const real = [2, 3, 4].map((n) => `cat-${cat.key}-${n}`).filter((sl) => PHOTOS[sl]);
   const blocks = {
     intro: () => (
       <section key="intro" className="py-16">
@@ -67,11 +69,17 @@ export default function CategoryPage() {
             {!cat.listed && <PendingNotice />}
             {t(`${k}.intro`).map((p, i) => <p key={i} className={i === 0 ? 'text-xl text-pine-900' : 'text-lg text-ink-soft'}>{p}</p>)}
           </div>
+          {real.length > 0 ? (
+            <div className="grid grid-cols-2 gap-4">
+              {real.map((sl, j) => <div key={sl} className={`overflow-hidden rounded-2xl zoom-img ${real.length === 1 || (real.length === 3 && j === 0) || (real.length === 2 && false) ? 'col-span-2 aspect-[16/10]' : 'aspect-[4/5]'}`}><Img slot={sl} alt="" /></div>)}
+            </div>
+          ) : (
           <div className="grid grid-cols-2 gap-4">
             <div className="col-span-2 aspect-[16/9] overflow-hidden rounded-2xl zoom-img"><Img slot={`cat-${cat.key}-2`} scene={cat.scene} seed={idx + 1} alt="" /></div>
             <div className="aspect-[4/3] overflow-hidden rounded-xl zoom-img"><Img slot={`cat-${cat.key}-3`} scene={extraScene} seed={idx + 2} alt="" /></div>
             <div className="aspect-[4/3] overflow-hidden rounded-xl zoom-img"><Img slot={`cat-${cat.key}-4`} scene={cat.scene} seed={idx + 5} alt="" /></div>
           </div>
+          )}
         </div>
       </section>
     ),

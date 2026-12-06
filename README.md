@@ -32,3 +32,9 @@ Have a native Turkish speaker proofread tr.js before the client sees it.
 - Categories not on BADER's current site: General, Zakat, Sadaqah, Food, Emergency, Education, Health (marked in the UI)
 - Vision text (paraphrased) and the board list
 - Bank accounts are copied from bader.org.tr; the account holder name there is "Birlikte Adil Yaşam ve Dayanışma Derneği"
+
+## Photos, slideshow and contact details
+- Real photographs live in `public/images/{orphans,orphan-sponsorship,food-aid}/`; slots are mapped in `src/data/photos.js`.
+- The homepage slideshow is `src/components/HeroSlideshow.jsx` (auto-advance, loop, arrows, indicators, pause, swipe, reduced-motion aware).
+- Official contact details and the Google Maps embed/directions links are in `src/data/contact.js`.
+  The first email is kept exactly as supplied (`bader.org.tr1@gmail..com`, double dot) and must be confirmed with the client.

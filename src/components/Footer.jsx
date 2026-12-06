@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+import { Clock } from 'lucide-react';
+import ContactInfo from './ContactInfo';
 import { CATEGORIES } from '../data/categories';
 import { useLp } from '../lib/lp';
 import { LogoMark } from './Logo';
@@ -49,12 +50,8 @@ export default function Footer() {
 
         <div>
           <h2 className="mb-4 text-lg font-bold">{t('footer.contact')}</h2>
-          <ul className="space-y-3 text-sm text-white/75">
-            <li className="flex gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" />{t('contact.addressValue')}</li>
-            <li className="flex gap-3"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" /><a href="tel:+905399441387" className="hover:text-crimson-300">+90 539 944 13 87</a></li>
-            <li className="flex gap-3"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" /><a href="mailto:info@bader.org.tr" className="hover:text-crimson-300">info@bader.org.tr</a></li>
-            <li className="flex gap-3"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" />{t('contact.hoursValue')}</li>
-          </ul>
+          <div className="text-white/75"><ContactInfo linkClass="hover:text-crimson-300" directions />
+            <p className="mt-3 flex gap-3 text-sm"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" />{t('contact.hoursValue')}</p></div>
         </div>
       </div>
       <div className="border-t border-white/10">

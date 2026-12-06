@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { MapPin, Phone, Mail, Clock, Copy, Check, AlertTriangle, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Navigation, Copy, Check, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { usePageTitle } from '../lib/lp';
 import PageHero from '../components/PageHero';
+import { ORG_NAME, ADDRESS, PHONE, EMAILS, MAP_EMBED, MAP_DIRECTIONS, MAP_OPEN } from '../data/contact';
 
 const input = 'w-full rounded-lg border border-sand-200 bg-white px-4 py-3 focus:border-pine-600 focus:outline-none focus:ring-2 focus:ring-pine-600/30';
 
@@ -23,9 +24,9 @@ export function Contact() {
   };
   const E = ({ id }) => err[id] ? <p id={`c-${id}-err`} role="alert" className="mt-1.5 flex items-center gap-1.5 text-sm text-clay"><AlertTriangle className="h-4 w-4" aria-hidden="true" />{err[id]}</p> : null;
   const rows = [
-    [MapPin, t('contact.address'), t('contact.addressValue')],
-    [Phone, t('contact.phone'), <a key="p" className="hover:underline" href="tel:+905399441387">+90 539 944 13 87</a>],
-    [Mail, t('contact.email'), <a key="m" className="hover:underline" href="mailto:info@bader.org.tr">info@bader.org.tr</a>],
+    [MapPin, t('contact.address'), <><span className="block" lang="tr">{ORG_NAME}</span><address className="not-italic" lang="tr">{ADDRESS}</address></>],
+    [Phone, t('contact.phone'), <a key="p" className="hover:underline" href={PHONE.href}>{PHONE.label}</a>],
+    [Mail, t('contact.emails'), <span key="m" className="flex flex-col">{EMAILS.map((e) => <a key={e} className="break-all hover:underline" href={`mailto:${e}`}>{e}</a>)}</span>],
     [Clock, t('contact.hours'), t('contact.hoursValue')],
   ];
   return (
@@ -42,10 +43,6 @@ export function Contact() {
                 </li>
               ))}
             </ul>
-            <div className="mt-6 overflow-hidden rounded-xl border border-sand-200">
-              <iframe title={t('contact.map')} loading="lazy" className="h-72 w-full" referrerPolicy="no-referrer-when-downgrade"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=32.4849%2C37.8788%2C32.5049%2C37.8878&layer=mapnik&marker=37.88315%2C32.49490" />
-            </div>
           </div>
           <form onSubmit={submit} noValidate className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8">
             <h2 className="mb-5 text-2xl font-bold text-pine-900">{t('contact.formTitle')}</h2>
@@ -58,6 +55,24 @@ export function Contact() {
               <button type="submit" className="btn btn-red">{t('contact.submit')}</button>
             </div>
           </form>
+        </div>
+      </section>
+      <section className="bg-white pb-16 pt-14" aria-labelledby="map-h">
+        <div className="container-x">
+          <h2 id="map-h" className="text-2xl font-bold text-pine-900 md:text-3xl">{t('contact.mapTitle')}</h2>
+          <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_2fr]">
+            <div className="rounded-xl border border-sand-200 bg-sand-50 p-6">
+              <p className="font-semibold text-pine-900" lang="tr">{ORG_NAME}</p>
+              <address className="mt-2 not-italic text-ink-soft" lang="tr">{ADDRESS}</address>
+              <div className="mt-5 flex flex-col gap-3">
+                <a href={MAP_DIRECTIONS} target="_blank" rel="noopener noreferrer" className="btn btn-red justify-center"><Navigation className="h-4 w-4" aria-hidden="true" />{t('contact.directions')}</a>
+                <a href={MAP_OPEN} target="_blank" rel="noopener noreferrer" className="btn btn-outline justify-center">{t('contact.openMap')}</a>
+              </div>
+            </div>
+            <div className="overflow-hidden rounded-xl border border-sand-200 bg-sand-100">
+              <iframe title={t('contact.mapTitle')} loading="lazy" className="h-80 w-full md:h-[440px]" allowFullScreen referrerPolicy="no-referrer-when-downgrade" src={MAP_EMBED} />
+            </div>
+          </div>
         </div>
       </section>
     </>
