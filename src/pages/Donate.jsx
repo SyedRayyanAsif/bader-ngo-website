@@ -25,7 +25,7 @@ export function DonateIndex() {
         <div className="container-x grid gap-10 lg:grid-cols-[1fr_360px]">
           <DonationWizard />
           <aside className="hidden lg:block">
-            <h2 className="mb-4 text-lg font-bold text-pine-900">{t('nav.allCategories')}</h2>
+            <h2 className="mb-4 text-lg font-semibold text-pine-900">{t('nav.allCategories')}</h2>
             <ul className="space-y-2">
               {CATEGORIES.slice(0, 8).map((c) => (<li key={c.key}><LinkRow c={c} /></li>))}
             </ul>
@@ -91,7 +91,7 @@ export default function CategoryPage() {
             {t(`${k}.items`).map((it, i) => (
               <article key={i} className="rounded-xl border border-sand-200 bg-sand-50 p-6 card-lift">
                 <span className="mb-4 grid h-11 w-11 place-items-center rounded-lg bg-pine-800 text-crimson-300"><CatIcon name={cat.icon} className="h-5 w-5" /></span>
-                <h3 className="mb-2 text-lg font-bold text-pine-900">{it.t}</h3><p className="text-ink-soft">{it.d}</p>
+                <h3 className="mb-2 text-lg font-semibold text-pine-900">{it.t}</h3><p className="text-ink-soft">{it.d}</p>
               </article>
             ))}
           </div>
@@ -105,8 +105,8 @@ export default function CategoryPage() {
           <ol className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {t(`${k}.steps`).map((s, i) => (
               <li key={i} className="relative rounded-xl border border-sand-200 bg-white p-6">
-                <span className="font-display text-4xl font-bold text-azure-700">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
-                <h3 className="mt-2 font-bold text-pine-900">{s.t}</h3><p className="mt-1 text-sm text-ink-soft">{s.d}</p>
+                <span className="font-display text-4xl font-semibold text-azure-700">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
+                <h3 className="mt-2 font-semibold text-pine-900">{s.t}</h3><p className="mt-1 text-sm text-ink-soft">{s.d}</p>
               </li>
             ))}
           </ol>

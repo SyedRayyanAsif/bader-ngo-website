@@ -16,14 +16,14 @@ export default function Footer() {
         <div>
           <Link to={lp('')} className="mb-4 flex items-center gap-3">
             <LogoMark className="h-16 w-16" />
-            <span className="font-display text-2xl font-bold tracking-wide">BADER</span>
+            <span className="font-display text-2xl font-semibold tracking-wide">BADER</span>
           </Link>
           <p className="text-sm text-white/75">{t('footer.about')}</p>
           <p className="mt-3 text-sm font-medium text-crimson-300">{t('org.tagline')}</p>
         </div>
 
         <div>
-          <h2 className="mb-4 text-lg font-bold">{t('footer.pages')}</h2>
+          <h2 className="mb-4 text-lg font-semibold">{t('footer.pages')}</h2>
           <ul className="space-y-2 text-sm">
             <li><Link className={li} to={lp('/about')}>{t('nav.about')}</Link></li>
             <li><Link className={li} to={lp('/vision')}>{t('nav.vision')}</Link></li>
@@ -39,7 +39,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h2 className="mb-4 text-lg font-bold">{t('footer.donations')}</h2>
+          <h2 className="mb-4 text-lg font-semibold">{t('footer.donations')}</h2>
           <ul className="grid grid-cols-1 gap-2 text-sm">
             {CATEGORIES.map((c) => (
               <li key={c.key}><Link className={li} to={lp(`/donate/${c.slug}`)}>{t(`cats.${c.key}.name`)}</Link></li>
@@ -49,7 +49,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h2 className="mb-4 text-lg font-bold">{t('footer.contact')}</h2>
+          <h2 className="mb-4 text-lg font-semibold">{t('footer.contact')}</h2>
           <div className="text-white/75"><ContactInfo linkClass="hover:text-crimson-300" directions />
             <p className="mt-3 flex gap-3 text-sm"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-crimson-300" aria-hidden="true" />{t('contact.hoursValue')}</p></div>
         </div>

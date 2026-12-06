@@ -11,7 +11,7 @@ export default function PageHero({ title, lead, scene = 'hero', seed = 0, slot, 
       <div className={`container-x min-h-[inherit] py-10 md:py-14 ${photo ? 'md:grid md:grid-cols-[1.2fr_.8fr] md:items-center md:gap-10' : 'flex flex-col justify-end'}`}>
         <div className={photo ? 'flex h-full flex-col justify-end' : ''}>
           <Breadcrumbs items={crumbs} light />
-          <h1 className="reveal max-w-3xl text-3xl font-bold text-white md:text-5xl">{title}</h1>
+          <h1 className="reveal max-w-3xl text-3xl font-semibold text-white md:text-5xl">{title}</h1>
           {lead && <p className="reveal mt-4 max-w-2xl text-base text-white/85 md:text-lg" style={{ animationDelay: '.1s' }}>{lead}</p>}
           {children && <div className="mt-6">{children}</div>}
         </div>

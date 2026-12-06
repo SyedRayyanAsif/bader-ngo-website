@@ -67,9 +67,9 @@ export function Videos() {
                 <div className="relative aspect-video overflow-hidden zoom-img">
                   <Img slot={`video-${i + 1}`} scene={scenes[i]} seed={i + 6} alt="" />
                   <span className="absolute inset-0 bg-pine-950/40" />
-                  <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-full bg-crimson-500 text-white transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
+                  <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-sm bg-crimson-500 text-white transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
                 </div>
-                <div className="p-5"><p className="text-xs font-semibold uppercase tracking-wider text-crimson-700">{t('videos.demo')}</p><h2 className="mt-1 text-lg font-bold text-pine-900">{v}</h2></div>
+                <div className="p-5"><p className="text-xs font-semibold uppercase tracking-wider text-crimson-700">{t('videos.demo')}</p><h2 className="mt-1 text-lg font-semibold text-pine-900">{v}</h2></div>
               </button>
             ))}
           </div>
@@ -78,10 +78,10 @@ export function Videos() {
       </section>
       {open !== null && (
         <div role="dialog" aria-modal="true" aria-label={titles[open]} className="fixed inset-0 z-[60] flex items-center justify-center bg-pine-950/95 p-4" onClick={() => setOpen(null)}>
-          <button ref={closeRef} type="button" className="absolute end-4 top-4 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20" onClick={() => setOpen(null)} aria-label={t('common.close')}><X className="h-6 w-6" /></button>
+          <button ref={closeRef} type="button" className="absolute end-4 top-4 grid h-11 w-11 place-items-center rounded-sm bg-white/10 text-white hover:bg-white/20" onClick={() => setOpen(null)} aria-label={t('common.close')}><X className="h-6 w-6" /></button>
           <div className="w-full max-w-3xl text-center text-white" onClick={(e) => e.stopPropagation()}>
             <div className="relative mb-4 aspect-video overflow-hidden rounded-lg"><Img scene={scenes[open]} seed={open + 6} alt="" /><span className="absolute inset-0 bg-pine-950/50" /></div>
-            <h2 className="text-xl font-bold">{titles[open]}</h2>
+            <h2 className="text-xl font-semibold">{titles[open]}</h2>
             <p className="mt-2 text-white/75">{t('videos.modalText')}</p>
           </div>
         </div>

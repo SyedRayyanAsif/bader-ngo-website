@@ -36,7 +36,7 @@ export default function HeroSlideshow() {
     touch.current = null;
     if (Math.abs(dx) > 50) go(i + (dx < 0 ? 1 : -1));
   };
-  const ctl = 'grid h-11 w-11 place-items-center rounded-full border border-white/40 bg-white/10 text-white backdrop-blur transition-colors hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-2';
+  const ctl = 'grid h-11 w-11 place-items-center rounded-sm border border-white/40 bg-white/10 text-white backdrop-blur transition-colors hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-2';
 
   return (
     <section
@@ -56,7 +56,7 @@ export default function HeroSlideshow() {
       <div className="container-x grid min-h-[520px] items-center gap-10 pb-6 pt-14 md:min-h-[600px] lg:grid-cols-[1.05fr_.95fr]">
         <div>
           <p className="eyebrow reveal mb-4 !text-crimson-300">{t('home.heroEyebrow')}</p>
-          <h1 className="reveal max-w-3xl text-4xl font-bold text-white md:text-6xl" style={{ animationDelay: '.08s' }}>{t('home.heroTitle')}</h1>
+          <h1 className="reveal max-w-3xl text-4xl font-semibold text-white md:text-6xl" style={{ animationDelay: '.08s' }}>{t('home.heroTitle')}</h1>
           <p className="reveal mt-6 max-w-2xl text-lg text-white/85" style={{ animationDelay: '.16s' }}>{t('home.heroText')}</p>
           <div className="reveal mt-8 flex flex-wrap gap-3" style={{ animationDelay: '.24s' }}>
             <Link to={lp('/donate')} className="btn btn-red !px-7 !py-3.5 text-lg">{t('common.donateNow')}</Link>
@@ -82,7 +82,7 @@ export default function HeroSlideshow() {
         <div className="flex flex-wrap items-center gap-2" role="group" aria-label={t('home.slideshow')}>
           {slides.map((s, k) => (
             <button key={k} type="button" onClick={() => go(k)} aria-current={k === i} aria-label={`${k + 1}: ${s.kicker}`}
-              className={`rounded-full border px-4 py-2 text-sm font-medium backdrop-blur transition-colors ${k === i ? 'border-crimson-500 bg-crimson-500 text-white' : 'border-white/40 bg-white/10 text-white hover:bg-white/20'}`}>
+              className={`rounded-sm border px-4 py-2 text-sm font-medium backdrop-blur transition-colors ${k === i ? 'border-crimson-500 bg-crimson-500 text-white' : 'border-white/40 bg-white/10 text-white hover:bg-white/20'}`}>
               <span className="hidden sm:inline">{s.kicker}</span><span className="sm:hidden">{k + 1}</span>
             </button>
           ))}

@@ -45,7 +45,7 @@ export function Contact() {
             </ul>
           </div>
           <form onSubmit={submit} noValidate className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8">
-            <h2 className="mb-5 text-2xl font-bold text-pine-900">{t('contact.formTitle')}</h2>
+            <h2 className="mb-5 text-2xl font-semibold text-pine-900">{t('contact.formTitle')}</h2>
             {sent && <p role="status" className="mb-5 flex gap-2 rounded-lg bg-pine-50 p-4 text-pine-900"><CheckCircle2 className="h-5 w-5 shrink-0 text-pine-700" aria-hidden="true" />{t('contact.success')}</p>}
             <div className="space-y-5">
               <div><label htmlFor="c-name" className="mb-1.5 block text-sm font-semibold">{t('contact.name')}</label><input id="c-name" className={input} value={f.name} aria-invalid={!!err.name} aria-describedby={err.name ? 'c-name-err' : undefined} onChange={(e) => setF({ ...f, name: e.target.value })} /><E id="name" /></div>
@@ -59,7 +59,7 @@ export function Contact() {
       </section>
       <section className="bg-white pb-16 pt-14" aria-labelledby="map-h">
         <div className="container-x">
-          <h2 id="map-h" className="text-2xl font-bold text-pine-900 md:text-3xl">{t('contact.mapTitle')}</h2>
+          <h2 id="map-h" className="text-2xl font-semibold text-pine-900 md:text-3xl">{t('contact.mapTitle')}</h2>
           <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_2fr]">
             <div className="rounded-xl border border-sand-200 bg-sand-50 p-6">
               <p className="font-semibold text-pine-900" lang="tr">{ORG_NAME}</p>
@@ -100,8 +100,8 @@ export function Bank() {
             {IBANS.map((a, i) => (
               <article key={i} className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <h2 className="text-xl font-bold text-pine-900">{a.bank}</h2>
-                  {a.orphan && <span className="rounded-full bg-crimson-500/20 px-3 py-1 text-sm font-semibold text-crimson-700">{t('bank.onlyOrphans')}</span>}
+                  <h2 className="text-xl font-semibold text-pine-900">{a.bank}</h2>
+                  {a.orphan && <span className="rounded-sm bg-crimson-500/20 px-3 py-1 text-sm font-semibold text-crimson-700">{t('bank.onlyOrphans')}</span>}
                 </div>
                 <dl className="mt-5 space-y-4">
                   <div><dt className="text-sm text-ink-soft">{t('bank.holder')}</dt><dd lang="tr" className="font-semibold">{a.holder}</dd></div>

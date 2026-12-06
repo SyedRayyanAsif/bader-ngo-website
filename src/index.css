@@ -1,43 +1,51 @@
 @import "tailwindcss";
-@import "@fontsource/inter/400.css";
-@import "@fontsource/inter/500.css";
-@import "@fontsource/inter/600.css";
-@import "@fontsource/inter/700.css";
-@import "@fontsource/source-serif-4/600.css";
-@import "@fontsource/source-serif-4/700.css";
+@import "@fontsource/source-sans-3/400.css";
+@import "@fontsource/source-sans-3/500.css";
+@import "@fontsource/source-sans-3/600.css";
+@import "@fontsource/source-sans-3/latin-ext-400.css";
+@import "@fontsource/source-sans-3/latin-ext-500.css";
+@import "@fontsource/source-sans-3/latin-ext-600.css";
 
+/* Palette: off-white, charcoal, muted grey, deep forest green (accent only), warm beige.
+   Token names are kept from the first design so every component inherits the new look. */
 @theme {
-  --color-pine-950: #072d18;
-  --color-pine-900: #0d4425;
-  --color-pine-800: #156133;
-  --color-pine-700: #1c7a40;
-  --color-pine-600: #2c8a4a;
-  --color-pine-100: #dcf0e2;
-  --color-pine-50: #eef8f1;
-  --color-sand-50: #f6f8f6;
-  --color-sand-100: #eaf0ec;
-  --color-sand-200: #dae3dd;
-  --color-crimson-300: #ff8fa0;
-  --color-crimson-500: #e31234;
-  --color-crimson-600: #c40f2c;
-  --color-crimson-700: #af0e15;
-  --color-azure-700: #0a4a9b;
-  --color-azure-800: #083b7c;
-  --color-ink: #1b2a24;
-  --color-ink-soft: #4b5c54;
-  --color-clay: #b3121f;
-  --font-sans: "Inter", system-ui, sans-serif;
-  --font-display: "Source Serif 4", Georgia, serif;
+  --color-pine-950: #252525;
+  --color-pine-900: #252525;
+  --color-pine-800: #355b48;
+  --color-pine-700: #3f6a54;
+  --color-pine-600: #355b48;
+  --color-pine-100: #e4ebe6;
+  --color-pine-50: #f0eee7;
+  --color-sand-50: #fafaf7;
+  --color-sand-100: #f0eee7;
+  --color-sand-200: #e2e0d8;
+  --color-crimson-300: #d9cfb8;
+  --color-crimson-500: #355b48;
+  --color-crimson-600: #2a4a3a;
+  --color-crimson-700: #355b48;
+  --color-azure-700: #355b48;
+  --color-azure-800: #2a4a3a;
+  --color-ink: #252525;
+  --color-ink-soft: #666666;
+  --color-clay: #a3261f;
+  --font-sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-weight-bold: 600;
+  --font-weight-extrabold: 600;
+  --radius-sm: 2px; --radius-md: 2px; --radius-lg: 2px; --radius-xl: 0px; --radius-2xl: 0px; --radius-3xl: 0px;
+  --text-6xl: 3.25rem; --text-5xl: 2.75rem; --text-4xl: 2.25rem;
+  --shadow-xl: 0 2px 8px rgba(0,0,0,.08); --shadow-2xl: 0 2px 10px rgba(0,0,0,.1); --shadow-lg: 0 1px 6px rgba(0,0,0,.08);
 }
 
 html { scroll-behavior: smooth; }
 body {
+  font-size: 1.0625rem; line-height: 1.6;
   font-family: var(--font-sans);
   color: var(--color-ink);
   background: var(--color-sand-50);
   -webkit-font-smoothing: antialiased;
 }
-h1, h2, h3, .font-display { font-family: var(--font-display); letter-spacing: -0.01em; }
+h1, h2, h3, .font-display { font-family: var(--font-display); font-weight: 600; letter-spacing: 0; line-height: 1.2; }
 
 :focus-visible { outline: 3px solid var(--color-crimson-500); outline-offset: 2px; }
 
@@ -46,12 +54,11 @@ h1, h2, h3, .font-display { font-family: var(--font-display); letter-spacing: -0
 
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
-  font-weight: 600; padding: .8rem 1.4rem; border-radius: .5rem;
-  transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease, color .2s ease;
+  font-weight: 600; padding: .8rem 1.4rem; border-radius: 3px; font-weight: 600;
+  transition: background-color .2s ease, color .2s ease;
   cursor: pointer; text-align: center;
 }
-.btn:hover { transform: translateY(-2px); }
-.btn-red { background: var(--color-crimson-500); color: #fff; box-shadow: 0 6px 18px -8px rgba(227,18,52,.8); }
+.btn-red { background: var(--color-crimson-500); color: #fff;  }
 .btn-red:hover { background: var(--color-crimson-600); }
 .btn-pine { background: var(--color-pine-800); color: white; }
 .btn-pine:hover { background: var(--color-pine-700); }
@@ -60,20 +67,20 @@ h1, h2, h3, .font-display { font-family: var(--font-display); letter-spacing: -0
 .btn-outline { border: 1.5px solid var(--color-pine-800); color: var(--color-pine-800); }
 .btn-outline:hover { background: var(--color-pine-800); color: white; }
 
-.eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--color-crimson-700); }
+.eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--color-crimson-700); }
 
-.reveal { animation: rise .7s ease both; }
-@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.reveal { animation: rise .5s ease both; }
+@keyframes rise { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
   .reveal { animation: none; }
   html { scroll-behavior: auto; }
-  .btn:hover { transform: none; }
-}
+  }
 
-.card-lift { transition: transform .3s ease, box-shadow .3s ease; }
-.card-lift:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -22px rgba(7,48,44,.55); }
+.card-lift { transition: box-shadow .25s ease, border-color .25s ease; }
+.card-lift:hover { box-shadow: 0 4px 14px -8px rgba(0,0,0,.35); }
+.zoom-img svg { filter: saturate(.6); }
 .zoom-img img, .zoom-img svg { transition: transform .8s ease; }
-.zoom-img:hover img, .zoom-img:hover svg { transform: scale(1.05); }
+.zoom-img:hover img, .zoom-img:hover svg { transform: scale(1.02); }
 
 @media print {
   header, footer, .no-print { display: none !important; }

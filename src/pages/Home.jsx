@@ -29,7 +29,7 @@ export default function Home() {
           </div>
           <div className="mt-8 flex flex-wrap gap-2">
             {CATEGORIES.filter((c) => !FEATURED.includes(c.key)).map((c) => (
-              <Link key={c.key} to={lp(`/donate/${c.slug}`)} className="rounded-full border border-sand-200 bg-white px-4 py-2 text-sm font-medium text-pine-900 transition-colors hover:border-pine-700 hover:bg-pine-50">{t(`cats.${c.key}.name`)}</Link>
+              <Link key={c.key} to={lp(`/donate/${c.slug}`)} className="rounded-sm border border-sand-200 bg-white px-4 py-2 text-sm font-medium text-pine-900 transition-colors hover:border-pine-700 hover:bg-pine-50">{t(`cats.${c.key}.name`)}</Link>
             ))}
           </div>
         </div>
@@ -40,13 +40,13 @@ export default function Home() {
           <div className="relative">
             <div className="aspect-[4/3] overflow-hidden rounded-2xl zoom-img shadow-2xl shadow-pine-950/20"><Img slot="home-about" scene="hands" seed={2} alt="" /></div>
             <div className="absolute -bottom-6 end-4 hidden rounded-xl bg-pine-800 p-5 text-white shadow-xl md:block">
-              <p className="font-display text-4xl font-bold text-crimson-300">{t('home.impact.1.value')}</p>
+              <p className="font-display text-4xl font-semibold text-crimson-300">{t('home.impact.1.value')}</p>
               <p className="mt-1 max-w-[180px] text-sm text-white/85">{t('home.impact.1.label')}</p>
             </div>
           </div>
           <div>
             <p className="eyebrow mb-2">{t('home.aboutEyebrow')}</p>
-            <h2 className="mb-5 flex gap-3 text-3xl font-bold text-pine-900 md:text-4xl"><Quote className="mt-1 h-8 w-8 shrink-0 text-crimson-500" aria-hidden="true" />{t('home.aboutTitle')}</h2>
+            <h2 className="mb-5 flex gap-3 text-3xl font-semibold text-pine-900 md:text-4xl"><Quote className="mt-1 h-8 w-8 shrink-0 text-crimson-500" aria-hidden="true" />{t('home.aboutTitle')}</h2>
             <p className="mb-4 text-lg text-ink-soft">{t('home.aboutP1')}</p>
             <p className="mb-7 text-ink-soft">{t('home.aboutP2')}</p>
             <Link to={lp('/about')} className="btn btn-pine">{t('home.aboutCta')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
@@ -59,12 +59,12 @@ export default function Home() {
           <SectionHeading eyebrow={t('home.mvEyebrow')} title={t('home.mvTitle')} light />
           <div className="grid gap-6 md:grid-cols-2">
             <article className="rounded-xl border border-white/15 bg-white/5 p-8">
-              <h3 className="mb-3 text-2xl font-bold text-crimson-300">{t('nav.vision')}</h3>
+              <h3 className="mb-3 text-2xl font-semibold text-crimson-300">{t('nav.vision')}</h3>
               <p className="text-white/85">{t('home.visionShort')}</p>
               <Link to={lp('/vision')} className="mt-5 inline-flex items-center gap-1.5 font-semibold text-crimson-300 hover:underline">{t('common.learnMore')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
             </article>
             <article className="rounded-xl border border-white/15 bg-white/5 p-8">
-              <h3 className="mb-3 text-2xl font-bold text-crimson-300">{t('nav.mission')}</h3>
+              <h3 className="mb-3 text-2xl font-semibold text-crimson-300">{t('nav.mission')}</h3>
               <p className="text-white/85">{t('home.missionShort')}</p>
               <Link to={lp('/mission')} className="mt-5 inline-flex items-center gap-1.5 font-semibold text-crimson-300 hover:underline">{t('common.learnMore')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
             </article>
@@ -76,12 +76,12 @@ export default function Home() {
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <div className="order-2 lg:order-1">
             <p className="eyebrow mb-2">{t('home.waterEyebrow')}</p>
-            <h2 className="mb-4 text-3xl font-bold text-pine-900 md:text-4xl">{t('home.waterTitle')}</h2>
+            <h2 className="mb-4 text-3xl font-semibold text-pine-900 md:text-4xl">{t('home.waterTitle')}</h2>
             <p className="mb-6 text-lg text-ink-soft">{t('home.waterText')}</p>
             <ul className="mb-8 grid gap-3 sm:grid-cols-3">
               {t('cats.water.items').map((it, i) => (
                 <li key={i} className="rounded-lg border border-sand-200 bg-white p-4">
-                  <p className="font-bold text-pine-900">{it.t}</p>
+                  <p className="font-semibold text-pine-900">{it.t}</p>
                 </li>
               ))}
             </ul>
@@ -111,7 +111,7 @@ export default function Home() {
                 <div className="absolute inset-0 -z-10 bg-gradient-to-t from-pine-950 via-pine-950/80 via-50% to-pine-950/10" />
                 <div className="flex min-h-[440px] flex-col justify-end p-8 text-white">
                   <p className="eyebrow mb-2 !text-crimson-300">{t(b.e)}</p>
-                  <h2 className="text-2xl font-bold md:text-3xl">{t(b.ti)}</h2>
+                  <h2 className="text-2xl font-semibold md:text-3xl">{t(b.ti)}</h2>
                   <p className="mt-3 max-w-md text-white/85">{t(b.tx)}</p>
                   <Link to={lp(`/donate/${c.slug}`)} className="btn btn-red mt-6 self-start">{t('common.donate')}</Link>
                 </div>
@@ -130,7 +130,7 @@ export default function Home() {
           <dl className="grid gap-px overflow-hidden rounded-xl bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
             {t('home.impact').map((it, i) => (
               <div key={i} className="bg-pine-900 p-7">
-                <dt className="font-display text-5xl font-bold text-crimson-300">{it.value}</dt>
+                <dt className="font-display text-5xl font-semibold text-crimson-300">{it.value}</dt>
                 <dd className="mt-3 text-white/80">{it.label}</dd>
               </div>
             ))}
@@ -172,7 +172,7 @@ export default function Home() {
               <Link key={i} to={lp('/videos')} className="group relative isolate block aspect-video overflow-hidden rounded-xl bg-pine-900 card-lift">
                 <div className="absolute inset-0 -z-10 zoom-img"><Img slot={`video-${i + 1}`} scene={['water', 'globe', 'sponsor'][i]} seed={i + 6} alt="" /></div>
                 <div className="absolute inset-0 -z-10 bg-pine-950/45" />
-                <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-full bg-crimson-500 text-white shadow-xl transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
+                <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-sm bg-crimson-500 text-white shadow-xl transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
                 <span className="absolute inset-x-0 bottom-0 p-4 font-semibold text-white">{title}</span>
               </Link>
             ))}
@@ -183,7 +183,7 @@ export default function Home() {
       <section className="relative isolate overflow-hidden bg-pine-800 py-16 text-white">
         <div className="container-x grid gap-10 lg:grid-cols-2 lg:items-center">
           <div>
-            <h2 className="text-2xl font-bold md:text-3xl">{t('home.ctaTitle')}</h2><p className="mt-2 max-w-xl text-white/80">{t('home.ctaText')}</p>
+            <h2 className="text-2xl font-semibold md:text-3xl">{t('home.ctaTitle')}</h2><p className="mt-2 max-w-xl text-white/80">{t('home.ctaText')}</p>
             <div className="mt-6 flex flex-wrap gap-3"><Link to={lp('/contact')} className="btn btn-red">{t('home.ctaButton')}</Link><Link to={lp('/bank-accounts')} className="btn btn-ghost">{t('home.ctaBank')}</Link></div>
           </div>
           <div className="rounded-2xl bg-white/10 p-6 ring-1 ring-white/20 text-white/85"><ContactInfo linkClass="hover:text-crimson-300" directions /></div>

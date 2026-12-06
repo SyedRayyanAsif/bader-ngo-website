@@ -43,9 +43,9 @@ export default function Gallery({ count = GALLERY.length }) {
       </ul>
       {open !== null && (
         <div role="dialog" aria-modal="true" aria-label={labels[open]} className="fixed inset-0 z-[60] flex items-center justify-center bg-pine-950/95 p-4" onClick={() => setOpen(null)}>
-          <button ref={closeRef} type="button" className="absolute end-4 top-4 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20" onClick={() => setOpen(null)} aria-label={t('gallery.close')}><X className="h-6 w-6" /></button>
-          <button type="button" className="absolute start-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20" onClick={(e) => { e.stopPropagation(); setOpen((open - 1 + n) % n); }} aria-label={t('common.previous')}><ChevronLeft className="h-6 w-6" /></button>
-          <button type="button" className="absolute end-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20" onClick={(e) => { e.stopPropagation(); setOpen((open + 1) % n); }} aria-label={t('common.nextItem')}><ChevronRight className="h-6 w-6" /></button>
+          <button ref={closeRef} type="button" className="absolute end-4 top-4 grid h-11 w-11 place-items-center rounded-sm bg-white/10 text-white hover:bg-white/20" onClick={() => setOpen(null)} aria-label={t('gallery.close')}><X className="h-6 w-6" /></button>
+          <button type="button" className="absolute start-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-sm bg-white/10 text-white hover:bg-white/20" onClick={(e) => { e.stopPropagation(); setOpen((open - 1 + n) % n); }} aria-label={t('common.previous')}><ChevronLeft className="h-6 w-6" /></button>
+          <button type="button" className="absolute end-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-sm bg-white/10 text-white hover:bg-white/20" onClick={(e) => { e.stopPropagation(); setOpen((open + 1) % n); }} aria-label={t('common.nextItem')}><ChevronRight className="h-6 w-6" /></button>
           <figure className="flex max-h-full w-full max-w-4xl flex-col items-center" onClick={(e) => e.stopPropagation()}>
             <img src={photoUrl(GALLERY[open])} alt={labels[open]} className="max-h-[78vh] w-auto max-w-full rounded-lg object-contain" />
             <figcaption className="mt-3 text-center text-white">{labels[open]}</figcaption>

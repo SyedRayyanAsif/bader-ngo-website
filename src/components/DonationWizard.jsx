@@ -105,7 +105,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
       <ol className="grid grid-cols-4 border-b border-sand-200 bg-sand-50" aria-label="Steps">
         {steps.map((s, i) => (
           <li key={i} aria-current={i === step ? 'step' : undefined} className={`flex flex-col items-center gap-1 px-1 py-3 text-center text-xs font-semibold md:flex-row md:justify-center md:gap-2 md:text-sm ${i === step ? 'text-pine-800' : i < step ? 'text-pine-600' : 'text-ink-soft/70'}`}>
-            <span className={`grid h-7 w-7 place-items-center rounded-full text-xs ${i === step ? 'bg-pine-800 text-white' : i < step ? 'bg-pine-100 text-pine-800' : 'bg-sand-200 text-ink-soft'}`}>
+            <span className={`grid h-7 w-7 place-items-center rounded-sm text-xs ${i === step ? 'bg-pine-800 text-white' : i < step ? 'bg-pine-100 text-pine-800' : 'bg-sand-200 text-ink-soft'}`}>
               {i < step ? <Check className="h-4 w-4" aria-hidden="true" /> : fmtNum(i + 1, lang)}
             </span>
             {s}
@@ -132,7 +132,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
               <legend className="mb-3 text-sm font-semibold text-pine-900">{t('wizard.amount')}</legend>
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
                 {cat.amounts.map((a) => (
-                  <button key={a} type="button" aria-pressed={custom === '' && amount === a} onClick={() => { setAmount(a); setCustom(''); }} className={`rounded-lg border py-3 text-lg font-bold transition-colors ${custom === '' && amount === a ? 'border-pine-800 bg-pine-800 text-white' : 'border-sand-200 text-pine-900 hover:border-pine-600'}`}>{money(a, lang)}</button>
+                  <button key={a} type="button" aria-pressed={custom === '' && amount === a} onClick={() => { setAmount(a); setCustom(''); }} className={`rounded-lg border py-3 text-lg font-semibold transition-colors ${custom === '' && amount === a ? 'border-pine-800 bg-pine-800 text-white' : 'border-sand-200 text-pine-900 hover:border-pine-600'}`}>{money(a, lang)}</button>
                 ))}
               </div>
               <div className="mt-3">
@@ -159,7 +159,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
 
         {step === 1 && (
           <div className="space-y-5">
-            <h3 className="text-xl font-bold text-pine-900">{t('wizard.donor')}</h3>
+            <h3 className="text-xl font-semibold text-pine-900">{t('wizard.donor')}</h3>
             <div className="grid gap-5 md:grid-cols-2">
               <Field id="w-name" label={t('wizard.fullName')} error={errors.name}>
                 <input id="w-name" autoComplete="name" className={input} value={donor.name} aria-invalid={!!errors.name} aria-describedby={errors.name ? 'w-name-err' : undefined} onChange={(e) => setDonor({ ...donor, name: e.target.value })} />
@@ -181,7 +181,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
           <div className="grid gap-8 lg:grid-cols-[1fr_320px]">
             <div className="space-y-6">
               <fieldset>
-                <legend className="mb-3 text-xl font-bold text-pine-900">{t('wizard.method')}</legend>
+                <legend className="mb-3 text-xl font-semibold text-pine-900">{t('wizard.method')}</legend>
                 <div className="grid gap-2 sm:grid-cols-2">
                   {METHODS.map(({ id, icon: I }) => (
                     <button key={id} type="button" aria-pressed={method === id} onClick={() => { setMethod(id); setErrors({}); }} className={`flex items-center gap-3 rounded-lg border px-4 py-3 text-start font-medium ${method === id ? 'border-pine-800 bg-pine-50 text-pine-900 ring-1 ring-pine-800' : 'border-sand-200 hover:border-pine-600'}`}>
@@ -217,10 +217,10 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
 
             <aside className="space-y-4" aria-label={t('wizard.summary')}>
               <div dir="ltr" className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-pine-800 to-pine-950 p-5 text-white shadow-lg">
-                <span className="absolute -end-8 -top-8 h-32 w-32 rounded-full bg-crimson-500/20" aria-hidden="true" />
+                <span className="absolute -end-8 -top-8 h-32 w-32 rounded-sm bg-crimson-500/20" aria-hidden="true" />
                 <div className="mb-8 flex items-center justify-between">
                   <span className="h-8 w-11 rounded bg-gradient-to-br from-crimson-500 to-crimson-700" aria-hidden="true" />
-                  <span className="rounded bg-white/15 px-2 py-0.5 text-[10px] font-bold tracking-widest">TEST</span>
+                  <span className="rounded bg-white/15 px-2 py-0.5 text-[10px] font-semibold tracking-widest">TEST</span>
                 </div>
                 <p className="font-mono text-lg tracking-wider">{cardDigits}</p>
                 <div className="mt-5 flex justify-between font-mono text-xs uppercase text-white/80">
@@ -235,14 +235,14 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
         {step === 3 && done && (
           <div className="space-y-6">
             <div className="flex flex-col items-center gap-3 text-center">
-              <span className="grid h-16 w-16 place-items-center rounded-full bg-pine-100 text-pine-700"><CheckCircle2 className="h-9 w-9" aria-hidden="true" /></span>
-              <h3 className="text-2xl font-bold text-pine-900" role="status">{t('wizard.successTitle')}</h3>
+              <span className="grid h-16 w-16 place-items-center rounded-sm bg-pine-100 text-pine-700"><CheckCircle2 className="h-9 w-9" aria-hidden="true" /></span>
+              <h3 className="text-2xl font-semibold text-pine-900" role="status">{t('wizard.successTitle')}</h3>
               <p className="max-w-xl text-ink-soft">{t('wizard.successText')}</p>
             </div>
             <div id="receipt" className="mx-auto max-w-xl rounded-xl border-2 border-dashed border-sand-200 bg-sand-50 p-6">
               <div className="mb-4 flex items-center justify-between border-b border-sand-200 pb-4">
-                <h4 className="text-lg font-bold text-pine-900">{t('wizard.receiptTitle')}</h4>
-                <span className="rounded bg-clay px-2 py-1 text-xs font-bold tracking-wider text-white">DEMO</span>
+                <h4 className="text-lg font-semibold text-pine-900">{t('wizard.receiptTitle')}</h4>
+                <span className="rounded bg-clay px-2 py-1 text-xs font-semibold tracking-wider text-white">DEMO</span>
               </div>
               <dl className="space-y-2.5 text-sm">
                 {[
@@ -255,7 +255,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
                 ].map(([k, v]) => (
                   <div key={k} className="flex justify-between gap-4"><dt className="text-ink-soft">{k}</dt><dd className="text-end font-semibold">{v}</dd></div>
                 ))}
-                <div className="flex justify-between border-t border-sand-200 pt-3 text-base"><dt className="font-bold">{t('wizard.total')}</dt><dd className="font-bold text-pine-800">{money(done.amount, lang)}</dd></div>
+                <div className="flex justify-between border-t border-sand-200 pt-3 text-base"><dt className="font-semibold">{t('wizard.total')}</dt><dd className="font-semibold text-pine-800">{money(done.amount, lang)}</dd></div>
               </dl>
               <p className="mt-4 text-xs text-ink-soft">{t('wizard.receiptNote')}</p>
             </div>
@@ -284,11 +284,11 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
 function Summary({ t, lang, catKey, amount, freq }) {
   return (
     <div className="rounded-xl border border-sand-200 bg-sand-50 p-4 text-sm">
-      <h4 className="mb-3 font-bold text-pine-900">{t('wizard.summary')}</h4>
+      <h4 className="mb-3 font-semibold text-pine-900">{t('wizard.summary')}</h4>
       <dl className="space-y-2">
         <div className="flex justify-between gap-3"><dt className="text-ink-soft">{t('wizard.category')}</dt><dd className="text-end font-semibold">{t(`cats.${catKey}.name`)}</dd></div>
         <div className="flex justify-between gap-3"><dt className="text-ink-soft">{t('wizard.frequency')}</dt><dd className="font-semibold">{freq === 'monthly' ? t('wizard.monthly') : t('wizard.oneTime')}</dd></div>
-        <div className="flex justify-between gap-3 border-t border-sand-200 pt-2 text-base"><dt className="font-bold">{t('wizard.total')}</dt><dd className="font-bold text-pine-800">{money(amount, lang)}</dd></div>
+        <div className="flex justify-between gap-3 border-t border-sand-200 pt-2 text-base"><dt className="font-semibold">{t('wizard.total')}</dt><dd className="font-semibold text-pine-800">{money(amount, lang)}</dd></div>
       </dl>
     </div>
   );

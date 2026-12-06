@@ -24,13 +24,13 @@ export function LangSwitch({ className = '' }) {
       lang={l}
       onClick={() => go(l)}
       aria-pressed={lang === l}
-      className={`rounded-full px-3 py-1 text-sm font-semibold transition-colors ${lang === l ? 'bg-crimson-500 text-white' : 'text-white/85 hover:text-white'}`}
+      className={`rounded-sm px-3 py-1 text-sm font-semibold transition-colors ${lang === l ? 'bg-crimson-500 text-white' : 'text-white/85 hover:text-white'}`}
     >
       {label}
     </button>
   );
   return (
-    <div role="group" aria-label={t('common.language')} className={`inline-flex items-center rounded-full bg-white/10 p-0.5 ring-1 ring-white/20 ${className}`}>
+    <div role="group" aria-label={t('common.language')} className={`inline-flex items-center rounded-sm bg-white/10 p-0.5 ring-1 ring-white/20 ${className}`}>
       {btn('en', 'English')}
       {btn('tr', 'Türkçe')}
     </div>
@@ -115,7 +115,7 @@ export default function Header() {
         <Link to={lp('')} className="flex items-center gap-3" aria-label="BADER">
           <LogoMark className="h-14 w-14" />
           <span className="leading-tight">
-            <span className="block font-display text-2xl font-bold tracking-wide text-pine-900">BADER</span>
+            <span className="block font-display text-2xl font-semibold tracking-wide text-pine-900">BADER</span>
             <span className="hidden text-[11px] font-medium uppercase tracking-wider text-ink-soft sm:block">Bangladesh · Arakan</span>
           </span>
         </Link>
@@ -132,7 +132,7 @@ export default function Header() {
           </Dropdown>
           <NavLink to={lp('/activities')} className={link}>{t('nav.activities')}</NavLink>
           <Dropdown id="donate" label={t('nav.donate')} open={open} setOpen={setOpen} panelClass="w-[640px]">
-            <p className="px-3 pb-2 pt-1 text-xs font-bold uppercase tracking-wider text-crimson-700">{t('nav.allCategories')}</p>
+            <p className="px-3 pb-2 pt-1 text-xs font-semibold uppercase tracking-wider text-crimson-700">{t('nav.allCategories')}</p>
             <div className="grid grid-cols-2 gap-x-2">
               {CATEGORIES.map((c) => (
                 <Link key={c.key} to={lp(`/donate/${c.slug}`)} className="flex items-center gap-3 rounded-md px-3 py-2 text-sm hover:bg-pine-50">
