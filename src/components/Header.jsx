@@ -116,7 +116,6 @@ export default function Header() {
           <LogoMark className="h-14 w-14" />
           <span className="leading-tight">
             <span className="block font-display text-2xl font-semibold tracking-wide text-pine-900">BADER</span>
-            <span className="hidden text-[11px] font-medium uppercase tracking-wider text-ink-soft sm:block">Bangladesh · Arakan</span>
           </span>
         </Link>
 

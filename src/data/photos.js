@@ -27,9 +27,15 @@ export const PHOTOS = {
   // donation categories (only subjects that match the photo)
   'cat-orphan': IMG.orphanGroup, 'cat-orphan-2': IMG.orphanMan,
   'cat-sponsor': IMG.sponsorBanner, 'cat-sponsor-2': IMG.sponsorHandover, 'cat-sponsor-3': IMG.sponsorChildren, 'cat-sponsor-4': IMG.sponsorBoys,
-  'cat-food': IMG.foodOil, 'cat-food-2': IMG.foodBoy, 'cat-food-3': IMG.foodVolunteer,
+  'cat-food': { ...IMG.foodBoy, pos: 'center 4%' }, 'cat-food-2': IMG.foodOil, 'cat-food-3': IMG.foodVolunteer,
   // homepage and about
   'home-about': IMG.sponsorHandover, 'home-banner-orphan': IMG.sponsorChildren,
   'about-hero': IMG.sponsorBanner, 'about-1': IMG.sponsorBanner, 'about-2': IMG.foodVolunteer,
 };
+// Page banners: real photographs (landscape) so every page opens with a full-width photo.
+Object.assign(PHOTOS, {
+  'donate-hero': IMG.orphanGroup, 'vision-hero': IMG.orphanGroup, 'mission-hero': IMG.sponsorChildren, 'board-hero': IMG.sponsorBoys,
+  'activities-hero': IMG.sponsorChildren, 'contact-hero': IMG.orphanMan, 'gallery-hero': IMG.orphanGroup, 'news-hero': IMG.sponsorBoys,
+  'announcement-hero': IMG.sponsorBanner, 'announcements-hero': IMG.sponsorBanner, 'videos-hero': IMG.sponsorChildren, 'faq-hero': IMG.orphanMan, 'bank-hero': IMG.sponsorBoys,
+});
 export const LOGO_FILE = 'logo.png';
