@@ -23,7 +23,7 @@ export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.s
 
 export const PHOTOS = {
   // homepage slideshow
-  hero: IMG.orphanGroup, 'hero-2': IMG.sponsorBanner, 'hero-3': IMG.foodVolunteer, 'hero-4': IMG.sponsorChildren,
+  hero: IMG.orphanGroup, 'hero-2': IMG.sponsorBanner, 'hero-3': IMG.sponsorBoys, 'hero-4': IMG.sponsorChildren,
   // donation categories (only subjects that match the photo)
   'cat-orphan': IMG.orphanGroup, 'cat-orphan-2': IMG.orphanMan,
   'cat-sponsor': IMG.sponsorBanner, 'cat-sponsor-2': IMG.sponsorHandover, 'cat-sponsor-3': IMG.sponsorChildren, 'cat-sponsor-4': IMG.sponsorBoys,

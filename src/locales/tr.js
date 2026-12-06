@@ -31,7 +31,7 @@ export default {
     heroSlides: [
       { kicker: 'Yetim Yardımı', title: 'Yanında durduğumuz çocukların gülüşleri', scene: 'children', cat: 'orphan' },
       { kicker: 'Yetim Hamiliği', title: 'Hamilik dağıtımında gönüllülerimiz', scene: 'sponsor', cat: 'sponsor' },
-      { kicker: 'Gıda Yardımı', title: 'Ailelere ulaştırılan gıda kolileri', scene: 'food', cat: 'food' },
+      { kicker: 'Hamilik Hediyeleri', title: 'Harçlıklarını alan erkek çocuklar', scene: 'sponsor', cat: 'sponsor' },
       { kicker: 'Yardım Dağıtımı', title: 'Hediyelerini alan çocuklar', scene: 'sponsor', cat: 'sponsor' },
     ],
     slideshow: 'Öne çıkan fotoğraflar', slidePause: 'Gösteriyi duraklat', slidePlay: 'Gösteriyi oynat',

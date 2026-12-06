@@ -3,17 +3,19 @@ import { useTranslation } from 'react-i18next';
 import { ArrowRight, Quote, Play } from 'lucide-react';
 import { CATEGORIES, FEATURED, byKey } from '../data/categories';
 import { NEWS } from '../data/news';
-import { useLp, usePageTitle } from '../lib/lp';
+import { useLp, useLang, usePageTitle } from '../lib/lp';
 import Img from '../components/Img';
 import SectionHeading from '../components/SectionHeading';
 import { CampaignBanner, CategoryTile, NewsCard } from '../components/Cards';
 import Gallery from '../components/Gallery';
 import HeroSlideshow from '../components/HeroSlideshow';
 import ContactInfo from '../components/ContactInfo';
+import { MAP_EMBED } from '../data/contact';
 
 export default function Home() {
   const { t } = useTranslation();
   const lp = useLp();
+  const lang = useLang();
   usePageTitle('', t('home.heroText'));
   const feat = FEATURED.map((k) => byKey(k));
   const water = byKey('water');
@@ -186,7 +188,10 @@ export default function Home() {
             <h2 className="text-2xl font-semibold md:text-3xl">{t('home.ctaTitle')}</h2><p className="mt-2 max-w-xl text-white/80">{t('home.ctaText')}</p>
             <div className="mt-6 flex flex-wrap gap-3"><Link to={lp('/contact')} className="btn btn-red">{t('home.ctaButton')}</Link><Link to={lp('/bank-accounts')} className="btn btn-ghost">{t('home.ctaBank')}</Link></div>
           </div>
-          <div className="rounded-2xl bg-white/10 p-6 ring-1 ring-white/20 text-white/85"><ContactInfo linkClass="hover:text-crimson-300" directions /></div>
+          <div className="space-y-4">
+            <div className="bg-white/10 p-6 ring-1 ring-white/20 text-white/85"><ContactInfo linkClass="hover:text-crimson-300" directions /></div>
+            <iframe title={t('contact.mapTitle')} loading="lazy" className="h-64 w-full border-0 bg-sand-100" allowFullScreen referrerPolicy="no-referrer-when-downgrade" src={MAP_EMBED(lang)} />
+          </div>
         </div>
       </section>
     </>

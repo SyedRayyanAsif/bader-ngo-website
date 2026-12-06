@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { MapPin, Phone, Mail, Clock, Navigation, Copy, Check, AlertTriangle, CheckCircle2 } from 'lucide-react';
-import { usePageTitle } from '../lib/lp';
+import { usePageTitle, useLang } from '../lib/lp';
 import PageHero from '../components/PageHero';
 import { ORG_NAME, ADDRESS, PHONE, EMAILS, MAP_EMBED, MAP_DIRECTIONS, MAP_OPEN } from '../data/contact';
 
@@ -9,6 +9,7 @@ const input = 'w-full rounded-lg border border-sand-200 bg-white px-4 py-3 focus
 
 export function Contact() {
   const { t } = useTranslation();
+  const lang = useLang();
   usePageTitle(t('contact.title'), t('contact.lead'));
   const [f, setF] = useState({ name: '', email: '', subject: '', message: '' });
   const [err, setErr] = useState({});
@@ -70,7 +71,7 @@ export function Contact() {
               </div>
             </div>
             <div className="overflow-hidden rounded-xl border border-sand-200 bg-sand-100">
-              <iframe title={t('contact.mapTitle')} loading="lazy" className="h-80 w-full md:h-[440px]" allowFullScreen referrerPolicy="no-referrer-when-downgrade" src={MAP_EMBED} />
+              <iframe title={t('contact.mapTitle')} loading="lazy" className="h-80 w-full md:h-[440px]" allowFullScreen referrerPolicy="no-referrer-when-downgrade" src={MAP_EMBED(lang)} />
             </div>
           </div>
         </div>

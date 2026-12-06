@@ -31,7 +31,7 @@ export default {
     heroSlides: [
       { kicker: 'Orphan Support', title: 'Smiles of the children we stand beside', scene: 'children', cat: 'orphan' },
       { kicker: 'Orphan Sponsorship', title: 'Our volunteers at a sponsorship distribution', scene: 'sponsor', cat: 'sponsor' },
-      { kicker: 'Food Aid', title: 'Food parcels delivered to families', scene: 'food', cat: 'food' },
+      { kicker: 'Sponsorship Gifts', title: 'Boys receiving their cash gifts', scene: 'sponsor', cat: 'sponsor' },
       { kicker: 'Aid Distribution', title: 'Children receiving their gifts', scene: 'sponsor', cat: 'sponsor' },
     ],
     slideshow: 'Featured photographs', slidePause: 'Pause slideshow', slidePlay: 'Play slideshow',
