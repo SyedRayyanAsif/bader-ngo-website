@@ -53,7 +53,7 @@ export default function HeroSlideshow() {
         </div>
       ))}
       <p className="sr-only" aria-live={paused ? 'polite' : 'off'}>{slides[i].title}</p>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-pine-950/95 via-pine-950/75 to-pine-950/45 lg:bg-gradient-to-r lg:from-pine-950/85 lg:via-pine-950/55 lg:to-pine-950/10" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/95 via-black/75 to-black/45 lg:bg-gradient-to-r lg:from-black/85 lg:via-black/55 lg:to-black/10" />
 
       <div className="container-x flex min-h-[560px] items-center pb-6 pt-14 md:min-h-[calc(100vh-9rem)] md:max-h-[820px]">
         <div className="max-w-2xl">

@@ -33,8 +33,8 @@ export default function Gallery({ count = GALLERY.length }) {
           <li key={p.src} className="mb-3 break-inside-avoid">
             <button type="button" onClick={(e) => { trigger.current = e.currentTarget; setOpen(i); }} className="group relative block w-full overflow-hidden rounded-lg zoom-img" aria-label={labels[i]}>
               <img src={photoUrl(p)} width={p.w} height={p.h} alt={labels[i]} loading="lazy" decoding="async" className="h-auto w-full" />
-              <span className="absolute inset-0 bg-pine-950/0 transition-colors group-hover:bg-pine-950/35" />
-              <span className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-pine-950/80 to-transparent p-3 text-start text-sm font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+              <span className="absolute inset-0 bg-black/0 transition-colors group-hover:bg-black/35" />
+              <span className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/80 to-transparent p-3 text-start text-sm font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
                 {labels[i]}<Maximize2 className="h-4 w-4" aria-hidden="true" />
               </span>
             </button>
@@ -42,7 +42,7 @@ export default function Gallery({ count = GALLERY.length }) {
         ))}
       </ul>
       {open !== null && (
-        <div role="dialog" aria-modal="true" aria-label={labels[open]} className="fixed inset-0 z-[60] flex items-center justify-center bg-pine-950/95 p-4" onClick={() => setOpen(null)}>
+        <div role="dialog" aria-modal="true" aria-label={labels[open]} className="fixed inset-0 z-[60] flex items-center justify-center bg-black/95 p-4" onClick={() => setOpen(null)}>
           <button ref={closeRef} type="button" className="absolute end-4 top-4 grid h-11 w-11 place-items-center rounded-sm bg-white/10 text-white hover:bg-white/20" onClick={() => setOpen(null)} aria-label={t('gallery.close')}><X className="h-6 w-6" /></button>
           <button type="button" className="absolute start-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-sm bg-white/10 text-white hover:bg-white/20" onClick={(e) => { e.stopPropagation(); setOpen((open - 1 + n) % n); }} aria-label={t('common.previous')}><ChevronLeft className="h-6 w-6" /></button>
           <button type="button" className="absolute end-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-sm bg-white/10 text-white hover:bg-white/20" onClick={(e) => { e.stopPropagation(); setOpen((open + 1) % n); }} aria-label={t('common.nextItem')}><ChevronRight className="h-6 w-6" /></button>

@@ -12,7 +12,7 @@ export function CategoryTile({ cat, seed = 0, tall = false }) {
   return (
     <Link to={lp(`/donate/${cat.slug}`)} className={`group relative isolate block overflow-hidden rounded-xl bg-pine-900 card-lift ${tall ? 'aspect-[4/5]' : 'aspect-[4/3]'}`}>
       <div className="absolute inset-0 -z-10 zoom-img"><Img slot={`cat-${cat.key}`} scene={cat.scene} seed={seed} alt="" /></div>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-pine-950 via-pine-950/70 via-45% to-pine-950/0" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/70 via-45% to-black/0" />
       <div className="flex h-full flex-col justify-end p-5 text-white">
         <span className="mb-3 grid h-10 w-10 place-items-center rounded-lg bg-crimson-500 text-white"><CatIcon name={cat.icon} /></span>
         <h3 className="text-xl font-semibold md:text-2xl">{t(`cats.${cat.key}.name`)}</h3>
@@ -77,7 +77,7 @@ export function CampaignBanner({ eyebrow, title, text, scene, slot, to, seed = 0
   return (
     <section className="relative isolate overflow-hidden bg-pine-900">
       <div className="absolute inset-0 -z-10 zoom-img"><Img slot={slot} scene={scene} seed={seed} alt="" /></div>
-      <div className={`absolute inset-0 -z-10 bg-gradient-to-t from-pine-950/95 via-pine-950/70 to-pine-950/30 ${flip ? 'md:bg-gradient-to-l' : 'md:bg-gradient-to-r'} md:from-pine-950/90 md:via-pine-950/60 md:to-transparent`} />
+      <div className={`absolute inset-0 -z-10 bg-gradient-to-t from-black/95 via-black/70 to-black/30 ${flip ? 'md:bg-gradient-to-l' : 'md:bg-gradient-to-r'} md:from-black/90 md:via-black/60 md:to-transparent`} />
       <div className={`container-x flex min-h-[380px] items-center py-14 ${flip ? 'justify-end' : ''}`}>
         <div className={`max-w-xl ${flip ? 'md:text-end' : ''}`}>
           <p className="eyebrow mb-3 !text-crimson-300">{eyebrow}</p>

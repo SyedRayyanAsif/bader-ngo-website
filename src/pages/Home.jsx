@@ -121,7 +121,7 @@ export default function Home() {
             return (
               <article key={b.k} className="group relative isolate overflow-hidden rounded-2xl bg-pine-900 card-lift">
                 <div className="absolute inset-0 -z-10 zoom-img"><Img slot={`cat-${c.key}`} scene={c.scene} seed={b.seed} alt="" /></div>
-                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-pine-950 via-pine-950/80 via-50% to-pine-950/10" />
+                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/80 via-50% to-black/10" />
                 <div className="flex min-h-[440px] flex-col justify-end p-8 text-white">
                   <p className="eyebrow mb-2 !text-crimson-300">{t(b.e)}</p>
                   <h2 className="text-2xl font-semibold md:text-3xl">{t(b.ti)}</h2>
@@ -184,7 +184,7 @@ export default function Home() {
             {VIDEOS.map((v, i) => (
               <Link key={v.key} to={lp('/videos')} className="group relative isolate block aspect-video overflow-hidden bg-pine-900 card-lift">
                 <div className="absolute inset-0 -z-10 zoom-img"><img src={`${import.meta.env.BASE_URL}${v.poster}`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" /></div>
-                <div className="absolute inset-0 -z-10 bg-pine-950/45" />
+                <div className="absolute inset-0 -z-10 bg-black/45" />
                 <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-sm bg-crimson-500 text-white transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
                 <span className="absolute inset-x-0 bottom-0 p-4 font-semibold text-white">{t('videos.items')[i].title}</span>
               </Link>
