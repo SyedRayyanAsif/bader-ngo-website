@@ -148,6 +148,7 @@ export default function Header() {
               <Link to={lp('/announcements')} className={sub}>{t('nav.announcements')}</Link>
               <Link to={lp('/gallery')} className={sub}>{t('nav.gallery')}</Link>
               <Link to={lp('/videos')} className={sub}>{t('nav.videos')}</Link>
+              <Link to={lp('/blog')} className={sub}>{t('nav.blog')}</Link>
             </div>
           </Dropdown>
           <NavLink to={lp('/contact')} className={link}>{t('nav.contact')}</NavLink>
@@ -192,6 +193,7 @@ export default function Header() {
               <Link to={lp('/announcements')} className="block px-3 py-2">{t('nav.announcements')}</Link>
               <Link to={lp('/gallery')} className="block px-3 py-2">{t('nav.gallery')}</Link>
               <Link to={lp('/videos')} className="block px-3 py-2">{t('nav.videos')}</Link>
+              <Link to={lp('/blog')} className="block px-3 py-2">{t('nav.blog')}</Link>
               <Link to={lp('/faq')} className="block px-3 py-2">{t('nav.faq')}</Link>
               <Link to={lp('/bank-accounts')} className="block px-3 py-2">{t('nav.bank')}</Link>
             </li>

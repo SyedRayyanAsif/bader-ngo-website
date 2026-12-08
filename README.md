@@ -38,3 +38,18 @@ Have a native Turkish speaker proofread tr.js before the client sees it.
 - The homepage slideshow is `src/components/HeroSlideshow.jsx` (auto-advance, loop, arrows, indicators, pause, swipe, reduced-motion aware).
 - Official contact details and the Google Maps embed/directions links are in `src/data/contact.js`.
   The first email is kept exactly as supplied (`bader.org.tr1@gmail..com`, double dot) and must be confirmed with the client.
+
+## Adding a blog post (no code needed)
+1. On GitHub open `src/content/blog` and choose Add file, Create new file.
+2. Name it `your-post-slug.en.md` (English) and, for the Turkish version, `your-post-slug.tr.md`. The slug before the language must match.
+3. Start the file with this header, then write the article in Markdown below it:
+```
+---
+title: Your title
+date: 2026-12-09
+excerpt: One or two sentences shown in the blog list and in search results.
+image: images/orphans/children-group-peace-signs.jpg
+draft: false
+---
+```
+4. Commit. The site rebuilds and publishes in about one minute. Posts dated in the future stay hidden until that date. Set `draft: true` to hide a post.

@@ -9,6 +9,7 @@ import { About, Vision, Mission, Board } from './pages/Static';
 import Activities from './pages/Activities';
 import CategoryPage, { DonateIndex } from './pages/Donate';
 import { News, GalleryPage, Videos, Faq } from './pages/Media';
+import { BlogList, BlogPost } from './pages/Blog';
 import { Contact, Bank } from './pages/Contact';
 import NotFound from './pages/NotFound';
 
@@ -59,6 +60,8 @@ export default function App() {
           <Route path="announcements" element={<News type="announcement" />} />
           <Route path="gallery" element={<GalleryPage />} />
           <Route path="videos" element={<Videos />} />
+          <Route path="blog" element={<BlogList />} />
+          <Route path="blog/:slug" element={<BlogPost />} />
           <Route path="faq" element={<Faq />} />
           <Route path="contact" element={<Contact />} />
           <Route path="bank-accounts" element={<Bank />} />

@@ -15,11 +15,15 @@ export const IMG = {
   sponsorHandover: P('images/orphan-sponsorship/sponsorship-parcel-handover-volunteers.jpg', 960, 1280, 'center 30%'),
   foodBoy: P('images/food-aid/food-parcel-boy-with-cash-note.jpg', 960, 1280, 'center 30%'),
   foodOil: P('images/food-aid/food-parcel-blanket-cooking-oil.jpg', 960, 1280, 'center 30%'),
+  water: P('images/water/water-well-sadirvan-boys-washing-at-taps.jpg', 1156, 868, 'center 45%'),
+  qurban: P('images/qurban/qurban-organisation-2021-volunteer-with-goat.jpg', 1992, 920, 'center 50%'),
+  quran: P('images/quran/boys-reading-quran-in-classroom.jpg', 1156, 868, 'center 40%'),
+  mosqueHall: P('images/mosque/boys-seated-with-books-in-mosque-hall.jpg', 1156, 868, 'center 50%'),
   foodVolunteer: P('images/food-aid/food-parcel-volunteer-maroon-blanket.jpg', 960, 1280, 'center 30%'),
 };
 
 /** Gallery order (captions live in locales: gallery.photos, same order). */
-export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer];
+export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer, IMG.water, IMG.qurban, IMG.quran, IMG.mosqueHall];
 
 export const PHOTOS = {
   // homepage slideshow
@@ -33,11 +37,11 @@ export const PHOTOS = {
   'about-hero': IMG.sponsorBanner, 'about-1': IMG.sponsorBanner, 'about-2': IMG.foodVolunteer,
 };
 // News: only where the photo matches the story
-Object.assign(PHOTOS, { 'news-sponsor': IMG.sponsorBanner });
+Object.assign(PHOTOS, { 'news-sponsor': IMG.sponsorBanner, 'news-su': IMG.water, 'cat-water': IMG.water, 'cat-qurban': IMG.qurban, 'cat-quran': IMG.quran, 'cat-mosque': IMG.mosqueHall });
 // Page banners: real photographs (landscape) so every page opens with a full-width photo.
 Object.assign(PHOTOS, {
   'donate-hero': IMG.orphanGroup, 'vision-hero': IMG.orphanGroup, 'mission-hero': IMG.sponsorChildren, 'board-hero': IMG.sponsorBoys,
   'activities-hero': IMG.sponsorChildren, 'contact-hero': IMG.orphanMan, 'gallery-hero': IMG.orphanGroup, 'news-hero': IMG.sponsorBoys,
-  'announcement-hero': IMG.sponsorBanner, 'announcements-hero': IMG.sponsorBanner, 'videos-hero': IMG.sponsorChildren, 'faq-hero': IMG.orphanMan, 'bank-hero': IMG.sponsorBoys,
+  'announcement-hero': IMG.sponsorBanner, 'announcements-hero': IMG.sponsorBanner, 'videos-hero': IMG.sponsorChildren, 'blog-hero': IMG.orphanMan, 'faq-hero': IMG.orphanMan, 'bank-hero': IMG.sponsorBoys,
 });
 export const LOGO_FILE = 'logo.png';

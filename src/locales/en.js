@@ -20,7 +20,7 @@ export default {
   nav: {
     home: 'Home', about: 'About Us', vision: 'Our Vision', mission: 'Our Mission', board: 'Board of Directors',
     activities: 'Our Activities', donate: 'Donate', news: 'News', announcements: 'Announcements', gallery: 'Photo Gallery',
-    videos: 'Videos', faq: 'FAQ', contact: 'Contact', bank: 'Our Bank Accounts', media: 'Media',
+    videos: 'Videos', blog: 'Blog', faq: 'FAQ', contact: 'Contact', bank: 'Our Bank Accounts', media: 'Media',
     allCategories: 'All donation categories', quick: 'Quick donate',
   },
   home: {
@@ -151,7 +151,8 @@ export default {
       projeler: 'Aid Projects',
     },
   },
-  gallery: { title: 'Photo Gallery', lead: 'Selected snapshots from our areas of activity.', note: 'Photographs from BADER’s aid work. Captions describe what is visible and should be confirmed by BADER.', close: 'Close', photos: ['Children smiling and making peace signs', 'A man holding a young child', 'Volunteers in BADER vests at a sponsorship distribution (2024)', 'Children receiving cash gifts at the sponsorship distribution', 'Boys receiving cash gifts', 'Volunteers handing over a sponsorship parcel', 'A boy with a food parcel and a cash note', 'A food parcel with a blanket and cooking oil', 'A volunteer with a food parcel and a maroon blanket'], items: ['Water well work', 'Mosque construction', 'Orphan support', 'Quran aid', 'Qurban aid', 'Ramadan aid', 'Food aid', 'Emergency relief', 'Education support', 'Healthcare aid', 'Humanitarian aid', 'Sadaqah'] },
+  gallery: { title: 'Photo Gallery', lead: 'Selected snapshots from our areas of activity.', note: 'Photographs from BADER’s aid work. Captions describe what is visible and should be confirmed by BADER.', close: 'Close', photos: ['Children smiling and making peace signs', 'A man holding a young child', 'Volunteers in BADER vests at a sponsorship distribution (2024)', 'Children receiving cash gifts at the sponsorship distribution', 'Boys receiving cash gifts', 'Volunteers handing over a sponsorship parcel', 'A boy with a food parcel and a cash note', 'A food parcel with a blanket and cooking oil', 'A volunteer with a food parcel and a maroon blanket', 'Boys at a BADER tube well and ablution fountain (şadırvan), 2021', 'Qurban organisation 2021: a volunteer with a sacrificial goat', 'Boys reading the Quran in a classroom', 'Boys seated with books in a hall'], items: ['Water well work', 'Mosque construction', 'Orphan support', 'Quran aid', 'Qurban aid', 'Ramadan aid', 'Food aid', 'Emergency relief', 'Education support', 'Healthcare aid', 'Humanitarian aid', 'Sadaqah'] },
+  blog: { title: 'Blog', lead: 'Stories, guides and updates from BADER.', readMore: 'Read more', back: 'Back to the blog', minRead: '{{n}} min read', empty: 'No posts yet. Please check back soon.', missingTitle: 'Post not found', missing: 'This post does not exist or is not published yet.', missingOtherLang: 'This post is not available in this language yet. Please switch language or go back to the blog.' },
   videos: { title: 'Videos', lead: 'Videos about BADER’s activities.', watchTitle: 'Watch the video', unsupported: 'Your browser cannot play this video.', items: [
     { title: 'A mosque and its community', text: 'Aerial and interior footage of a mosque, its prayer hall and the congregation.' },
     { title: 'Visiting the orphanage', text: 'BADER volunteers and guests meet the children and students and tour the building.' },
