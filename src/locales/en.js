@@ -152,7 +152,11 @@ export default {
     },
   },
   gallery: { title: 'Photo Gallery', lead: 'Selected snapshots from our areas of activity.', note: 'Photographs from BADER’s aid work. Captions describe what is visible and should be confirmed by BADER.', close: 'Close', photos: ['Children smiling and making peace signs', 'A man holding a young child', 'Volunteers in BADER vests at a sponsorship distribution (2024)', 'Children receiving cash gifts at the sponsorship distribution', 'Boys receiving cash gifts', 'Volunteers handing over a sponsorship parcel', 'A boy with a food parcel and a cash note', 'A food parcel with a blanket and cooking oil', 'A volunteer with a food parcel and a maroon blanket'], items: ['Water well work', 'Mosque construction', 'Orphan support', 'Quran aid', 'Qurban aid', 'Ramadan aid', 'Food aid', 'Emergency relief', 'Education support', 'Healthcare aid', 'Humanitarian aid', 'Sadaqah'] },
-  videos: { title: 'Videos', lead: 'Videos about BADER’s activities.', note: 'Video links will be added to these slots once they are received from BADER.', demo: 'Sample video slot', items: ['Our water well work', 'Brotherhood Meetings', 'Call to sponsor an orphan'], modalText: 'This is a video placeholder. It will play here once a real video link is added.' },
+  videos: { title: 'Videos', lead: 'Videos about BADER’s activities.', watchTitle: 'Watch the video', unsupported: 'Your browser cannot play this video.', items: [
+    { title: 'A mosque and its community', text: 'Aerial and interior footage of a mosque, its prayer hall and the congregation.' },
+    { title: 'Visiting the orphanage', text: 'BADER volunteers and guests meet the children and students and tour the building.' },
+    { title: 'BADER in Bangladesh', text: 'A BADER mosque project in Bangladesh, including its ablution fountain (şadırvan).' },
+  ] },
   faqPage: {
     title: 'Frequently Asked Questions', lead: 'Short answers to what you may be wondering.',
     items: [

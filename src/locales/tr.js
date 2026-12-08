@@ -152,7 +152,11 @@ export default {
     },
   },
   gallery: { title: 'Fotoğraf Galerisi', lead: 'Faaliyet alanlarımızdan seçilmiş kareler.', note: 'BADER’in yardım çalışmalarından fotoğraflar. Alt yazılar görüneni anlatır; BADER tarafından doğrulanmalıdır.', close: 'Kapat', photos: ['Gülümseyen ve barış işareti yapan çocuklar', 'Küçük bir çocuğu kucağında tutan bir adam', 'Hamilik dağıtımında BADER yelekli gönüllüler (2024)', 'Hamilik dağıtımında harçlık alan çocuklar', 'Harçlık alan erkek çocuklar', 'Hamilik kolisini teslim eden gönüllüler', 'Gıda kolisi ve harçlıkla bir çocuk', 'Battaniye ve yağ bulunan gıda kolisi', 'Gıda kolisi ve bordo battaniyeyle bir gönüllü'], items: ['Su kuyusu çalışması', 'Camii yapımı', 'Yetim yardımı', 'Kur’an-ı Kerim ikramı', 'Kurban yardımı', 'Ramazan yardımı', 'Gıda yardımı', 'Acil yardım', 'Eğitim desteği', 'Sağlık yardımı', 'İnsani yardım', 'Sadaka'] },
-  videos: { title: 'Videolar', lead: 'BADER’in faaliyetlerini anlatan videolar.', note: 'Video bağlantıları BADER’den alındığında bu alanlara eklenecektir.', demo: 'Örnek video alanı', items: ['Su kuyusu çalışmalarımız', 'Kardeşlik Buluşmaları', 'Yetim hamiliği çağrısı'], modalText: 'Bu alan bir video yer tutucusudur. Gerçek video bağlantısı eklendiğinde burada oynatılacaktır.' },
+  videos: { title: 'Videolar', lead: 'BADER’in faaliyetlerini anlatan videolar.', watchTitle: 'Videoyu izleyin', unsupported: 'Tarayıcınız bu videoyu oynatamıyor.', items: [
+    { title: 'Bir cami ve cemaati', text: 'Bir caminin, ibadet salonunun ve cemaatin havadan ve içeriden görüntüleri.' },
+    { title: 'Yetimhane ziyareti', text: 'BADER gönüllüleri ve misafirler çocuk ve öğrencilerle buluşuyor, binayı geziyor.' },
+    { title: 'BADER Bangladeş’te', text: 'Bangladeş’te bir BADER cami projesi ve şadırvanı.' },
+  ] },
   faqPage: {
     title: 'Sıkça Sorulan Sorular', lead: 'Merak ettikleriniz için kısa yanıtlar.',
     items: [

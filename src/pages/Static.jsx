@@ -4,6 +4,8 @@ import { Check, UserRound, Heart, Users, Compass } from 'lucide-react';
 import { useLp, usePageTitle } from '../lib/lp';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
+import VideoPlayer from '../components/VideoPlayer';
+import { videoIndex } from '../data/videos';
 import Img from '../components/Img';
 
 export function About() {
@@ -34,6 +36,9 @@ export function About() {
         </div>
       </section>
       <section className="py-16">
+        <div className="container-x"><h2 className="mb-6 text-2xl font-semibold text-pine-900">{t('videos.watchTitle')}</h2><div className="max-w-3xl"><VideoPlayer index={videoIndex('bader')} headingLevel="h3" /></div></div>
+      </section>
+      <section className="bg-white py-16">
         <div className="container-x grid gap-12 lg:grid-cols-2">
           <div className="aspect-[4/3] overflow-hidden rounded-2xl zoom-img"><Img slot="about-2" scene="food" seed={3} alt="" /></div>
           <div>

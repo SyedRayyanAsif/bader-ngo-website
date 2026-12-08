@@ -6,6 +6,9 @@ import { useLp, usePageTitle } from '../lib/lp';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
 import { PHOTOS } from '../data/photos';
+import VideoPlayer from '../components/VideoPlayer';
+import { VIDEOS } from '../data/videos';
+import { Fragment } from 'react';
 import Img from '../components/Img';
 import DonationWizard from '../components/DonationWizard';
 import FaqList from '../components/FaqList';
@@ -60,6 +63,7 @@ export default function CategoryPage() {
   const others = CATEGORIES.filter((c) => c !== cat).slice(idx % 6, (idx % 6) + 3);
   const extraScene = { water: 'children', mosque: 'children', orphan: 'school', food: 'qurban', humanitarian: 'tents' }[cat.key] || cat.scene;
 
+  const videoIdx = VIDEOS.findIndex((v) => v.cat === cat.key);
   const real = [2, 3, 4].map((n) => `cat-${cat.key}-${n}`).filter((sl) => PHOTOS[sl]);
   const blocks = {
     intro: () => (
@@ -145,7 +149,14 @@ export default function CategoryPage() {
         crumbs={[{ label: t('nav.donate'), to: lp('/donate') }, { label: t(`${k}.name`) }]}>
         <a href="#donate" className="btn btn-red">{t('common.donateNow')}</a>
       </PageHero>
-      {cat.blocks.map((b) => blocks[b]())}
+      {cat.blocks.map((b, i) => (
+        <Fragment key={b}>
+          {blocks[b]()}
+          {i === 0 && videoIdx >= 0 && (
+            <section className="bg-white py-14"><div className="container-x"><h2 className="mb-6 text-2xl font-semibold text-pine-900">{t('videos.watchTitle')}</h2><div className="max-w-3xl"><VideoPlayer index={videoIdx} headingLevel="h3" /></div></div></section>
+          )}
+        </Fragment>
+      ))}
       <section className="bg-white py-16">
         <div className="container-x">
           <SectionHeading title={t('nav.allCategories')} />
