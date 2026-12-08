@@ -4,7 +4,7 @@ import { X, ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react';
 import { GALLERY } from '../data/photos';
 import { photoUrl } from './Img';
 
-/** Masonry gallery of the real BADER photographs (shown at their natural proportions, never stretched). */
+/** Uniform 4:3 gallery of the real BADER photographs (shown at their natural proportions, never stretched). */
 export default function Gallery({ count = GALLERY.length }) {
   const { t } = useTranslation();
   const labels = t('gallery.photos');
@@ -28,11 +28,11 @@ export default function Gallery({ count = GALLERY.length }) {
 
   return (
     <>
-      <ul className="columns-2 gap-3 md:columns-3">
+      <ul className="grid grid-cols-2 gap-3 md:grid-cols-3">
         {GALLERY.slice(0, n).map((p, i) => (
-          <li key={p.src} className="mb-3 break-inside-avoid">
-            <button type="button" onClick={(e) => { trigger.current = e.currentTarget; setOpen(i); }} className="group relative block w-full overflow-hidden rounded-lg zoom-img" aria-label={labels[i]}>
-              <img src={photoUrl(p)} width={p.w} height={p.h} alt={labels[i]} loading="lazy" decoding="async" className="h-auto w-full" />
+          <li key={p.src}>
+            <button type="button" onClick={(e) => { trigger.current = e.currentTarget; setOpen(i); }} className="group relative block aspect-[4/3] w-full overflow-hidden rounded-lg zoom-img bg-sand-100" aria-label={labels[i]}>
+              <img src={photoUrl(p)} width={p.w} height={p.h} alt={labels[i]} loading="lazy" decoding="async" style={{ objectPosition: p.pos }} className={`h-full w-full ${p.w / p.h < 1.15 || p.w / p.h > 1.5 ? 'object-contain' : 'object-cover'}`} />
               <span className="absolute inset-0 bg-black/0 transition-colors group-hover:bg-black/35" />
               <span className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/80 to-transparent p-3 text-start text-sm font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
                 {labels[i]}<Maximize2 className="h-4 w-4" aria-hidden="true" />

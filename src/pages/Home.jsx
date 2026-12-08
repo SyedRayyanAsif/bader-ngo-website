@@ -51,8 +51,8 @@ export default function Home() {
       <section className="bg-white py-20">
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <div className="relative">
-            <div className="aspect-[4/3] overflow-hidden rounded-2xl zoom-img shadow-2xl shadow-pine-950/20"><Img slot="home-about" scene="hands" seed={2} alt="" /></div>
-            <div className="absolute -bottom-6 end-4 hidden rounded-xl bg-pine-800 p-5 text-white shadow-xl md:block">
+            <div className="aspect-[4/3] overflow-hidden rounded-2xl zoom-img"><Img slot="home-about" scene="hands" seed={2} alt="" /></div>
+            <div className="absolute -bottom-6 end-4 hidden rounded-xl bg-pine-800 p-5 text-white md:block">
               <p className="font-display text-4xl font-semibold text-crimson-300">{t('home.impact.1.value')}</p>
               <p className="mt-1 max-w-[180px] text-sm text-white/85">{t('home.impact.1.label')}</p>
             </div>

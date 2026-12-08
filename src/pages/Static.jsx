@@ -118,7 +118,7 @@ export function Board() {
           <ul className="grid gap-6 md:grid-cols-3">
             {members.map((m) => (
               <li key={m.name} className="overflow-hidden rounded-xl border border-sand-200 bg-white text-center card-lift">
-                <div className="grid aspect-[4/3] place-items-center bg-gradient-to-br from-pine-100 to-sand-100"><span className="grid h-24 w-24 place-items-center rounded-full bg-pine-800 text-white"><UserRound className="h-12 w-12" aria-hidden="true" /></span></div>
+                <div className="grid aspect-[4/3] place-items-center bg-sand-100"><span className="grid h-24 w-24 place-items-center rounded-full bg-pine-800 text-white"><UserRound className="h-12 w-12" aria-hidden="true" /></span></div>
                 <div className="p-6"><h2 className="text-xl font-semibold text-pine-900" lang="tr">{m.name}</h2><p className="mt-1 font-medium text-crimson-700">{t(`board.roles.${m.role}`)}</p></div>
               </li>
             ))}

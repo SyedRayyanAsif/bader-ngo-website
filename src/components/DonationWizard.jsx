@@ -97,7 +97,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
   const cardDigits = card.number.replace(/\D/g, '').padEnd(16, '•').replace(/(.{4})/g, '$1 ').trim();
 
   return (
-    <div ref={root} className="scroll-mt-28 overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-xl shadow-pine-950/5">
+    <div ref={root} className="scroll-mt-28 overflow-hidden rounded-2xl border border-sand-200 bg-white">
       <div role="note" className="flex items-start gap-2 bg-clay px-5 py-2.5 text-sm font-semibold text-white">
         <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />{t('wizard.demoBanner')}
       </div>
@@ -216,7 +216,7 @@ export default function DonationWizard({ initialKey = 'general', lockCategory = 
             </div>
 
             <aside className="space-y-4" aria-label={t('wizard.summary')}>
-              <div dir="ltr" className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-pine-800 to-pine-950 p-5 text-white shadow-lg">
+              <div dir="ltr" className="relative overflow-hidden rounded-2xl bg-pine-900 p-5 text-white shadow-lg">
                 <span className="absolute -end-8 -top-8 h-32 w-32 rounded-sm bg-crimson-500/20" aria-hidden="true" />
                 <div className="mb-8 flex items-center justify-between">
                   <span className="h-8 w-11 rounded bg-gradient-to-br from-crimson-500 to-crimson-700" aria-hidden="true" />

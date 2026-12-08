@@ -10,8 +10,8 @@ export function CategoryTile({ cat, seed = 0, tall = false }) {
   const { t } = useTranslation();
   const lp = useLp();
   return (
-    <Link to={lp(`/donate/${cat.slug}`)} className={`group relative isolate block overflow-hidden rounded-xl bg-pine-900 card-lift ${tall ? 'aspect-[4/5]' : 'aspect-[4/3]'}`}>
-      <div className="absolute inset-0 -z-10 zoom-img"><Img slot={`cat-${cat.key}`} scene={cat.scene} seed={seed} alt="" /></div>
+    <Link to={lp(`/donate/${cat.slug}`)} className={`group relative isolate block overflow-hidden rounded-xl bg-pine-900 card-lift aspect-[4/3]`}>
+      <div className="absolute inset-0 -z-10 zoom-img"><Img safe containBg="bg-pine-900" slot={`cat-${cat.key}`} scene={cat.scene} seed={seed} alt="" /></div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/70 via-45% to-black/0" />
       <div className="flex h-full flex-col justify-end p-5 text-white">
         <span className="mb-3 grid h-10 w-10 place-items-center rounded-lg bg-crimson-500 text-white"><CatIcon name={cat.icon} /></span>
@@ -29,8 +29,8 @@ export function ProjectCard({ cat, seed = 0, preview = false }) {
   const lp = useLp();
   return (
     <Link to={lp(`/donate/${cat.slug}`)} className="group flex flex-col overflow-hidden rounded-xl border border-sand-200 bg-white card-lift">
-      <div className="relative aspect-[16/10] overflow-hidden zoom-img">
-        <Img slot={`cat-${cat.key}`} scene={cat.scene} seed={seed} alt="" />
+      <div className="relative aspect-[4/3] overflow-hidden zoom-img">
+        <Img safe slot={`cat-${cat.key}`} scene={cat.scene} seed={seed} alt="" />
         {preview && <span className="absolute start-3 top-3 rounded-sm bg-white/90 px-2.5 py-1 text-xs font-semibold text-crimson-700">{t('demo.pendingTitle')}</span>}
       </div>
       <div className="flex flex-1 flex-col p-5">
@@ -56,8 +56,8 @@ export function NewsCard({ item, featured = false }) {
   const months = t('newsPage.months');
   return (
     <Wrap item={item} lp={lp} className={`group flex flex-col overflow-hidden rounded-xl border border-sand-200 bg-white card-lift ${featured ? 'md:col-span-2 md:flex-row' : ''}`}>
-      <div className={`relative overflow-hidden zoom-img ${featured ? 'aspect-[16/10] md:w-1/2' : 'aspect-[16/10]'}`}>
-        <Img slot={`news-${item.id}`} scene={item.scene} seed={item.id.length} alt="" />
+      <div className={`relative overflow-hidden zoom-img ${featured ? 'aspect-[4/3] md:w-1/2' : 'aspect-[4/3]'}`}>
+        <Img safe slot={`news-${item.id}`} scene={item.scene} seed={item.id.length} alt="" />
         <span className="absolute start-3 top-3 rounded-sm bg-azure-700 px-3 py-1 text-xs font-semibold text-white">{t(`newsPage.types.${item.type}`)}</span>
       </div>
       <div className={`flex flex-1 flex-col p-5 ${featured ? 'md:justify-center md:p-8' : ''}`}>

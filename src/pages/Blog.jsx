@@ -17,7 +17,7 @@ export function PostCard({ post }) {
   const date = useDate();
   return (
     <Link to={lp(`/blog/${post.slug}`)} className="group flex flex-col overflow-hidden border border-sand-200 bg-white card-lift">
-      {post.image && <div className="aspect-[16/10] overflow-hidden zoom-img"><img src={`${import.meta.env.BASE_URL}${post.image}`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" /></div>}
+      {post.image && <div className="aspect-[4/3] overflow-hidden zoom-img"><img src={`${import.meta.env.BASE_URL}${post.image}`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" /></div>}
       <div className="flex flex-1 flex-col p-5">
         <p className="flex items-center gap-1.5 text-sm text-ink-soft"><Calendar className="h-4 w-4" aria-hidden="true" />{date(post.date)} · {t('blog.minRead', { n: post.minutes })}</p>
         <h2 className="mt-2 text-xl font-semibold text-pine-900">{post.title}</h2>

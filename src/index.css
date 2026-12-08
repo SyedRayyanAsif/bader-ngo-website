@@ -9,13 +9,13 @@
 /* Palette: off-white, charcoal, muted grey, deep forest green (accent only), warm beige.
    Token names are kept from the first design so every component inherits the new look. */
 @theme {
-  --color-pine-950: #0b2a1a;
-  --color-pine-900: #123d27;
-  --color-pine-800: #1f6d42;
-  --color-pine-700: #2a8050;
-  --color-pine-600: #1f6d42;
-  --color-pine-100: #dcefe3;
-  --color-pine-50: #eef6f0;
+  --color-pine-950: #1b1d1c;
+  --color-pine-900: #2a2d2b;
+  --color-pine-800: #2f5d45;
+  --color-pine-700: #3d7058;
+  --color-pine-600: #2f5d45;
+  --color-pine-100: #e6ebe7;
+  --color-pine-50: #f2f4f2;
   --color-sand-50: #fafaf7;
   --color-sand-100: #f0eee7;
   --color-sand-200: #e2e0d8;
@@ -59,7 +59,7 @@ h1, h2, h3, .font-display { font-family: var(--font-display); font-weight: 600; 
   cursor: pointer; text-align: center;
 }
 .btn-red { background: var(--color-crimson-500); color: #fff;  }
-.btn-donate { background: var(--color-crimson-500); color: #fff; font-size: 1.2rem; padding: 1rem 2.25rem; box-shadow: 0 12px 28px -12px rgba(216,36,44,.9); gap: .6rem; }
+.btn-donate { background: var(--color-crimson-500); color: #fff; font-size: 1.2rem; padding: 1rem 2.25rem; gap: .6rem; }
 .btn-donate:hover { background: var(--color-crimson-600); }
 .btn-white { background: #fff; color: var(--color-crimson-600); }
 .btn-white:hover { background: var(--color-sand-100); }

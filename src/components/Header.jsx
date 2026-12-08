@@ -106,8 +106,7 @@ export default function Header() {
             <a href="tel:+905399441387" className="flex items-center gap-1.5 hover:text-white"><Phone className="h-3.5 w-3.5" aria-hidden="true" />+90 539 944 13 87</a>
             <a href="mailto:info@bader.org.tr" className="flex items-center gap-1.5 hover:text-white"><Mail className="h-3.5 w-3.5" aria-hidden="true" />info@bader.org.tr</a>
           </div>
-          <p className="hidden truncate text-xs text-crimson-300 sm:block md:text-[13px]">{t('org.tagline')}</p>
-          <LangSwitch />
+          <div className="ms-auto"><LangSwitch /></div>
         </div>
       </div>
 
