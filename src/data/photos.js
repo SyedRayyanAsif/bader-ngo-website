@@ -32,6 +32,8 @@ export const PHOTOS = {
   'home-about': IMG.sponsorHandover, 'home-banner-orphan': IMG.sponsorChildren,
   'about-hero': IMG.sponsorBanner, 'about-1': IMG.sponsorBanner, 'about-2': IMG.foodVolunteer,
 };
+// News: only where the photo matches the story
+Object.assign(PHOTOS, { 'news-sponsor': IMG.sponsorBanner });
 // Page banners: real photographs (landscape) so every page opens with a full-width photo.
 Object.assign(PHOTOS, {
   'donate-hero': IMG.orphanGroup, 'vision-hero': IMG.orphanGroup, 'mission-hero': IMG.sponsorChildren, 'board-hero': IMG.sponsorBoys,
