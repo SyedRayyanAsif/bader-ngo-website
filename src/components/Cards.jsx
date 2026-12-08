@@ -43,12 +43,19 @@ export function ProjectCard({ cat, seed = 0, preview = false }) {
   );
 }
 
+function Wrap({ item, lp, className, children }) {
+  return item.hasBody
+    ? <Link to={lp(`/news/${item.id}`)} className={className}>{children}</Link>
+    : <a href={item.url} target="_blank" rel="noopener noreferrer" className={className}>{children}</a>;
+}
+
 export function NewsCard({ item, featured = false }) {
   const { t } = useTranslation();
+  const lp = useLp();
   const lang = useLang();
   const months = t('newsPage.months');
   return (
-    <a href={item.url} target="_blank" rel="noopener noreferrer" className={`group flex flex-col overflow-hidden rounded-xl border border-sand-200 bg-white card-lift ${featured ? 'md:col-span-2 md:flex-row' : ''}`}>
+    <Wrap item={item} lp={lp} className={`group flex flex-col overflow-hidden rounded-xl border border-sand-200 bg-white card-lift ${featured ? 'md:col-span-2 md:flex-row' : ''}`}>
       <div className={`relative overflow-hidden zoom-img ${featured ? 'aspect-[16/10] md:w-1/2' : 'aspect-[16/10]'}`}>
         <Img slot={`news-${item.id}`} scene={item.scene} seed={item.id.length} alt="" />
         <span className="absolute start-3 top-3 rounded-sm bg-azure-700 px-3 py-1 text-xs font-semibold text-white">{t(`newsPage.types.${item.type}`)}</span>
@@ -56,9 +63,11 @@ export function NewsCard({ item, featured = false }) {
       <div className={`flex flex-1 flex-col p-5 ${featured ? 'md:justify-center md:p-8' : ''}`}>
         <p className="flex items-center gap-1.5 text-sm text-ink-soft"><Calendar className="h-4 w-4" aria-hidden="true" />{fmtDate(item.date, item.precision, months, lang)}</p>
         <h3 className={`mt-2 font-semibold text-pine-900 ${featured ? 'text-2xl md:text-3xl' : 'text-lg'}`}>{t(`newsPage.items.${item.key}`)}</h3>
-        <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-pine-800">{t('common.readOriginal')}<ExternalLink className="h-4 w-4" aria-hidden="true" /></span>
+        {item.hasBody
+          ? <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-pine-800">{t('common.readMore')}<ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
+          : <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-pine-800">{t('common.readOriginal')}<ExternalLink className="h-4 w-4" aria-hidden="true" /></span>}
       </div>
-    </a>
+    </Wrap>
   );
 }
 

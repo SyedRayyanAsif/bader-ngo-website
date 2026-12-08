@@ -141,6 +141,13 @@ export default {
   newsPage: {
     title: 'Haberler', lead: 'BADER’den son gelişmeler.', annTitle: 'Duyurular', annLead: 'Kampanyalar ve çağrılarımız.',
     types: { news: 'Haber', announcement: 'Duyuru' }, months: ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'],
+    back: 'Haberlere dön', photoAlt: { deprem: 'Kamyondan gıda kolisi indiren BADER gönüllüleri', malatya: 'Malatya’da Kardeşlik Buluşması katılımcıları sahnede', konya: 'Konya’daki ilk Kardeşlik Buluşması’nda izleyiciler' },
+    bodies: {
+      deprem: ['BADER gönüllüleri, Türkiye’deki depremlerin ardından ihtiyaç sahibi insanlara gıda kolileri ulaştırdı. Fotoğrafta BADER yelekli gönüllüler bir kamyondan gıda kolilerini indiriyor.', 'Fotoğraf 7 Nisan 2023 tarihlidir; haber BADER internet sitesinde 8 Nisan 2023’te yayımlanmıştır.'],
+      malatya: ['BADER’in üçüncü “Kardeşlik Buluşması”, Konya’daki birinci ve Adana’daki ikinci buluşmanın ardından 10 Mart 2022’de Malatya’da gerçekleştirildi.', 'Fotoğrafta katılımcılar sahnede birlikte görülüyor. Buluşmayla ilgili bir haber başlığı “Ümmetin çocuklarına kucak açtılar” şeklindeydi.'],
+      adana: ['BADER’in ikinci “Kardeşlik Buluşması”, Konya’daki ilk buluşmanın ardından 9 Aralık 2021’de Adana’da gerçekleştirildi.'],
+      konya: ['BADER’in birinci “Kardeşlik Buluşması” 14 Ağustos 2021’de Konya’da gerçekleştirildi.', 'Fotoğrafta izleyiciler programı dinliyor.'],
+    },
     items: {
       deprem: 'Deprem Gıda Yardımı',
       malatya: 'Üçüncü “Kardeşlik Buluşması” Malatya’da Gerçekleştirildi',

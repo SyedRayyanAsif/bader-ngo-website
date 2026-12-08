@@ -141,6 +141,13 @@ export default {
   newsPage: {
     title: 'News', lead: 'The latest from BADER.', annTitle: 'Announcements', annLead: 'Our campaigns and appeals.',
     types: { news: 'News', announcement: 'Announcement' }, months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    back: 'Back to news', photoAlt: { deprem: 'BADER volunteers unloading food parcels from a truck', malatya: 'Participants of the Brotherhood Meeting on stage in Malatya', konya: 'The audience at the first Brotherhood Meeting in Konya' },
+    bodies: {
+      deprem: ['BADER volunteers delivered food parcels to people in need after the earthquakes in Türkiye. In the photograph, volunteers in BADER vests unload boxes of food from a truck.', 'The photograph is dated 7 April 2023, and the news was published on the BADER website on 8 April 2023.'],
+      malatya: ['The third “Brotherhood Meeting” of BADER was held in Malatya on 10 March 2022, following the first in Konya and the second in Adana.', 'The photograph shows the participants together on stage. A news headline about the meeting read “They opened their arms to the children of the ummah”.'],
+      adana: ['The second “Brotherhood Meeting” of BADER was held in Adana on 9 December 2021, following the first meeting in Konya.'],
+      konya: ['The first “Brotherhood Meeting” of BADER was held in Konya on 14 August 2021.', 'The photograph shows the audience listening to the programme.'],
+    },
     items: {
       deprem: 'Earthquake Food Aid',
       malatya: 'The Third “Brotherhood Meeting” Was Held in Malatya',

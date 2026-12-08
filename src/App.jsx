@@ -9,7 +9,7 @@ import Home from './pages/Home';
 import { About, Vision, Mission, Board } from './pages/Static';
 import Activities from './pages/Activities';
 import CategoryPage, { DonateIndex } from './pages/Donate';
-import { News, GalleryPage, Videos, Faq } from './pages/Media';
+import { News, NewsDetail, GalleryPage, Videos, Faq } from './pages/Media';
 import { BlogList, BlogPost } from './pages/Blog';
 import { Contact, Bank } from './pages/Contact';
 import NotFound from './pages/NotFound';
@@ -59,6 +59,7 @@ export default function App() {
           <Route path="donate" element={<DonateIndex />} />
           <Route path="donate/:slug" element={<CategoryPage />} />
           <Route path="news" element={<News type="news" />} />
+          <Route path="news/:id" element={<NewsDetail />} />
           <Route path="announcements" element={<News type="announcement" />} />
           <Route path="gallery" element={<GalleryPage />} />
           <Route path="videos" element={<Videos />} />

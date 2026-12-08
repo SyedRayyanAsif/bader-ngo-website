@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Play, X } from 'lucide-react';
+import { Link, useParams } from 'react-router-dom';
+import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { NEWS } from '../data/news';
-import { usePageTitle } from '../lib/lp';
+import { usePageTitle, useLp, useLang, fmtDate } from '../lib/lp';
+import { PHOTOS } from '../data/photos';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
 import { NewsCard } from '../components/Cards';
@@ -29,6 +31,33 @@ export function News({ type }) {
           {items.map((n, i) => <NewsCard key={n.id} item={n} featured={i === 0} />)}
         </div>
       </section>
+    </>
+  );
+}
+
+export function NewsDetail() {
+  const { id } = useParams();
+  const { t } = useTranslation();
+  const lang = useLang();
+  const lp = useLp();
+  const item = NEWS.find((n) => n.id === id && n.hasBody);
+  const title = item ? t(`newsPage.items.${item.key}`) : t('blog.missingTitle');
+  usePageTitle(title, item ? t(`newsPage.bodies.${item.key}`)[0] : '');
+  if (!item) return <section className="py-24"><div className="container-x"><h1 className="text-3xl font-semibold text-pine-900">{title}</h1><Link to={lp('/news')} className="btn btn-pine mt-6">{t('newsPage.back')}</Link></div></section>;
+  const photo = PHOTOS[`news-${item.id}`];
+  return (
+    <>
+      <PageHero title={title} lead={fmtDate(item.date, item.precision, t('newsPage.months'), lang)} scene={item.scene} seed={4} slot={photo && photo.w >= 1200 ? `news-${item.id}` : undefined} crumbs={[{ label: t('newsPage.title'), to: lp('/news') }, { label: title }]} />
+      <article className="py-14">
+        <div className="container-x max-w-3xl">
+          {photo && photo.w < 1200 && <img src={`${import.meta.env.BASE_URL}${photo.src}`} width={photo.w} height={photo.h} alt={t(`newsPage.photoAlt.${item.id}`)} className="mb-8 h-auto w-full" />}
+          <div className="post-body">{t(`newsPage.bodies.${item.key}`).map((para, i) => <p key={i}>{para}</p>)}</div>
+          <div className="mt-10 flex flex-wrap gap-3">
+            <Link to={lp('/news')} className="btn btn-outline"><ArrowLeft className="h-4 w-4" aria-hidden="true" />{t('newsPage.back')}</Link>
+            <a href={item.url} target="_blank" rel="noopener noreferrer" className="btn btn-pine">{t('common.readOriginal')}<ExternalLink className="h-4 w-4" aria-hidden="true" /></a>
+          </div>
+        </div>
+      </article>
     </>
   );
 }
