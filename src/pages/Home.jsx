@@ -9,6 +9,7 @@ import SectionHeading from '../components/SectionHeading';
 import { CampaignBanner, CategoryTile, NewsCard } from '../components/Cards';
 import Gallery from '../components/Gallery';
 import HeroSlideshow from '../components/HeroSlideshow';
+import { VIDEOS } from '../data/videos';
 import ContactInfo from '../components/ContactInfo';
 import { MAP_EMBED } from '../data/contact';
 
@@ -170,12 +171,12 @@ export default function Home() {
             <Link to={lp('/videos')} className="mb-10 inline-flex items-center gap-1.5 font-semibold text-pine-800 hover:underline">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
           </div>
           <div className="grid gap-5 md:grid-cols-3">
-            {t('videos.items').map((title, i) => (
-              <Link key={i} to={lp('/videos')} className="group relative isolate block aspect-video overflow-hidden rounded-xl bg-pine-900 card-lift">
-                <div className="absolute inset-0 -z-10 zoom-img"><Img slot={`video-${i + 1}`} scene={['water', 'globe', 'sponsor'][i]} seed={i + 6} alt="" /></div>
+            {VIDEOS.map((v, i) => (
+              <Link key={v.key} to={lp('/videos')} className="group relative isolate block aspect-video overflow-hidden bg-pine-900 card-lift">
+                <div className="absolute inset-0 -z-10 zoom-img"><img src={`${import.meta.env.BASE_URL}${v.poster}`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" /></div>
                 <div className="absolute inset-0 -z-10 bg-pine-950/45" />
-                <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-sm bg-crimson-500 text-white shadow-xl transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
-                <span className="absolute inset-x-0 bottom-0 p-4 font-semibold text-white">{title}</span>
+                <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center rounded-sm bg-crimson-500 text-white transition-transform group-hover:scale-110"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
+                <span className="absolute inset-x-0 bottom-0 p-4 font-semibold text-white">{t('videos.items')[i].title}</span>
               </Link>
             ))}
           </div>
