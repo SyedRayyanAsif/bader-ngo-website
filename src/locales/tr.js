@@ -24,6 +24,7 @@ export default {
     allCategories: 'Tüm bağış kategorileri', quick: 'Hızlı bağış',
   },
   home: {
+    stripText: 'Her bağış, küçük ya da büyük, ihtiyaç sahiplerine ulaşır.',
     heroEyebrow: 'Birlikte Adil Yaşam ve Dayanışma',
     heroTitle: 'Muhtaç olanın yanında, birlikte güçlüyüz',
     heroText: 'BADER, millet ve etnik köken ayrımı yapmadan ihtiyaç sahiplerine uzanan bir yardım derneğidir. Su kuyusundan kurbana, yetim desteğinden Kur’an-ı Kerim ikramına kadar tüm faaliyetlerimize buradan destek olabilirsiniz.',

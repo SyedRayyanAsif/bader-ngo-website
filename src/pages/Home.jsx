@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Quote, Play } from 'lucide-react';
+import { ArrowRight, Heart, Quote, Play } from 'lucide-react';
 import { CATEGORIES, FEATURED, byKey } from '../data/categories';
 import { NEWS } from '../data/news';
 import { useLp, useLang, usePageTitle } from '../lib/lp';
@@ -23,6 +23,16 @@ export default function Home() {
   return (
     <>
       <HeroSlideshow />
+
+      <section className="bg-crimson-500 text-white">
+        <div className="container-x flex flex-col items-start justify-between gap-4 py-6 md:flex-row md:items-center">
+          <p className="text-lg font-medium md:text-xl">{t('home.stripText')}</p>
+          <div className="flex flex-wrap items-center gap-3">
+            <Link to={lp('/donate')} className="btn btn-white !px-7 !py-3 font-semibold"><Heart className="h-5 w-5" aria-hidden="true" />{t('common.donateNow')}</Link>
+            <Link to={lp('/bank-accounts')} className="font-semibold underline underline-offset-4 hover:text-white/85">{t('nav.bank')}</Link>
+          </div>
+        </div>
+      </section>
 
       <section className="py-20">
         <div className="container-x">

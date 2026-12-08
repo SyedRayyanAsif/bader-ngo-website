@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { LANGS, getStoredLang, storeLang } from './i18n';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import StickyDonate from './components/StickyDonate';
 import Home from './pages/Home';
 import { About, Vision, Mission, Board } from './pages/Static';
 import Activities from './pages/Activities';
@@ -37,6 +38,7 @@ function LangLayout() {
       <Header />
       <main id="main" className="flex-1"><Outlet /></main>
       <Footer />
+      <StickyDonate />
     </div>
   );
 }

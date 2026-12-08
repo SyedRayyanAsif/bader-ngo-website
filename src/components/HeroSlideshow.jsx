@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Heart, Pause, Play } from 'lucide-react';
 import { PHOTOS } from '../data/photos';
 import { photoUrl } from './Img';
 import { useLp } from '../lib/lp';
@@ -61,8 +61,8 @@ export default function HeroSlideshow() {
           <h1 className="reveal max-w-3xl text-4xl font-semibold text-white md:text-6xl" style={{ animationDelay: '.08s' }}>{t('home.heroTitle')}</h1>
           <p className="reveal mt-6 max-w-2xl text-lg text-white/85" style={{ animationDelay: '.16s' }}>{t('home.heroText')}</p>
           <div className="reveal mt-8 flex flex-wrap gap-3" style={{ animationDelay: '.24s' }}>
-            <Link to={lp('/donate')} className="btn btn-red !px-7 !py-3.5 text-lg">{t('common.donateNow')}</Link>
-            <Link to={lp('/activities')} className="btn btn-ghost !px-7 !py-3.5 text-lg">{t('home.heroSecondary')}</Link>
+            <Link to={lp('/donate')} className="btn btn-donate"><Heart className="h-5 w-5" aria-hidden="true" />{t('common.donateNow')}</Link>
+            <Link to={lp('/activities')} className="btn btn-ghost !px-7 !py-4 text-lg">{t('home.heroSecondary')}</Link>
           </div>
         </div>
 

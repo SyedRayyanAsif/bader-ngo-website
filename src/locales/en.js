@@ -24,6 +24,7 @@ export default {
     allCategories: 'All donation categories', quick: 'Quick donate',
   },
   home: {
+    stripText: 'Every donation, big or small, reaches people in need.',
     heroEyebrow: 'Living Justly Together in Solidarity',
     heroTitle: 'Beside those in need, we are stronger together',
     heroText: 'BADER is an aid association that reaches people in need without distinction of nationality or ethnic origin. From water wells to Qurban, from orphan support to Quran distribution, you can support all of our activities here.',
