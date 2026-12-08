@@ -37,7 +37,7 @@ export const PHOTOS = {
   'cat-food': { ...IMG.foodBoy, pos: 'center 4%' }, 'cat-food-2': IMG.foodOil, 'cat-food-3': IMG.foodVolunteer,
   // homepage and about
   'home-about': IMG.sponsorHandover, 'home-banner-orphan': IMG.sponsorChildren,
-  'about-hero': IMG.sponsorBanner, 'about-1': IMG.sponsorBanner, 'about-2': IMG.foodVolunteer,
+  'volunteer-hero': IMG.mosqueHall, 'about-hero': IMG.sponsorBanner, 'about-1': IMG.sponsorBanner, 'about-2': IMG.foodVolunteer,
 };
 // News: only where the photo matches the story
 Object.assign(PHOTOS, { 'news-sponsor': IMG.sponsorBanner, 'news-su': IMG.water, 'news-deprem': IMG.newsDeprem, 'news-konya': IMG.newsKonya, 'news-malatya': IMG.newsMalatya, 'cat-water': IMG.water, 'cat-qurban': IMG.qurban, 'cat-quran': IMG.quran, 'cat-mosque': IMG.mosqueHall });

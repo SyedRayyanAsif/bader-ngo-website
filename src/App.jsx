@@ -1,3 +1,4 @@
+import { Volunteer } from './pages/Volunteer';
 import { useEffect, useLayoutEffect } from 'react';
 import { Navigate, Outlet, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -66,6 +67,7 @@ export default function App() {
           <Route path="blog" element={<BlogList />} />
           <Route path="blog/:slug" element={<BlogPost />} />
           <Route path="faq" element={<Faq />} />
+          <Route path="volunteer" element={<Volunteer />} />
           <Route path="contact" element={<Contact />} />
           <Route path="bank-accounts" element={<Bank />} />
           <Route path="*" element={<NotFound />} />

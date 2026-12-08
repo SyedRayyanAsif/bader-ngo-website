@@ -122,13 +122,14 @@ export default function Header() {
           <NavLink to={lp('')} end className={link}>{t('nav.home')}</NavLink>
           <Dropdown id="about" label={t('nav.about')} open={open} setOpen={setOpen}>
             <div className="w-56">
+              <Link to={lp('/board')} className={sub}>{t('nav.board')}</Link>
               <Link to={lp('/about')} className={sub}>{t('nav.about')}</Link>
               <Link to={lp('/vision')} className={sub}>{t('nav.vision')}</Link>
               <Link to={lp('/mission')} className={sub}>{t('nav.mission')}</Link>
-              <Link to={lp('/board')} className={sub}>{t('nav.board')}</Link>
             </div>
           </Dropdown>
           <NavLink to={lp('/activities')} className={link}>{t('nav.activities')}</NavLink>
+          <NavLink to={lp('/volunteer')} className={link}>{t('nav.volunteer')}</NavLink>
           <Dropdown id="donate" label={t('nav.donate')} open={open} setOpen={setOpen} panelClass="w-[640px]">
             <p className="px-3 pb-2 pt-1 text-xs font-semibold uppercase tracking-wider text-crimson-700">{t('nav.allCategories')}</p>
             <div className="grid grid-cols-2 gap-x-2">
@@ -167,11 +168,12 @@ export default function Header() {
             <li><Link to={lp('')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.home')}</Link></li>
             <li><Link to={lp('/about')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.about')}</Link></li>
             <li className="ps-4 text-base text-ink-soft">
+              <Link to={lp('/board')} className="block px-3 py-2">{t('nav.board')}</Link>
               <Link to={lp('/vision')} className="block px-3 py-2">{t('nav.vision')}</Link>
               <Link to={lp('/mission')} className="block px-3 py-2">{t('nav.mission')}</Link>
-              <Link to={lp('/board')} className="block px-3 py-2">{t('nav.board')}</Link>
             </li>
             <li><Link to={lp('/activities')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.activities')}</Link></li>
+            <li><Link to={lp('/volunteer')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.volunteer')}</Link></li>
             <li>
               <button type="button" aria-expanded={mDonate} onClick={() => setMDonate((v) => !v)} className="flex w-full items-center justify-between rounded px-3 py-3 font-medium text-pine-900">
                 {t('nav.donate')}<ChevronDown className={`h-5 w-5 transition-transform ${mDonate ? 'rotate-180' : ''}`} aria-hidden="true" />

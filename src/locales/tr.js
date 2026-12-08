@@ -20,7 +20,7 @@ export default {
   nav: {
     home: 'Anasayfa', about: 'Hakkımızda', vision: 'Vizyonumuz', mission: 'Misyonumuz', board: 'Yönetim Kurulu',
     activities: 'Faaliyetlerimiz', donate: 'Bağış Yap', news: 'Haberler', announcements: 'Duyurular', gallery: 'Fotoğraf Galerisi',
-    blog: 'Blog', videos: 'Videolar', faq: 'Sıkça Sorulan Sorular', contact: 'İletişim', bank: 'Hesap Numaralarımız', media: 'Medya',
+    blog: 'Blog', videos: 'Videolar', volunteer: 'Gönüllü Ol', faq: 'Sıkça Sorulan Sorular', contact: 'İletişim', bank: 'Hesap Numaralarımız', media: 'Medya',
     allCategories: 'Tüm bağış kategorileri', quick: 'Hızlı bağış',
   },
   home: {
@@ -163,7 +163,7 @@ export default {
   blog: { title: 'Blog', lead: 'BADER’den hikâyeler, rehberler ve güncellemeler.', readMore: 'Devamını oku', back: 'Bloga dön', minRead: '{{n}} dk okuma', empty: 'Henüz yazı yok. Lütfen yakında tekrar bakın.', missingTitle: 'Yazı bulunamadı', missing: 'Bu yazı mevcut değil veya henüz yayınlanmadı.', missingOtherLang: 'Bu yazı henüz bu dilde mevcut değil. Lütfen dili değiştirin veya bloga dönün.' },
   videos: { title: 'Videolar', lead: 'BADER’in faaliyetlerini anlatan videolar.', watchTitle: 'Videoyu izleyin', unsupported: 'Tarayıcınız bu videoyu oynatamıyor.', items: [
     { title: 'Bir cami ve cemaati', text: 'Bir caminin, ibadet salonunun ve cemaatin havadan ve içeriden görüntüleri.' },
-    { title: 'Yetimhane ziyareti', text: 'BADER gönüllüleri ve misafirler çocuk ve öğrencilerle buluşuyor, binayı geziyor.' },
+    { title: 'Yetimhane açılış', text: 'BADER gönüllüleri ve misafirler çocuk ve öğrencilerle buluşuyor, binayı geziyor.' },
     { title: 'BADER Bangladeş’te', text: 'Bangladeş’te bir BADER cami projesi ve şadırvanı.' },
   ] },
   faqPage: {
@@ -176,6 +176,22 @@ export default {
       { q: 'Gönüllü olabilir miyim?', a: 'Elbette. İletişim sayfasından bize ulaşabilir veya ofisimizi ziyaret edebilirsiniz.' },
       { q: 'Çalışma saatleriniz nedir?', a: 'Pazartesi – Cumartesi, 09:00 – 16:00.' },
     ],
+  },
+  volunteer: {
+    title: 'BADER ile gönüllü olun', lead: 'Türkiye\'nin farklı üniversitelerindeki öğrenciler gönüllü çalışmalarımıza katılabilir.',
+    introTitle: 'Zamanınızı verin, bir hayata dokunun',
+    intro: ['BADER gönüllülerle yürür. Türkiye\'de bir üniversitede okuyorsanız ve yardım çalışmalarımıza katılmak istiyorsanız buradan başvurabilirsiniz.', 'Başvurunuzu inceleyip uygun bir çalışma için sizinle e-posta veya telefonla iletişime geçeceğiz.'],
+    areasTitle: 'Katkı verebileceğiniz alanlar',
+    areas: { events: 'Etkinlik ve bağış organizasyonu', social: 'Sosyal medya ve iletişim', translation: 'Çeviri (Türkçe, İngilizce, Arapça)', field: 'Yardım dağıtımı ve saha çalışması', tutoring: 'Eğitim ve ders desteği', admin: 'Ofis ve idari destek' },
+    formTitle: 'Gönüllü başvuru formu', required: '* ile işaretli alanlar zorunludur',
+    name: 'Ad soyad', email: 'E-posta', phone: 'Telefon', city: 'Şehir', university: 'Üniversite', department: 'Fakülte veya bölüm',
+    year: 'Sınıf', years: ['Hazırlık', '1. sınıf', '2. sınıf', '3. sınıf', '4. sınıf', 'Yüksek lisans veya doktora'], choose: 'Seçiniz',
+    areasLabel: 'İlgi alanları', availability: 'Müsaitlik (gün ve saatler)', motivation: 'Neden gönüllü olmak istiyorsunuz?',
+    consent: 'BADER\'in bu bilgileri gönüllülük konusunda benimle iletişime geçmek için kullanmasını kabul ediyorum.',
+    submit: 'Başvuruyu gönder', errName: 'Lütfen ad soyadınızı yazın.', errEmail: 'Lütfen geçerli bir e-posta adresi yazın.', errPhone: 'Lütfen geçerli bir telefon numarası yazın.',
+    errUni: 'Lütfen üniversitenizi yazın.', errYear: 'Lütfen sınıfınızı seçin.', errConsent: 'Lütfen onayınızı işaretleyin.',
+    mailSubject: 'Gönüllü başvurusu', sent: 'Teşekkürler. E-posta uygulamanız başvurunuz hazır halde açılacaktır. Açılmazsa şu adrese yazın:', sentEnd: 've yukarıdaki bilgileri ekleyin.',
+    mailName: 'Ad soyad', mailEmail: 'E-posta', mailPhone: 'Telefon', mailCity: 'Şehir', mailUni: 'Üniversite', mailDept: 'Bölüm', mailYear: 'Sınıf', mailAreas: 'İlgi alanları', mailAvail: 'Müsaitlik', mailWhy: 'Motivasyon',
   },
   contact: {
     title: 'İletişim', lead: 'Sorularınız ve gönüllülük başvurularınız için bize ulaşın.',

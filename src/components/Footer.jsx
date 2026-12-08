@@ -30,6 +30,7 @@ export default function Footer() {
             <li><Link className={li} to={lp('/mission')}>{t('nav.mission')}</Link></li>
             <li><Link className={li} to={lp('/board')}>{t('nav.board')}</Link></li>
             <li><Link className={li} to={lp('/activities')}>{t('nav.activities')}</Link></li>
+            <li><Link className={li} to={lp('/volunteer')}>{t('nav.volunteer')}</Link></li>
             <li><Link className={li} to={lp('/news')}>{t('nav.news')}</Link></li>
             <li><Link className={li} to={lp('/announcements')}>{t('nav.announcements')}</Link></li>
             <li><Link className={li} to={lp('/gallery')}>{t('nav.gallery')}</Link></li>

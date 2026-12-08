@@ -20,7 +20,7 @@ export default {
   nav: {
     home: 'Home', about: 'About Us', vision: 'Our Vision', mission: 'Our Mission', board: 'Board of Directors',
     activities: 'Our Activities', donate: 'Donate', news: 'News', announcements: 'Announcements', gallery: 'Photo Gallery',
-    videos: 'Videos', blog: 'Blog', faq: 'FAQ', contact: 'Contact', bank: 'Our Bank Accounts', media: 'Media',
+    videos: 'Videos', blog: 'Blog', volunteer: 'Volunteer', faq: 'FAQ', contact: 'Contact', bank: 'Our Bank Accounts', media: 'Media',
     allCategories: 'All donation categories', quick: 'Quick donate',
   },
   home: {
@@ -176,6 +176,22 @@ export default {
       { q: 'Can I volunteer?', a: 'Of course. You can reach us through the Contact page or visit our office.' },
       { q: 'What are your working hours?', a: 'Monday to Saturday, 09:00 to 16:00.' },
     ],
+  },
+  volunteer: {
+    title: 'Volunteer with BADER', lead: 'University students across Türkiye are welcome to join our voluntary work.',
+    introTitle: 'Give your time, change a life',
+    intro: ['BADER is run by volunteers. If you study at a university in Türkiye and want to take part in our aid work, you can apply here.', 'We will read your application and contact you by email or phone about the next suitable activity.'],
+    areasTitle: 'Areas you can help with',
+    areas: { events: 'Events and fundraising', social: 'Social media and communication', translation: 'Translation (Turkish, English, Arabic)', field: 'Aid distribution and field work', tutoring: 'Teaching and tutoring', admin: 'Office and administrative support' },
+    formTitle: 'Volunteer application', required: 'Required fields are marked with *',
+    name: 'Full name', email: 'Email', phone: 'Phone', city: 'City', university: 'University', department: 'Faculty or department',
+    year: 'Year of study', years: ['Preparatory', '1st year', '2nd year', '3rd year', '4th year', 'Master or doctorate'], choose: 'Select',
+    areasLabel: 'Areas of interest', availability: 'Availability (days and hours)', motivation: 'Why would you like to volunteer?',
+    consent: 'I agree that BADER may use these details to contact me about volunteering.',
+    submit: 'Send application', errName: 'Please enter your full name.', errEmail: 'Please enter a valid email address.', errPhone: 'Please enter a valid phone number.',
+    errUni: 'Please enter your university.', errYear: 'Please select your year of study.', errConsent: 'Please confirm your consent.',
+    mailSubject: 'Volunteer application', sent: 'Thank you. Your email app should now open with your application ready to send. If it does not, write to us at', sentEnd: 'and include the details above.',
+    mailName: 'Full name', mailEmail: 'Email', mailPhone: 'Phone', mailCity: 'City', mailUni: 'University', mailDept: 'Department', mailYear: 'Year of study', mailAreas: 'Areas of interest', mailAvail: 'Availability', mailWhy: 'Motivation',
   },
   contact: {
     title: 'Contact', lead: 'Reach us with your questions and volunteer applications.',
