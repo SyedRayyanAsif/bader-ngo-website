@@ -49,6 +49,7 @@ export default {
     waterText: 'Tulumba kuyusu, büyük çeşme ve şadırvan: Su bağışınız, ihtiyacı en çok hissedilen yerlerde bir ailenin, bir mahallenin hatta bir yetimhanenin kapısını çalar.',
     qurbanBanner: { eyebrow: 'Kurban Yardımı', title: 'Kurbanınız, sofrası boş kalan bir aileye ulaşsın', text: 'Kurban bağışınızla paylaşmanın bereketini ihtiyaç sahipleriyle buluşturun.' },
     orphanBanner: { eyebrow: 'Yetime Sponsor Ol', title: 'Bir yetimin yanında olmak, bir geleceğe omuz vermektir', text: 'Yetim yardımı ve sponsorluk sayfalarımızdan size uygun desteği seçin.' },
+    iftar: { eyebrow: 'Ramazan İftar Programı', title: 'Bangladeş’te çocuklarla paylaşılan iftar sofraları', text: 'BADER gönüllüleri ve destekçileri her Ramazan öğrenciler için iftar sofraları kurar; hiçbir çocuk orucunu yalnız açmasın.', cta: 'Ramazan yardımına destek ol', alts: ['BADER Ramazan İftar 2025 pankartıyla iftar için oturan çocuklar', 'Kırmızı örtü boyunca iftar sofrasında oturan çocuklar', 'İftar yemek kutularını tutan üç çocuk'] },
     mosqueEyebrow: 'Camii Yapımı', mosqueTitle: 'Secdenin değeceği bir yer kuralım',
     mosqueText: 'Cami, bir topluluğun hem ibadet hem dayanışma merkezidir. Camii yapımı çalışmalarımıza destek olabilirsiniz.',
     quranEyebrow: 'Kur’an-ı Kerim Yardımı', quranTitle: 'Ümmetin çocukları Kur’an’dan mahrum kalmasın',

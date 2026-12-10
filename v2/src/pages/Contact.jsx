@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { MapPin, Phone, Mail, Clock, Navigation, Copy, Check, AlertTriangle, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, MessageCircle, Navigation, Copy, Check, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { usePageTitle, useLang } from '../lib/lp';
 import PageHero from '../components/PageHero';
-import { ORG_NAME, ADDRESS, PHONE, EMAILS, MAP_EMBED, MAP_DIRECTIONS, MAP_OPEN } from '../data/contact';
+import { ORG_NAME, ADDRESS, PHONE, WHATSAPP, EMAILS, MAP_EMBED, MAP_DIRECTIONS, MAP_OPEN } from '../data/contact';
 
 const input = 'w-full rounded-lg border border-sand-200 bg-white px-4 py-3 focus:border-pine-600 focus:outline-none focus:ring-2 focus:ring-pine-600/30';
 
@@ -27,6 +27,7 @@ export function Contact() {
   const rows = [
     [MapPin, t('contact.address'), <><span className="block" lang="tr">{ORG_NAME}</span><address className="not-italic" lang="tr">{ADDRESS}</address></>],
     [Phone, t('contact.phone'), <a key="p" className="hover:underline" href={PHONE.href}>{PHONE.label}</a>],
+    [MessageCircle, 'WhatsApp', <a key="w" className="hover:underline" href={WHATSAPP.href} target="_blank" rel="noopener noreferrer">{WHATSAPP.label}</a>],
     [Mail, t('contact.emails'), <span key="m" className="flex flex-col">{EMAILS.map((e) => <a key={e} className="break-all hover:underline" href={`mailto:${e}`}>{e}</a>)}</span>],
     [Clock, t('contact.hours'), t('contact.hoursValue')],
   ];

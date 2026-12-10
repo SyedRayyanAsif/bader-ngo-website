@@ -7,6 +7,9 @@
 const P = (src, w, h, pos = 'center') => ({ src, w, h, pos });
 
 export const IMG = {
+  iftarSign: P('images/ramadan/iftar-programme-2025-sign-and-rows.jpg', 1280, 960, 'center 55%'),
+  iftarRows: P('images/ramadan/iftar-boys-seated-along-red-mat.jpg', 1280, 960, 'center 40%'),
+  iftarMeals: P('images/ramadan/iftar-three-boys-with-meal-boxes.jpg', 1280, 960, 'center 35%'),
   orphanGroup: P('images/orphans/children-group-peace-signs.jpg', 1280, 960, 'center 35%'),
   orphanMan: P('images/orphans/man-holding-young-child.jpg', 1600, 1200, 'center 35%'),
   sponsorBanner: P('images/orphan-sponsorship/sponsorship-distribution-2024-banner.jpg', 1280, 960, 'center 40%'),
@@ -32,6 +35,7 @@ export const PHOTOS = {
   // homepage slideshow
   hero: IMG.orphanGroup, 'hero-2': IMG.sponsorBanner, 'hero-3': IMG.sponsorBoys, 'hero-4': IMG.sponsorChildren,
   // donation categories (only subjects that match the photo)
+  'cat-ramadan': IMG.iftarSign, 'cat-ramadan-2': IMG.iftarRows, 'cat-ramadan-3': IMG.iftarMeals,
   'cat-orphan': IMG.orphanGroup, 'cat-orphan-2': IMG.orphanMan,
   'cat-sponsor': IMG.sponsorBanner, 'cat-sponsor-2': IMG.sponsorHandover, 'cat-sponsor-3': IMG.sponsorChildren, 'cat-sponsor-4': IMG.sponsorBoys,
   'cat-food': { ...IMG.foodBoy, pos: 'center 4%' }, 'cat-food-2': IMG.foodOil, 'cat-food-3': IMG.foodVolunteer,

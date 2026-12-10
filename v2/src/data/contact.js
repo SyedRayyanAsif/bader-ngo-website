@@ -4,6 +4,7 @@ export const ADDRESS = 'Nida Sitesi, Kalenderhane Mahallesi, Ankara Caddesi No: 
 export const PHONE = { label: '+90 539 944 13 87', href: 'tel:+905399441387' };
 // NOTE: the first address is preserved EXACTLY as supplied (it contains a double dot "gmail..com").
 // It is almost certainly a typo and must be confirmed with the client before launch.
+export const WHATSAPP = { label: '+90 539 944 13 87', href: 'https://wa.me/905399441387' };
 export const EMAILS = ['bader.org.tr1@gmail..com', 'info@bader.org.tr'];
 const MAP_QUERY = 'Kalenderhane Mah., Ankara Cd. No: 50/D, 42050 Karatay / Konya, Türkiye';
 export const MAP_EMBED = (lang) => `https://maps.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&hl=${lang}&z=16&ie=UTF8&iwloc=B&output=embed`;

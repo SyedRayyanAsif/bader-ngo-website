@@ -50,21 +50,21 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="border-t border-sand-200 py-24">
+      <section className="bg-pine-800 py-24 text-white">
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <div className="relative">
             <div className="aspect-[4/3] overflow-hidden zoom-img"><Img slot="home-about" scene="hands" seed={2} alt="" /></div>
-            <div className="absolute -bottom-6 end-4 hidden bg-pine-800 p-5 text-white md:block">
+            <div className="absolute -bottom-6 end-4 hidden bg-pine-950 p-5 text-white md:block">
               <p className="font-display text-4xl font-semibold text-crimson-300">{t('home.impact.1.value')}</p>
               <p className="mt-1 max-w-[180px] text-sm text-white/85">{t('home.impact.1.label')}</p>
             </div>
           </div>
           <div>
-            <p className="eyebrow mb-2">{t('home.aboutEyebrow')}</p>
-            <h2 className="mb-5 flex gap-3 text-3xl font-semibold text-pine-900 md:text-4xl"><Quote className="mt-1 h-8 w-8 shrink-0 text-crimson-500" aria-hidden="true" />{t('home.aboutTitle')}</h2>
-            <p className="mb-4 text-lg text-ink-soft">{t('home.aboutP1')}</p>
-            <p className="mb-7 text-ink-soft">{t('home.aboutP2')}</p>
-            <Link to={lp('/about')} className="btn btn-pine">{t('home.aboutCta')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
+            <p className="eyebrow mb-3 !text-crimson-300">{t('home.aboutEyebrow')}</p>
+            <h2 className="mb-5 flex gap-3 text-3xl font-semibold text-white md:text-4xl"><Quote className="mt-1 h-8 w-8 shrink-0 text-crimson-300" aria-hidden="true" />{t('home.aboutTitle')}</h2>
+            <p className="mb-4 text-lg text-white/85">{t('home.aboutP1')}</p>
+            <p className="mb-7 text-white/75">{t('home.aboutP2')}</p>
+            <Link to={lp('/about')} className="btn btn-red">{t('home.aboutCta')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
           </div>
         </div>
       </section>
@@ -123,6 +123,24 @@ export default function Home() {
               </article>
             );
           })}
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="container-x">
+          <div className="grid gap-8 lg:grid-cols-12 lg:gap-14">
+            <div className="lg:col-span-4">
+              <p className="eyebrow mb-3">{t('home.iftar.eyebrow')}</p>
+              <h2 className="text-3xl font-semibold text-pine-900 md:text-4xl">{t('home.iftar.title')}</h2>
+              <p className="mt-5 text-lg text-ink-soft">{t('home.iftar.text')}</p>
+              <Link to={lp('/donate/ramadan')} className="btn btn-red mt-7">{t('home.iftar.cta')}</Link>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-3 lg:col-span-8">
+              {['cat-ramadan', 'cat-ramadan-2', 'cat-ramadan-3'].map((sl, i) => (
+                <div key={sl} className="aspect-[4/3] overflow-hidden zoom-img"><Img slot={sl} alt={t('home.iftar.alts')[i]} /></div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

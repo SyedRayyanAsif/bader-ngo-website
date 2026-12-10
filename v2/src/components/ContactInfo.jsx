@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import { MapPin, Phone, Mail, Navigation } from 'lucide-react';
-import { ORG_NAME, ADDRESS, PHONE, EMAILS, MAP_DIRECTIONS } from '../data/contact';
+import { MapPin, Phone, Mail, Navigation, MessageCircle } from 'lucide-react';
+import { ORG_NAME, ADDRESS, PHONE, WHATSAPP, EMAILS, MAP_DIRECTIONS } from '../data/contact';
 
 /** Official contact block reused in the footer and homepage. Details live in data/contact.js. */
 export default function ContactInfo({ linkClass = 'hover:underline', iconClass = 'text-crimson-300', showName = true, directions = false }) {
@@ -10,6 +10,7 @@ export default function ContactInfo({ linkClass = 'hover:underline', iconClass =
       {showName && <li className="font-semibold text-white" lang="tr">{ORG_NAME}</li>}
       <li className="flex gap-3"><MapPin className={`mt-0.5 h-4 w-4 shrink-0 ${iconClass}`} aria-hidden="true" /><address className="not-italic" lang="tr">{ADDRESS}</address></li>
       <li className="flex gap-3"><Phone className={`mt-0.5 h-4 w-4 shrink-0 ${iconClass}`} aria-hidden="true" /><a href={PHONE.href} className={linkClass}>{PHONE.label}</a></li>
+      <li className="flex gap-3"><MessageCircle className={`mt-0.5 h-4 w-4 shrink-0 ${iconClass}`} aria-hidden="true" /><a href={WHATSAPP.href} target="_blank" rel="noopener noreferrer" className={linkClass}>WhatsApp: {WHATSAPP.label}</a></li>
       {EMAILS.map((e) => (
         <li key={e} className="flex gap-3"><Mail className={`mt-0.5 h-4 w-4 shrink-0 ${iconClass}`} aria-hidden="true" /><a href={`mailto:${e}`} className={`break-all ${linkClass}`}>{e}</a></li>
       ))}

@@ -49,6 +49,7 @@ export default {
     waterText: 'Hand-pump wells, large fountain wells and ablution fountains: your water donation knocks on the door of a family, a neighbourhood and even an orphanage where the need is greatest.',
     qurbanBanner: { eyebrow: 'Qurban Aid', title: 'Let your Qurban reach a family with an empty table', text: 'With your Qurban donation, bring the blessing of sharing to people in need.' },
     orphanBanner: { eyebrow: 'Sponsor an Orphan', title: 'Standing by an orphan means carrying a future on your shoulder', text: 'Choose the support that suits you from our orphan support and sponsorship pages.' },
+    iftar: { eyebrow: 'Ramadan Iftar Programme', title: 'Iftar tables shared with children in Bangladesh', text: 'Each Ramadan, BADER volunteers and partners set iftar tables for students so that no child breaks the fast alone.', cta: 'Support Ramadan aid', alts: ['Children seated for iftar holding a BADER Ramadan Iftar 2025 sign', 'Boys seated along a red mat at an iftar table', 'Three boys holding iftar meal boxes'] },
     mosqueEyebrow: 'Mosque Construction', mosqueTitle: 'Let us build a place for prostration',
     mosqueText: 'A mosque is a community’s centre of worship and solidarity. You can support our mosque construction work.',
     quranEyebrow: 'Quran Aid', quranTitle: 'Let the children of the ummah not be deprived of the Quran',
