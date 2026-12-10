@@ -7,6 +7,7 @@
 const P = (src, w, h, pos = 'center') => ({ src, w, h, pos });
 
 export const IMG = {
+  activitiesGroup: P('images/activities/activities-children-group-school-courtyard.jpg', 2000, 924, 'center 40%'),
   iftar24Group: P('images/ramadan-2024/iftar-2024-children-with-meals-and-banner.jpg', 1040, 585, 'center 40%'),
   iftar24Boys: P('images/ramadan-2024/iftar-2024-three-boys-with-meal-boxes.jpg', 1280, 960, 'center 35%'),
   iftar24Hall: P('images/ramadan-2024/iftar-2024-children-seated-for-iftar.jpg', 1280, 960, 'center 50%'),
@@ -54,7 +55,7 @@ Object.assign(PHOTOS, { 'news-sponsor': IMG.sponsorBanner, 'news-su': IMG.water,
 // Page banners: real photographs (landscape) so every page opens with a full-width photo.
 Object.assign(PHOTOS, {
   'donate-hero': IMG.orphanGroup, 'vision-hero': IMG.orphanGroup, 'mission-hero': IMG.sponsorChildren, 'board-hero': IMG.sponsorBoys,
-  'activities-hero': IMG.sponsorChildren, 'contact-hero': IMG.orphanMan, 'gallery-hero': IMG.orphanGroup, 'news-hero': IMG.sponsorBoys,
+  'activities-hero': IMG.activitiesGroup, 'contact-hero': IMG.orphanMan, 'gallery-hero': IMG.orphanGroup, 'news-hero': IMG.sponsorBoys,
   'announcement-hero': IMG.sponsorBanner, 'announcements-hero': IMG.sponsorBanner, 'videos-hero': IMG.sponsorChildren, 'blog-hero': IMG.orphanMan, 'faq-hero': IMG.orphanMan, 'bank-hero': IMG.sponsorBoys,
 });
 export const LOGO_FILE = 'logo.png';
