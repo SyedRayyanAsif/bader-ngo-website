@@ -1,0 +1,212 @@
+import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { ArrowRight, Heart, Quote, Play } from 'lucide-react';
+import { CATEGORIES, FEATURED, byKey } from '../data/categories';
+import { NEWS } from '../data/news';
+import { useLp, useLang, usePageTitle } from '../lib/lp';
+import Img from '../components/Img';
+import SectionHeading from '../components/SectionHeading';
+import { CampaignBanner, CategoryTile, NewsCard } from '../components/Cards';
+import Gallery from '../components/Gallery';
+import HeroSlideshow from '../components/HeroSlideshow';
+import { VIDEOS } from '../data/videos';
+import ContactInfo from '../components/ContactInfo';
+import { MAP_EMBED } from '../data/contact';
+
+export default function Home() {
+  const { t } = useTranslation();
+  const lp = useLp();
+  const lang = useLang();
+  usePageTitle('', t('home.heroText'));
+  const feat = FEATURED.map((k) => byKey(k));
+  const water = byKey('water');
+  return (
+    <>
+      <HeroSlideshow />
+
+      <section className="bg-crimson-500 text-white">
+        <div className="container-x flex flex-col items-start justify-between gap-4 py-6 md:flex-row md:items-center">
+          <p className="text-lg font-medium md:text-xl">{t('home.stripText')}</p>
+          <div className="flex flex-wrap items-center gap-3">
+            <Link to={lp('/donate')} className="btn btn-white !px-7 !py-3 font-semibold"><Heart className="h-5 w-5" aria-hidden="true" />{t('common.donateNow')}</Link>
+            <Link to={lp('/bank-accounts')} className="font-semibold underline underline-offset-4 hover:text-white/85">{t('nav.bank')}</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className="lg:col-span-4"><SectionHeading eyebrow={t('home.catsEyebrow')} title={t('home.catsTitle')} text={t('home.catsText')} /></div>
+          <div className="lg:col-span-8">
+          <div className="grid gap-x-9 gap-y-12 sm:grid-cols-2">
+            {feat.map((c, i) => <CategoryTile key={c.key} cat={c} seed={i} />)}
+          </div>
+          <div className="mt-12 flex flex-wrap gap-2">
+            {CATEGORIES.filter((c) => !FEATURED.includes(c.key)).map((c) => (
+              <Link key={c.key} to={lp(`/donate/${c.slug}`)} className="rounded-sm border border-sand-200 bg-white px-4 py-2 text-sm font-medium text-pine-900 transition-colors hover:border-pine-700 hover:bg-pine-50">{t(`cats.${c.key}.name`)}</Link>
+            ))}
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-sand-200 py-24">
+        <div className="container-x grid items-center gap-12 lg:grid-cols-2">
+          <div className="relative">
+            <div className="aspect-[4/3] overflow-hidden zoom-img"><Img slot="home-about" scene="hands" seed={2} alt="" /></div>
+            <div className="absolute -bottom-6 end-4 hidden bg-pine-800 p-5 text-white md:block">
+              <p className="font-display text-4xl font-semibold text-crimson-300">{t('home.impact.1.value')}</p>
+              <p className="mt-1 max-w-[180px] text-sm text-white/85">{t('home.impact.1.label')}</p>
+            </div>
+          </div>
+          <div>
+            <p className="eyebrow mb-2">{t('home.aboutEyebrow')}</p>
+            <h2 className="mb-5 flex gap-3 text-3xl font-semibold text-pine-900 md:text-4xl"><Quote className="mt-1 h-8 w-8 shrink-0 text-crimson-500" aria-hidden="true" />{t('home.aboutTitle')}</h2>
+            <p className="mb-4 text-lg text-ink-soft">{t('home.aboutP1')}</p>
+            <p className="mb-7 text-ink-soft">{t('home.aboutP2')}</p>
+            <Link to={lp('/about')} className="btn btn-pine">{t('home.aboutCta')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-y border-sand-200 bg-white py-24">
+        <div className="container-x">
+          <SectionHeading eyebrow={t('home.mvEyebrow')} title={t('home.mvTitle')} />
+          <div className="grid gap-10 md:grid-cols-2 md:gap-0">
+            <article className="md:border-e md:border-sand-200 md:pe-12">
+              <h3 className="mb-3 text-2xl font-semibold text-pine-800">{t('nav.vision')}</h3>
+              <p className="text-lg text-ink-soft">{t('home.visionShort')}</p>
+              <Link to={lp('/vision')} className="mt-5 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.learnMore')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
+            </article>
+            <article className="md:ps-12">
+              <h3 className="mb-3 text-2xl font-semibold text-pine-800">{t('nav.mission')}</h3>
+              <p className="text-lg text-ink-soft">{t('home.missionShort')}</p>
+              <Link to={lp('/mission')} className="mt-5 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.learnMore')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="container-x grid items-center gap-12 lg:grid-cols-2">
+          <div className="order-2 lg:order-1">
+            <p className="eyebrow mb-2">{t('home.waterEyebrow')}</p>
+            <h2 className="mb-4 text-3xl font-semibold text-pine-900 md:text-4xl">{t('home.waterTitle')}</h2>
+            <p className="mb-6 text-lg text-ink-soft">{t('home.waterText')}</p>
+            <ul className="mb-8 grid gap-3 sm:grid-cols-3">
+              {t('cats.water.items').map((it, i) => (
+                <li key={i} className="border border-sand-200 bg-white p-4">
+                  <p className="font-semibold text-pine-900">{it.t}</p>
+                </li>
+              ))}
+            </ul>
+            <Link to={lp(`/donate/${water.slug}`)} className="btn btn-red">{t('common.donate')}</Link>
+          </div>
+          <div className="order-1 grid grid-cols-2 gap-4 lg:order-2">
+            <div className="col-span-2 aspect-[16/9] overflow-hidden zoom-img"><Img slot="cat-water" scene="water" seed={0} alt="" /></div>
+            <div className="aspect-[4/3] overflow-hidden zoom-img"><Img slot="cat-water-2" scene="water" seed={3} alt="" /></div>
+            <div className="aspect-[4/3] overflow-hidden zoom-img"><Img slot="cat-water-3" scene="children" seed={5} alt="" /></div>
+          </div>
+        </div>
+      </section>
+
+      <CampaignBanner slot="home-banner-qurban" scene="qurban" seed={1} eyebrow={t('home.qurbanBanner.eyebrow')} title={t('home.qurbanBanner.title')} text={t('home.qurbanBanner.text')}
+        to={<><Link to={lp('/donate/qurban')} className="btn btn-red">{t('common.donate')}</Link><Link to={lp('/donate/qurban')} className="btn btn-ghost">{t('common.learnMore')}</Link></>} />
+
+      <section className="py-20">
+        <div className="container-x grid gap-6 md:grid-cols-2">
+          {[
+            { k: 'mosque', e: 'home.mosqueEyebrow', ti: 'home.mosqueTitle', tx: 'home.mosqueText', seed: 2 },
+            { k: 'quran', e: 'home.quranEyebrow', ti: 'home.quranTitle', tx: 'home.quranText', seed: 4 },
+          ].map((b) => {
+            const c = byKey(b.k);
+            return (
+              <article key={b.k} className="group relative isolate overflow-hidden bg-pine-900">
+                <div className="absolute inset-0 -z-10 zoom-img"><Img slot={`cat-${c.key}`} scene={c.scene} seed={b.seed} alt="" /></div>
+                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/80 via-50% to-black/10" />
+                <div className="flex min-h-[440px] flex-col justify-end p-8 text-white">
+                  <p className="eyebrow mb-2 !text-crimson-300">{t(b.e)}</p>
+                  <h2 className="text-2xl font-semibold md:text-3xl">{t(b.ti)}</h2>
+                  <p className="mt-3 max-w-md text-white/85">{t(b.tx)}</p>
+                  <Link to={lp(`/donate/${c.slug}`)} className="btn btn-red mt-6 self-start">{t('common.donate')}</Link>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <CampaignBanner flip slot="home-banner-orphan" scene="sponsor" seed={3} eyebrow={t('home.orphanBanner.eyebrow')} title={t('home.orphanBanner.title')} text={t('home.orphanBanner.text')}
+        to={<><Link to={lp('/donate/orphan-sponsorship')} className="btn btn-red">{t('cats.sponsor.name')}</Link><Link to={lp('/donate/orphan-support')} className="btn btn-ghost">{t('cats.orphan.name')}</Link></>} />
+
+      <section className="border-y border-sand-200 py-20">
+        <div className="container-x">
+          <SectionHeading eyebrow={t('home.impactEyebrow')} title={t('home.impactTitle')} />
+          <dl className="grid border-t border-sand-200 sm:grid-cols-2 lg:grid-cols-4">
+            {t('home.impact').map((it, i) => (
+              <div key={i} className="border-b border-sand-200 py-8 pe-6 lg:border-b-0 lg:border-e lg:px-8 lg:first:ps-0 lg:last:border-e-0">
+                <dt className="font-display text-5xl font-semibold text-pine-800">{it.value}</dt>
+                <dd className="mt-3 text-ink-soft">{it.label}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-5 text-sm text-ink-soft">{t('home.impactNote')}</p>
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="container-x">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <SectionHeading eyebrow={t('home.newsEyebrow')} title={t('home.newsTitle')} />
+            <Link to={lp('/news')} className="mb-10 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
+          </div>
+          <div className="grid gap-5 md:grid-cols-3">
+            {[NEWS[4], NEWS[0], NEWS[5]].map((n) => <NewsCard key={n.id} item={n} />)}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-sand-200 py-20">
+        <div className="container-x">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <SectionHeading eyebrow={t('home.galleryEyebrow')} title={t('home.galleryTitle')} />
+            <Link to={lp('/gallery')} className="mb-10 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
+          </div>
+          <Gallery />
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="container-x">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <SectionHeading eyebrow={t('home.videoEyebrow')} title={t('home.videoTitle')} />
+            <Link to={lp('/videos')} className="mb-10 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
+          </div>
+          <div className="grid gap-5 md:grid-cols-3">
+            {VIDEOS.map((v, i) => (
+              <Link key={v.key} to={lp('/videos')} className="group relative isolate block aspect-video overflow-hidden bg-pine-900 card-lift">
+                <div className="absolute inset-0 -z-10 zoom-img"><img src={`${import.meta.env.BASE_URL}${v.poster}`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" /></div>
+                <div className="absolute inset-0 -z-10 bg-black/45" />
+                <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center bg-crimson-500 text-white"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
+                <span className="absolute inset-x-0 bottom-0 p-4 font-semibold text-white">{t('videos.items')[i].title}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="relative isolate overflow-hidden bg-pine-800 py-16 text-white">
+        <div className="container-x grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <h2 className="text-2xl font-semibold md:text-3xl">{t('home.ctaTitle')}</h2><p className="mt-2 max-w-xl text-white/80">{t('home.ctaText')}</p>
+            <div className="mt-6 flex flex-wrap gap-3"><Link to={lp('/contact')} className="btn btn-red">{t('home.ctaButton')}</Link><Link to={lp('/bank-accounts')} className="btn btn-ghost">{t('home.ctaBank')}</Link></div>
+          </div>
+          <div className="space-y-4">
+            <div className="bg-white/10 p-6 ring-1 ring-white/20 text-white/85"><ContactInfo linkClass="hover:text-crimson-300" directions /></div>
+            <iframe title={t('contact.mapTitle')} loading="lazy" className="h-64 w-full border-0 bg-sand-100" allowFullScreen referrerPolicy="no-referrer-when-downgrade" src={MAP_EMBED(lang)} />
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
