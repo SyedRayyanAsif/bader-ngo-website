@@ -190,11 +190,14 @@ export default function Home() {
             <SectionHeading eyebrow={t('home.videoEyebrow')} title={t('home.videoTitle')} />
             <Link to={lp('/videos')} className="mb-10 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
           </div>
-          <div className="grid gap-x-10 border-b border-sand-200 md:grid-cols-3">
+          <div className="grid gap-8 md:grid-cols-3">
             {VIDEOS.map((v, i) => (
-              <Link key={v.key} to={lp('/videos')} className="group flex items-center gap-4 border-t-2 border-pine-900 py-6">
-                <span className="grid h-12 w-12 shrink-0 place-items-center bg-crimson-500 text-white"><Play className="h-5 w-5 translate-x-0.5" aria-hidden="true" /></span>
-                <span className="text-lg font-semibold text-pine-900 group-hover:underline decoration-crimson-500 underline-offset-4">{t('videos.items')[i].title}</span>
+              <Link key={v.key} to={lp('/videos')} className="group block" aria-label={t('videos.items')[i].title}>
+                <span className="relative block aspect-video overflow-hidden bg-pine-900">
+                  <img src={`${import.meta.env.BASE_URL}${v.poster}`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover transition-opacity duration-300 group-hover:opacity-90" />
+                  <span className="absolute inset-0 grid place-items-center"><span className="grid h-14 w-14 place-items-center bg-crimson-500 text-white"><Play className="h-6 w-6 translate-x-0.5" aria-hidden="true" /></span></span>
+                </span>
+                <span className="mt-3 block text-lg font-semibold text-pine-900 group-hover:underline decoration-crimson-500 underline-offset-4">{t('videos.items')[i].title}</span>
               </Link>
             ))}
           </div>

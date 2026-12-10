@@ -63,7 +63,7 @@ export default function CategoryPage() {
   const others = CATEGORIES.filter((c) => c !== cat).slice(idx % 6, (idx % 6) + 3);
   const extraScene = { water: 'children', mosque: 'children', orphan: 'school', food: 'qurban', humanitarian: 'tents' }[cat.key] || cat.scene;
 
-  const videoIdx = VIDEOS.findIndex((v) => v.cat === cat.key);
+  const videoIdx = VIDEOS.findIndex((v) => v.cat === cat.key || (cat.key === 'sponsor' && v.key === 'orphanage'));
   const real = [2, 3, 4].map((n) => `cat-${cat.key}-${n}`).filter((sl) => PHOTOS[sl]);
   const blocks = {
     intro: () => (
