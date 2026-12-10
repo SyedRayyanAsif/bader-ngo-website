@@ -86,10 +86,14 @@ const IBANS = [
   { bank: 'Albaraka Türk Katılım Bankası', logo: 'images/banks/albaraka-turk.png', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR08 0020 3000 0981 1804 0000 01', orphan: true },
 ];
 
-function BankLogo({ src, name }) {
+function BankName({ src, name }) {
   const [ok, setOk] = useState(true);
-  if (!ok) return null;
-  return <img src={`${import.meta.env.BASE_URL}${src}`} alt={name} onError={() => setOk(false)} className="h-10 w-auto max-w-[180px] object-contain" />;
+  return (
+    <div className="flex items-center gap-4">
+      {ok && <img src={`${import.meta.env.BASE_URL}${src}`} alt="" onError={() => setOk(false)} className="h-10 w-auto max-w-[220px] object-contain" />}
+      <h2 className={ok ? 'sr-only' : 'text-xl font-semibold text-pine-900'}>{name}</h2>
+    </div>
+  );
 }
 
 export function Bank() {
@@ -108,7 +112,7 @@ export function Bank() {
             {IBANS.map((a, i) => (
               <article key={i} className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div className="flex items-center gap-4"><BankLogo src={a.logo} name={a.bank} /><h2 className="text-xl font-semibold text-pine-900">{a.bank}</h2></div>
+                  <BankName src={a.logo} name={a.bank} />
                   {a.orphan && <span className="rounded-sm bg-crimson-500/20 px-3 py-1 text-sm font-semibold text-crimson-700">{t('bank.onlyOrphans')}</span>}
                 </div>
                 <dl className="mt-5 space-y-4">
