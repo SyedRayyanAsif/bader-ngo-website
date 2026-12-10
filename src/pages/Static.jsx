@@ -106,9 +106,9 @@ export function Board() {
   const { t } = useTranslation();
   usePageTitle(t('board.title'), t('board.lead'));
   const members = [
-    { name: 'İsa ŞİMŞEK', role: 'president' },
-    { name: 'Kemal KAMACI', role: 'vice' },
-    { name: 'Mohammad Osman GONİ', role: 'secretary' },
+    { name: 'İsa ŞİMŞEK', role: 'president', photo: 'images/board/isa-simsek.jpg', pos: 'center 30%' },
+    { name: 'Kemal KAMACI', role: 'vice', photo: 'images/board/kemal-kamaci.jpg', pos: 'center 22%' },
+    { name: 'Mohammad Osman GONİ', role: 'secretary', photo: 'images/board/mohammad-osman-goni.jpg', pos: 'center 25%' },
   ];
   return (
     <>
@@ -118,7 +118,7 @@ export function Board() {
           <ul className="grid gap-6 md:grid-cols-3">
             {members.map((m) => (
               <li key={m.name} className="overflow-hidden rounded-xl border border-sand-200 bg-white text-center card-lift">
-                <div className="grid aspect-[4/3] place-items-center bg-sand-100"><span className="grid h-24 w-24 place-items-center rounded-full bg-pine-800 text-white"><UserRound className="h-12 w-12" aria-hidden="true" /></span></div>
+                <div className="aspect-[4/3] overflow-hidden bg-sand-100"><img src={`${import.meta.env.BASE_URL}${m.photo}`} alt={m.name} loading="lazy" decoding="async" style={{ objectPosition: m.pos }} className="h-full w-full object-cover" /></div>
                 <div className="p-6"><h2 className="text-xl font-semibold text-pine-900" lang="tr">{m.name}</h2><p className="mt-1 font-medium text-crimson-700">{t(`board.roles.${m.role}`)}</p></div>
               </li>
             ))}
