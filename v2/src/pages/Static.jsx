@@ -91,7 +91,7 @@ export function Mission() {
           <ol className="space-y-6">
             {t('mission.items').map((it, i) => (
               <li key={i} className="flex gap-5 rounded-xl border border-sand-200 bg-white p-6 md:p-8">
-                <span className="font-display text-5xl font-semibold leading-none text-azure-700">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
+                <span className="font-display text-5xl font-semibold leading-none text-pine-800">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
                 <p className="text-lg text-pine-900 md:text-xl">{it}</p>
               </li>
             ))}

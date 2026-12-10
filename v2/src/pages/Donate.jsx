@@ -68,22 +68,16 @@ export default function CategoryPage() {
   const blocks = {
     intro: () => (
       <section key="intro" className="py-16">
-        <div className="container-x grid items-center gap-12 lg:grid-cols-2">
-          <div className="space-y-4">
+        <div className="container-x grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className={`space-y-5 ${real.length > 0 ? 'lg:col-span-5' : 'lg:col-span-8'}`}>
             {!cat.listed && <PendingNotice />}
             {t(`${k}.intro`).map((p, i) => <p key={i} className={i === 0 ? 'text-xl text-pine-900' : 'text-lg text-ink-soft'}>{p}</p>)}
           </div>
           {real.length > 0 ? (
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-4 lg:col-span-7">
               {real.map((sl, j) => <div key={sl} className={`overflow-hidden rounded-2xl zoom-img ${real.length === 1 || (real.length === 3 && j === 0) || (real.length === 2 && false) ? 'col-span-2 aspect-[16/10]' : 'aspect-[4/5]'}`}><Img slot={sl} alt="" /></div>)}
             </div>
-          ) : (
-          <div className="grid grid-cols-2 gap-4">
-            <div className="col-span-2 aspect-[16/9] overflow-hidden rounded-2xl zoom-img"><Img slot={`cat-${cat.key}-2`} scene={cat.scene} seed={idx + 1} alt="" /></div>
-            <div className="aspect-[4/3] overflow-hidden rounded-xl zoom-img"><Img slot={`cat-${cat.key}-3`} scene={extraScene} seed={idx + 2} alt="" /></div>
-            <div className="aspect-[4/3] overflow-hidden rounded-xl zoom-img"><Img slot={`cat-${cat.key}-4`} scene={cat.scene} seed={idx + 5} alt="" /></div>
-          </div>
-          )}
+          ) : null}
         </div>
       </section>
     ),
@@ -109,7 +103,7 @@ export default function CategoryPage() {
           <ol className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {t(`${k}.steps`).map((s, i) => (
               <li key={i} className="relative rounded-xl border border-sand-200 bg-white p-6">
-                <span className="font-display text-4xl font-semibold text-azure-700">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
+                <span className="font-display text-4xl font-semibold text-pine-800">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
                 <h3 className="mt-2 font-semibold text-pine-900">{s.t}</h3><p className="mt-1 text-sm text-ink-soft">{s.d}</p>
               </li>
             ))}
@@ -121,7 +115,7 @@ export default function CategoryPage() {
       <section key="gallery" className="py-16">
         <div className="container-x">
           <SectionHeading title={t('home.galleryTitle')} />
-          <Gallery count={4} masonry={false} />
+          <Gallery count={3} masonry={false} />
         </div>
       </section>
     ),
@@ -153,7 +147,16 @@ export default function CategoryPage() {
         <Fragment key={b}>
           {blocks[b]()}
           {i === 0 && videoIdx >= 0 && (
-            <section className="bg-white py-14"><div className="container-x"><h2 className="mb-6 text-2xl font-semibold text-pine-900">{t('videos.watchTitle')}</h2><div className="max-w-3xl"><VideoPlayer index={videoIdx} headingLevel="h3" /></div></div></section>
+            <section className="border-y border-sand-200 bg-white py-16">
+              <div className="container-x grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
+                <div className="lg:col-span-5">
+                  <p className="eyebrow mb-4">{t('home.videoEyebrow')}</p>
+                  <h2 className="text-3xl font-semibold text-pine-900 md:text-4xl">{t('videos.items')[videoIdx].title}</h2>
+                  <p className="mt-5 text-lg text-ink-soft">{t('videos.items')[videoIdx].text}</p>
+                </div>
+                <div className="lg:col-span-7"><VideoPlayer index={videoIdx} showText={false} /></div>
+              </div>
+            </section>
           )}
         </Fragment>
       ))}
