@@ -30,10 +30,8 @@ export default {
     heroText: 'BADER is an aid association that reaches people in need without distinction of nationality or ethnic origin. From water wells to Qurban, from orphan support to Quran distribution, you can support all of our activities here.',
     heroSecondary: 'Our Activities',
     heroSlides: [
-      { kicker: 'Orphan Support', title: 'Smiles of the children we stand beside', scene: 'children', cat: 'orphan' },
-      { kicker: 'Orphan Sponsorship', title: 'Our volunteers at a sponsorship distribution', scene: 'sponsor', cat: 'sponsor' },
-      { kicker: 'Sponsorship Gifts', title: 'Boys receiving their cash gifts', scene: 'sponsor', cat: 'sponsor' },
-      { kicker: 'Aid Distribution', title: 'Children receiving their gifts', scene: 'sponsor', cat: 'sponsor' },
+      { kicker: 'Ramadan Meals', title: 'A BADER volunteer preparing Ramadan meals', scene: 'children', cat: 'ramadan' },
+      { kicker: 'Water Distribution', title: 'Water tanker distribution in Gaza, 2026', scene: 'sponsor', cat: 'water' },
     ],
     slideshow: 'Featured photographs', slidePause: 'Pause slideshow', slidePlay: 'Play slideshow',
     catsEyebrow: 'Donation Categories', catsTitle: 'Where would you like to help?',

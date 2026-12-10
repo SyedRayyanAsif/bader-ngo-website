@@ -30,10 +30,8 @@ export default {
     heroText: 'BADER, millet ve etnik köken ayrımı yapmadan ihtiyaç sahiplerine uzanan bir yardım derneğidir. Su kuyusundan kurbana, yetim desteğinden Kur’an-ı Kerim ikramına kadar tüm faaliyetlerimize buradan destek olabilirsiniz.',
     heroSecondary: 'Faaliyetlerimiz',
     heroSlides: [
-      { kicker: 'Yetim Yardımı', title: 'Yanında durduğumuz çocukların gülüşleri', scene: 'children', cat: 'orphan' },
-      { kicker: 'Yetim Hamiliği', title: 'Hamilik dağıtımında gönüllülerimiz', scene: 'sponsor', cat: 'sponsor' },
-      { kicker: 'Hamilik Hediyeleri', title: 'Harçlıklarını alan erkek çocuklar', scene: 'sponsor', cat: 'sponsor' },
-      { kicker: 'Yardım Dağıtımı', title: 'Hediyelerini alan çocuklar', scene: 'sponsor', cat: 'sponsor' },
+      { kicker: 'Ramazan Yemekleri', title: 'Ramazan yemeklerini hazırlayan BADER gönüllüsü', scene: 'children', cat: 'ramadan' },
+      { kicker: 'Su Dağıtımı', title: 'Gazze\'de tanker ile su dağıtımı, 2026', scene: 'sponsor', cat: 'water' },
     ],
     slideshow: 'Öne çıkan fotoğraflar', slidePause: 'Gösteriyi duraklat', slidePlay: 'Gösteriyi oynat',
     catsEyebrow: 'Bağış Kategorileri', catsTitle: 'Nereye destek olmak istersiniz?',

@@ -6,9 +6,9 @@ import { PHOTOS } from '../data/photos';
 import { photoUrl } from './Img';
 import { useLp } from '../lib/lp';
 
-const SLOTS = ['hero', 'hero-2', 'hero-3', 'hero-4'];
+const SLOTS = ['hero', 'hero-2'];
 const ALTS = (slides) => slides.map((x) => x.title);
-const DELAY = 6000;
+const DELAY = 5000;
 
 /** Full-width homepage slideshow: auto-advancing, infinite loop, cross-fade, arrows, indicators, swipe, pause. */
 export default function HeroSlideshow() {
