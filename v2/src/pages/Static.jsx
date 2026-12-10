@@ -112,7 +112,7 @@ export function Board() {
   ];
   return (
     <>
-      <PageHero title={t('board.title')} lead={t('board.lead')} scene="sponsor" seed={1} slot="board-hero" crumbs={[{ label: t('nav.about') }, { label: t('board.title') }]} />
+      <PageHero plain title={t('board.title')} lead={t('board.lead')} scene="sponsor" seed={1} slot="board-hero" crumbs={[{ label: t('nav.about') }, { label: t('board.title') }]} />
       <section className="py-16">
         <div className="container-x">
           <ul className="grid gap-6 md:grid-cols-3">
