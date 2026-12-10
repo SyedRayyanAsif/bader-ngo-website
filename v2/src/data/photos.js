@@ -7,6 +7,10 @@
 const P = (src, w, h, pos = 'center') => ({ src, w, h, pos });
 
 export const IMG = {
+  iftar24Group: P('images/ramadan-2024/iftar-2024-children-with-meals-and-banner.jpg', 1040, 585, 'center 40%'),
+  iftar24Boys: P('images/ramadan-2024/iftar-2024-three-boys-with-meal-boxes.jpg', 1280, 960, 'center 35%'),
+  iftar24Hall: P('images/ramadan-2024/iftar-2024-children-seated-for-iftar.jpg', 1280, 960, 'center 50%'),
+  iftar24Girls: P('images/ramadan-2024/iftar-2024-girls-holding-banner.jpg', 1040, 585, 'center 30%'),
   heroMeals: P('images/hero/ramadan-meals-volunteer.jpg', 1920, 1079, 'center 50%'),
   heroWater: P('images/hero/water-tanker-distribution-gaza.jpg', 1920, 1080, 'center 50%'),
   iftarSign: P('images/ramadan/iftar-programme-2025-sign-and-rows.jpg', 1280, 960, 'center 55%'),
@@ -31,7 +35,7 @@ export const IMG = {
 };
 
 /** Gallery order (captions live in locales: gallery.photos, same order). */
-export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer, IMG.water, IMG.qurban, IMG.quran, IMG.mosqueHall];
+export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer, IMG.water, IMG.qurban, IMG.quran, IMG.mosqueHall, IMG.iftar24Group, IMG.iftar24Boys, IMG.iftar24Hall, IMG.iftar24Girls];
 
 export const PHOTOS = {
   // homepage slideshow
@@ -54,3 +58,9 @@ Object.assign(PHOTOS, {
   'announcement-hero': IMG.sponsorBanner, 'announcements-hero': IMG.sponsorBanner, 'videos-hero': IMG.sponsorChildren, 'blog-hero': IMG.orphanMan, 'faq-hero': IMG.orphanMan, 'bank-hero': IMG.sponsorBoys,
 });
 export const LOGO_FILE = 'logo.png';
+
+// Heroes for the donation categories that had no photograph yet
+Object.assign(PHOTOS, {
+  'cat-general': IMG.iftar24Hall, 'cat-zakat': IMG.iftar24Boys, 'cat-sadaqah': IMG.iftar24Girls, 'cat-humanitarian': IMG.iftar24Group,
+  'cat-emergency': IMG.newsDeprem, 'cat-education': IMG.mosqueHall, 'cat-health': IMG.orphanMan,
+});
