@@ -160,7 +160,7 @@ export default function CategoryPage() {
       <section className="bg-white py-16">
         <div className="container-x">
           <SectionHeading title={t('nav.allCategories')} />
-          <div className="grid gap-4 md:grid-cols-3">{others.map((c, i) => <CategoryTile key={c.key} cat={c} seed={i} />)}</div>
+          <div className="grid gap-x-10 md:grid-cols-2 lg:grid-cols-3">{others.map((c, i) => <CategoryTile key={c.key} cat={c} seed={i} />)}</div>
         </div>
       </section>
     </>

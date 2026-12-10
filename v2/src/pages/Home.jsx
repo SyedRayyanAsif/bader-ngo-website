@@ -38,8 +38,8 @@ export default function Home() {
         <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-4"><SectionHeading eyebrow={t('home.catsEyebrow')} title={t('home.catsTitle')} text={t('home.catsText')} /></div>
           <div className="lg:col-span-8">
-          <div className="grid gap-x-9 gap-y-12 sm:grid-cols-2">
-            {feat.map((c, i) => <CategoryTile key={c.key} cat={c} seed={i} />)}
+          <div className="grid gap-x-10 border-b border-sand-200 sm:grid-cols-2">
+            {feat.map((c) => <CategoryTile key={c.key} cat={c} />)}
           </div>
           <div className="mt-12 flex flex-wrap gap-2">
             {CATEGORIES.filter((c) => !FEATURED.includes(c.key)).map((c) => (
@@ -102,34 +102,24 @@ export default function Home() {
             </ul>
             <Link to={lp(`/donate/${water.slug}`)} className="btn btn-red">{t('common.donate')}</Link>
           </div>
-          <div className="order-1 grid grid-cols-2 gap-4 lg:order-2">
-            <div className="col-span-2 aspect-[16/9] overflow-hidden zoom-img"><Img slot="cat-water" scene="water" seed={0} alt="" /></div>
-            <div className="aspect-[4/3] overflow-hidden zoom-img"><Img slot="cat-water-2" scene="water" seed={3} alt="" /></div>
-            <div className="aspect-[4/3] overflow-hidden zoom-img"><Img slot="cat-water-3" scene="children" seed={5} alt="" /></div>
-          </div>
+          <div className="order-1 aspect-[4/3] overflow-hidden zoom-img lg:order-2"><Img slot="cat-water" scene="water" seed={0} alt="" /></div>
         </div>
       </section>
 
-      <CampaignBanner slot="home-banner-qurban" scene="qurban" seed={1} eyebrow={t('home.qurbanBanner.eyebrow')} title={t('home.qurbanBanner.title')} text={t('home.qurbanBanner.text')}
-        to={<><Link to={lp('/donate/qurban')} className="btn btn-red">{t('common.donate')}</Link><Link to={lp('/donate/qurban')} className="btn btn-ghost">{t('common.learnMore')}</Link></>} />
-
-      <section className="py-20">
-        <div className="container-x grid gap-6 md:grid-cols-2">
+      <section className="border-y border-sand-200 bg-white py-20">
+        <div className="container-x grid gap-12 md:grid-cols-3 md:gap-0">
           {[
-            { k: 'mosque', e: 'home.mosqueEyebrow', ti: 'home.mosqueTitle', tx: 'home.mosqueText', seed: 2 },
-            { k: 'quran', e: 'home.quranEyebrow', ti: 'home.quranTitle', tx: 'home.quranText', seed: 4 },
-          ].map((b) => {
+            { k: 'qurban', e: 'home.qurbanBanner.eyebrow', ti: 'home.qurbanBanner.title', tx: 'home.qurbanBanner.text' },
+            { k: 'mosque', e: 'home.mosqueEyebrow', ti: 'home.mosqueTitle', tx: 'home.mosqueText' },
+            { k: 'quran', e: 'home.quranEyebrow', ti: 'home.quranTitle', tx: 'home.quranText' },
+          ].map((b, n) => {
             const c = byKey(b.k);
             return (
-              <article key={b.k} className="group relative isolate overflow-hidden bg-pine-900">
-                <div className="absolute inset-0 -z-10 zoom-img"><Img slot={`cat-${c.key}`} scene={c.scene} seed={b.seed} alt="" /></div>
-                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/80 via-50% to-black/10" />
-                <div className="flex min-h-[440px] flex-col justify-end p-8 text-white">
-                  <p className="eyebrow mb-2 !text-crimson-300">{t(b.e)}</p>
-                  <h2 className="text-2xl font-semibold md:text-3xl">{t(b.ti)}</h2>
-                  <p className="mt-3 max-w-md text-white/85">{t(b.tx)}</p>
-                  <Link to={lp(`/donate/${c.slug}`)} className="btn btn-red mt-6 self-start">{t('common.donate')}</Link>
-                </div>
+              <article key={b.k} className={`flex flex-col ${n > 0 ? 'md:border-s md:border-sand-200 md:ps-10' : ''} ${n < 2 ? 'md:pe-10' : ''}`}>
+                <p className="eyebrow mb-3">{t(b.e)}</p>
+                <h2 className="text-2xl font-semibold text-pine-900 md:text-3xl">{t(b.ti)}</h2>
+                <p className="mt-4 flex-1 text-ink-soft">{t(b.tx)}</p>
+                <Link to={lp(`/donate/${c.slug}`)} className="btn btn-red mt-6 self-start">{t('common.donate')}</Link>
               </article>
             );
           })}
@@ -160,7 +150,7 @@ export default function Home() {
             <SectionHeading eyebrow={t('home.newsEyebrow')} title={t('home.newsTitle')} />
             <Link to={lp('/news')} className="mb-10 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
           </div>
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid gap-x-10 md:grid-cols-3">
             {[NEWS[4], NEWS[0], NEWS[5]].map((n) => <NewsCard key={n.id} item={n} />)}
           </div>
         </div>
@@ -172,7 +162,7 @@ export default function Home() {
             <SectionHeading eyebrow={t('home.galleryEyebrow')} title={t('home.galleryTitle')} />
             <Link to={lp('/gallery')} className="mb-10 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
           </div>
-          <Gallery />
+          <Gallery count={3} />
         </div>
       </section>
 
@@ -182,13 +172,11 @@ export default function Home() {
             <SectionHeading eyebrow={t('home.videoEyebrow')} title={t('home.videoTitle')} />
             <Link to={lp('/videos')} className="mb-10 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
           </div>
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid gap-x-10 border-b border-sand-200 md:grid-cols-3">
             {VIDEOS.map((v, i) => (
-              <Link key={v.key} to={lp('/videos')} className="group relative isolate block aspect-video overflow-hidden bg-pine-900 card-lift">
-                <div className="absolute inset-0 -z-10 zoom-img"><img src={`${import.meta.env.BASE_URL}${v.poster}`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" /></div>
-                <div className="absolute inset-0 -z-10 bg-black/45" />
-                <span className="absolute inset-0 grid place-items-center"><span className="grid h-16 w-16 place-items-center bg-crimson-500 text-white"><Play className="h-7 w-7 translate-x-0.5" aria-hidden="true" /></span></span>
-                <span className="absolute inset-x-0 bottom-0 p-4 font-semibold text-white">{t('videos.items')[i].title}</span>
+              <Link key={v.key} to={lp('/videos')} className="group flex items-center gap-4 border-t-2 border-pine-900 py-6">
+                <span className="grid h-12 w-12 shrink-0 place-items-center bg-crimson-500 text-white"><Play className="h-5 w-5 translate-x-0.5" aria-hidden="true" /></span>
+                <span className="text-lg font-semibold text-pine-900 group-hover:underline decoration-crimson-500 underline-offset-4">{t('videos.items')[i].title}</span>
               </Link>
             ))}
           </div>
