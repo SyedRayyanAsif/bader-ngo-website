@@ -82,9 +82,15 @@ export function Contact() {
 }
 
 const IBANS = [
-  { bank: 'Ziraat Katılım', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR21 0020 9000 0155 9167 0000 01', orphan: false },
-  { bank: 'Albaraka Türk Katılım Bankası', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR08 0020 3000 0981 1804 0000 01', orphan: true },
+  { bank: 'Ziraat Katılım', logo: 'images/banks/ziraat-katilim.png', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR21 0020 9000 0155 9167 0000 01', orphan: false },
+  { bank: 'Albaraka Türk Katılım Bankası', logo: 'images/banks/albaraka-turk.png', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR08 0020 3000 0981 1804 0000 01', orphan: true },
 ];
+
+function BankLogo({ src, name }) {
+  const [ok, setOk] = useState(true);
+  if (!ok) return null;
+  return <img src={`${import.meta.env.BASE_URL}${src}`} alt={name} onError={() => setOk(false)} className="h-10 w-auto max-w-[180px] object-contain" />;
+}
 
 export function Bank() {
   const { t } = useTranslation();
@@ -95,14 +101,14 @@ export function Bank() {
   };
   return (
     <>
-      <PageHero title={t('bank.title')} lead={t('bank.lead')} scene="coins" seed={1} slot="bank-hero" crumbs={[{ label: t('bank.title') }]} />
+      <PageHero plain title={t('bank.title')} lead={t('bank.lead')} scene="coins" seed={1} slot="bank-hero" crumbs={[{ label: t('bank.title') }]} />
       <section className="py-16">
         <div className="container-x max-w-4xl">
           <div className="grid gap-6">
             {IBANS.map((a, i) => (
               <article key={i} className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <h2 className="text-xl font-semibold text-pine-900">{a.bank}</h2>
+                  <div className="flex items-center gap-4"><BankLogo src={a.logo} name={a.bank} /><h2 className="text-xl font-semibold text-pine-900">{a.bank}</h2></div>
                   {a.orphan && <span className="rounded-sm bg-crimson-500/20 px-3 py-1 text-sm font-semibold text-crimson-700">{t('bank.onlyOrphans')}</span>}
                 </div>
                 <dl className="mt-5 space-y-4">
