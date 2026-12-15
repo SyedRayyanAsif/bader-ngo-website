@@ -81,6 +81,61 @@ export default function CategoryPage() {
         </div>
       </section>
     ),
+    program: () => {
+      const p = `${k}.program`;
+      const wa = `https://wa.me/905399441387?text=${encodeURIComponent(t('common.whatsappSponsor'))}`;
+      return (
+        <section key="program" className="bg-white py-16">
+          <div className="container-x">
+            <SectionHeading eyebrow={t(`${p}.eyebrow`)} title={t(`${p}.title`)} text={t(`${p}.lead`)} />
+            <div className="grid gap-6 lg:grid-cols-12">
+              <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+                {t(`${p}.stats`).map((s, i) => (
+                  <div key={i} className="border border-sand-200 bg-sand-50 p-6">
+                    <p className="font-display text-5xl font-semibold text-pine-800">{s.value}</p>
+                    <p className="mt-2 text-ink-soft">{s.label}</p>
+                  </div>
+                ))}
+                <div className="border border-sand-200 bg-sand-50 p-6 sm:col-span-2">
+                  <p className="mb-3 font-semibold text-pine-900">{t(`${p}.aimsTitle`)}</p>
+                  <ul className="grid gap-2 sm:grid-cols-3">
+                    {t(`${p}.aims`).map((a, i) => <li key={i} className="text-ink-soft">{a}</li>)}
+                  </ul>
+                </div>
+              </div>
+              <div className="bg-pine-800 p-8 text-white lg:col-span-5">
+                <p className="eyebrow !text-crimson-300">{t(`${p}.priceLabel`)}</p>
+                <p className="mt-3 font-display text-6xl font-semibold">{t(`${p}.amount`)}</p>
+                <p className="mt-1 text-lg text-white/85">{t(`${p}.per`)} · {t(`${p}.day`)}</p>
+                <p className="mt-4 text-white/80">{t(`${p}.year`)}</p>
+              </div>
+            </div>
+            <h3 className="mb-6 mt-14 text-2xl font-semibold text-pine-900">{t(`${p}.howTitle`)}</h3>
+            <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+              {t(`${p}.how`).map((h, i) => (
+                <li key={i} className="border border-sand-200 bg-sand-50 p-6">
+                  <h4 className="font-semibold text-pine-900">{h.t}</h4><p className="mt-1 text-sm text-ink-soft">{h.d}</p>
+                </li>
+              ))}
+            </ul>
+            <h3 className="mb-6 mt-14 text-2xl font-semibold text-pine-900">{t(`${p}.joinTitle`)}</h3>
+            <ol className="grid gap-5 md:grid-cols-3">
+              {t(`${p}.join`).map((s, i) => (
+                <li key={i} className="border border-sand-200 bg-white p-6">
+                  <span className="font-display text-4xl font-semibold text-pine-800">{i + 1}</span>
+                  <p className="mt-2 text-pine-900">{s}</p>
+                </li>
+              ))}
+            </ol>
+            <p className="mt-4 text-sm text-ink-soft">{t(`${p}.note`)}</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a href={wa} target="_blank" rel="noopener noreferrer" className="btn btn-red">{t(`${p}.cta`)}</a>
+              <Link to={lp('/bank-accounts')} className="btn btn-outline">{t(`${p}.bank`)}</Link>
+            </div>
+          </div>
+        </section>
+      );
+    },
     items: () => (
       <section key="items" className="bg-white py-16">
         <div className="container-x">

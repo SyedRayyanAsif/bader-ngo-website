@@ -118,7 +118,7 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
           <NavLink to={lp('')} end className={link}>{t('nav.home')}</NavLink>
           <Dropdown id="about" label={t('nav.about')} open={open} setOpen={setOpen}>
             <div className="w-56">
@@ -129,6 +129,7 @@ export default function Header() {
             </div>
           </Dropdown>
           <NavLink to={lp('/activities')} className={link}>{t('nav.activities')}</NavLink>
+          <NavLink to={lp('/students')} className={link}>{t('nav.students')}</NavLink>
           <NavLink to={lp('/volunteer')} className={link}>{t('nav.volunteer')}</NavLink>
           <Dropdown id="donate" label={t('nav.donate')} open={open} setOpen={setOpen} panelClass="w-[640px]">
             <p className="px-3 pb-2 pt-1 text-xs font-semibold uppercase tracking-wider text-crimson-700">{t('nav.allCategories')}</p>
@@ -156,14 +157,14 @@ export default function Header() {
 
         <div className="flex items-center gap-2">
           <Link to={lp('/donate')} className="btn btn-red !px-4 !py-2.5 text-sm md:text-base"><Heart className="h-4 w-4" aria-hidden="true" />{t('common.donate')}</Link>
-          <button type="button" className="grid h-11 w-11 place-items-center rounded-md text-pine-900 hover:bg-pine-50 lg:hidden" aria-expanded={mobile} aria-controls="mobile-nav" aria-label={mobile ? t('common.closeMenu') : t('common.openMenu')} onClick={() => setMobile((v) => !v)}>
+          <button type="button" className="grid h-11 w-11 place-items-center rounded-md text-pine-900 hover:bg-pine-50 xl:hidden" aria-expanded={mobile} aria-controls="mobile-nav" aria-label={mobile ? t('common.closeMenu') : t('common.openMenu')} onClick={() => setMobile((v) => !v)}>
             {mobile ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
       </div>
 
       {mobile && (
-        <nav id="mobile-nav" aria-label="Mobile" className="absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-7rem)] overflow-y-auto border-t border-sand-200 bg-white px-5 pb-10 pt-4 shadow-2xl lg:hidden">
+        <nav id="mobile-nav" aria-label="Mobile" className="absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-7rem)] overflow-y-auto border-t border-sand-200 bg-white px-5 pb-10 pt-4 shadow-2xl xl:hidden">
           <ul className="space-y-1 text-lg">
             <li><Link to={lp('')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.home')}</Link></li>
             <li><Link to={lp('/about')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.about')}</Link></li>
@@ -173,6 +174,7 @@ export default function Header() {
               <Link to={lp('/mission')} className="block px-3 py-2">{t('nav.mission')}</Link>
             </li>
             <li><Link to={lp('/activities')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.activities')}</Link></li>
+            <li><Link to={lp('/students')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.students')}</Link></li>
             <li><Link to={lp('/volunteer')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.volunteer')}</Link></li>
             <li>
               <button type="button" aria-expanded={mDonate} onClick={() => setMDonate((v) => !v)} className="flex w-full items-center justify-between rounded px-3 py-3 font-medium text-pine-900">

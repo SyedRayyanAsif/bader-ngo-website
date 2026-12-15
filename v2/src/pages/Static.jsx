@@ -46,6 +46,13 @@ export function About() {
           </div>
         </div>
       </section>
+      <section className="border-y border-sand-200 py-16">
+        <div className="container-x mx-auto max-w-3xl text-center">
+          <SectionHeading center title={t('home.student.title')} text={t('home.student.text')} />
+          <p className="text-sm text-ink-soft">{t('home.student.note')}</p>
+          <Link to={lp('/students')} className="btn btn-red mt-6">{t('home.student.cta')}</Link>
+        </div>
+      </section>
       <section className="bg-pine-900 py-14 text-center text-white">
         <div className="container-x"><h2 className="mb-6 text-2xl font-semibold md:text-3xl">{t('about.ctaTitle')}</h2><Link to={lp('/donate')} className="btn btn-red">{t('common.donateNow')}</Link></div>
       </section>

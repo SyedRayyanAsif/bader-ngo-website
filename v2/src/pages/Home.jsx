@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Heart, Quote, Play } from 'lucide-react';
+import { ArrowRight, Heart, Quote, Play, Users, CalendarDays, GraduationCap } from 'lucide-react';
 import { CATEGORIES, FEATURED, byKey } from '../data/categories';
 import { NEWS } from '../data/news';
 import { useLp, useLang, usePageTitle } from '../lib/lp';
@@ -83,6 +83,29 @@ export default function Home() {
               <p className="text-lg text-ink-soft">{t('home.missionShort')}</p>
               <Link to={lp('/mission')} className="mt-5 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.learnMore')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="container-x grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className="lg:col-span-5">
+            <p className="eyebrow mb-3">{t('home.student.eyebrow')}</p>
+            <h2 className="text-3xl font-semibold text-pine-900 md:text-4xl">{t('home.student.title')}</h2>
+            <p className="mt-5 text-lg text-ink-soft">{t('home.student.text')}</p>
+            <Link to={lp('/students')} className="btn btn-red mt-7">{t('home.student.cta')}</Link>
+          </div>
+          <div className="lg:col-span-7">
+            <ul className="grid gap-4 sm:grid-cols-3">
+              {t('home.student.items').map((it, i) => { const I = [Users, CalendarDays, GraduationCap][i]; return (
+                <li key={i} className="border border-sand-200 bg-white p-6">
+                  <span className="mb-4 grid h-11 w-11 place-items-center bg-pine-800 text-crimson-300"><I className="h-5 w-5" aria-hidden="true" /></span>
+                  <p className="font-semibold text-pine-900">{it.t}</p>
+                  <p className="mt-1 text-sm text-ink-soft">{it.d}</p>
+                </li>
+              ); })}
+            </ul>
+            <p className="mt-4 text-sm text-ink-soft">{t('home.student.note')}</p>
           </div>
         </div>
       </section>

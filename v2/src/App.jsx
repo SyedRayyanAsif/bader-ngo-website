@@ -10,6 +10,7 @@ import WhatsAppButton from './components/WhatsAppButton';
 import Home from './pages/Home';
 import { About, Vision, Mission, Board } from './pages/Static';
 import Activities from './pages/Activities';
+import Students from './pages/Students';
 import CategoryPage, { DonateIndex } from './pages/Donate';
 import { News, NewsDetail, GalleryPage, Videos, Faq } from './pages/Media';
 import { BlogList, BlogPost } from './pages/Blog';
@@ -59,6 +60,7 @@ export default function App() {
           <Route path="mission" element={<Mission />} />
           <Route path="board" element={<Board />} />
           <Route path="activities" element={<Activities />} />
+          <Route path="students" element={<Students />} />
           <Route path="donate" element={<DonateIndex />} />
           <Route path="donate/:slug" element={<CategoryPage />} />
           <Route path="news" element={<News type="news" />} />
