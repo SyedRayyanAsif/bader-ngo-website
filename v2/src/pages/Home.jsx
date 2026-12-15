@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Heart, Quote, Play, Users, CalendarDays, GraduationCap } from 'lucide-react';
+import { ArrowRight, Heart, Quote, Play, Users, Globe, GraduationCap } from 'lucide-react';
 import { CATEGORIES, FEATURED, byKey } from '../data/categories';
 import { NEWS } from '../data/news';
 import { useLp, useLang, usePageTitle } from '../lib/lp';
@@ -97,7 +97,7 @@ export default function Home() {
           </div>
           <div className="lg:col-span-7">
             <ul className="grid gap-4 sm:grid-cols-3">
-              {t('home.student.items').map((it, i) => { const I = [Users, CalendarDays, GraduationCap][i]; return (
+              {t('home.student.items').map((it, i) => { const I = [GraduationCap, Globe, Users][i]; return (
                 <li key={i} className="border border-sand-200 bg-white p-6">
                   <span className="mb-4 grid h-11 w-11 place-items-center bg-pine-800 text-crimson-300"><I className="h-5 w-5" aria-hidden="true" /></span>
                   <p className="font-semibold text-pine-900">{it.t}</p>
