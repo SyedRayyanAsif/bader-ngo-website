@@ -85,8 +85,8 @@ export default {
   students: {
     title: 'International Student Programs', lead: 'As BADER, alongside our humanitarian aid and social solidarity activities, we aim to contribute to the educational, social integration, and personal development of international students.',
     introTitle: 'Bringing students together',
-    introText: ['We bring together students from different countries who come to Türkiye, fostering a sense of brotherhood, solidarity, and shared values through educational support, guidance, cultural exchange, and social activities.', 'Our goal is to create an inclusive environment where international students feel supported, develop through mutual solidarity, and are better prepared for their future.'],
-    projectsTitle: 'What we offer international students',
+    introText: ['We aim to bring together students from different countries who come to Türkiye, fostering a sense of brotherhood, solidarity, and shared values through educational support, guidance, cultural exchange, and social activities.', 'Our goal is to create an inclusive environment where international students feel supported, develop through mutual solidarity, and are better prepared for their future.'],
+    projectsTitle: 'What we aim to offer international students',
     projects: [{ t: 'Educational support', d: 'Helping students develop and prepare for their future.' }, { t: 'Guidance', d: 'Support for students who are new to Türkiye.' }, { t: 'Cultural exchange', d: 'Students from different countries learn from each other.' }, { t: 'Social activities', d: 'Shared activities that build brotherhood and solidarity.' }],
     note: 'Details, place and schedule of the programs will be announced by BADER.',
     joinTitle: 'Join us', joinText: 'If you are a student, or want to support this work, write to us.', joinCta: 'Volunteer', contactCta: 'Get in touch', artLabel: 'Students from different countries, connected',

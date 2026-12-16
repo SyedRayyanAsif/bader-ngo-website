@@ -84,9 +84,9 @@ export default {
   },
   students: {
     title: 'Uluslararası Öğrenci Programları', lead: 'BADER olarak, insani yardım ve sosyal dayanışma faaliyetlerimizin yanı sıra uluslararası öğrencilerin eğitimine, sosyal uyumuna ve kişisel gelişimine katkı sunmayı amaçlıyoruz.',
-    introTitle: 'Öğrencileri bir araya getiriyoruz',
-    introText: ['Türkiye’ye gelen farklı ülkelerden öğrencileri bir araya getiriyor; eğitim desteği, rehberlik, kültürel paylaşım ve sosyal faaliyetlerle kardeşlik, dayanışma ve ortak değerler bilincini güçlendiriyoruz.', 'Amacımız, uluslararası öğrencilerin kendilerini desteklenmiş hissettiği, karşılıklı dayanışmayla geliştiği ve geleceğe daha hazır çıktığı kapsayıcı bir ortam oluşturmaktır.'],
-    projectsTitle: 'Uluslararası öğrencilere sunduklarımız',
+    introTitle: 'Öğrencileri bir araya getirmek',
+    introText: ['Türkiye’ye gelen farklı ülkelerden öğrencileri bir araya getirmeyi; eğitim desteği, rehberlik, kültürel paylaşım ve sosyal faaliyetlerle kardeşlik, dayanışma ve ortak değerler bilincini güçlendirmeyi hedefliyoruz.', 'Amacımız, uluslararası öğrencilerin kendilerini desteklenmiş hissettiği, karşılıklı dayanışmayla geliştiği ve geleceğe daha hazır çıktığı kapsayıcı bir ortam oluşturmaktır.'],
+    projectsTitle: 'Uluslararası öğrencilere sunmayı hedeflediklerimiz',
     projects: [{ t: 'Eğitim desteği', d: 'Öğrencilerin gelişmesine ve geleceğe hazırlanmasına yardım.' }, { t: 'Rehberlik', d: 'Türkiye’ye yeni gelen öğrencilere destek.' }, { t: 'Kültürel paylaşım', d: 'Farklı ülkelerden öğrenciler birbirinden öğrenir.' }, { t: 'Sosyal faaliyetler', d: 'Kardeşlik ve dayanışmayı güçlendiren ortak etkinlikler.' }],
     note: 'Programların ayrıntıları, yeri ve takvimi BADER tarafından duyurulacaktır.',
     joinTitle: 'Siz de katılın', joinText: 'Öğrenciyseniz ya da bu çalışmaya destek olmak istiyorsanız bize yazın.', joinCta: 'Gönüllü ol', contactCta: 'Bize ulaşın', artLabel: 'Farklı ülkelerden birbirine bağlı öğrenciler',
