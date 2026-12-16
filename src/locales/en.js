@@ -68,9 +68,9 @@ export default {
     ctaButton: 'Get in Touch', ctaBank: 'Bank Accounts',
   },
   about: {
-    title: 'About Us', lead: 'The Birlikte Adil Yaşam ve Dayanışma Derneği (BADER) works in the spirit of “a Muslim is the brother of a Muslim”. It reaches people in need and aims to bring students together.',
+    title: 'About Us', lead: 'The Birlikte Adil Yaşam ve Dayanışma Derneği (BADER) is a civil society organisation that works on the principles of humanitarian aid, solidarity and brotherhood, based on the understanding that “a Muslim is the brother of a Muslim”.',
     whoTitle: 'Who Are We?',
-    whoText: 'With the support of our volunteers and members, we aim to serve people in need without distinction of nationality or ethnic origin. We also aim to be a shared meeting point where Turkish and international students come together.',
+    whoTexts: ['Our association aims to support individuals and families in need, deliver humanitarian aid to oppressed and aggrieved communities, and strengthen a culture of solidarity at national and international level.', 'At the same time, it aims to bring together international students who study in Türkiye, to develop a sense of brotherhood, unity and togetherness among them, and to help them carry out joint work in social, cultural and humanitarian fields.', 'BADER sees it as its core responsibility to put human dignity first, to reach people in need without discrimination, and to contribute to building a fairer, more sharing and more supportive way of life.'],
     historyTitle: 'Our Journey',
     history: [
       { year: 'October 2017', text: 'We began our work by bringing volunteers together.' },

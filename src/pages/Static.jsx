@@ -16,7 +16,10 @@ export function About() {
     <>
       <PageHero plain center title={t('about.title')} lead={t('about.lead')} scene="hands" seed={1} slot="about-hero" crumbs={[{ label: t('nav.about') }]} />
       <section className="py-16">
-        <div className="container-x"><SectionHeading center title={t('about.whoTitle')} text={t('about.whoText')} /></div>
+        <div className="container-x mx-auto max-w-3xl text-center">
+          <SectionHeading center title={t('about.whoTitle')} />
+          {t('about.whoTexts').map((p, i) => <p key={i} className="mt-4 text-lg text-ink-soft">{p}</p>)}
+        </div>
       </section>
       <section className="bg-white py-16">
         <div className="container-x">

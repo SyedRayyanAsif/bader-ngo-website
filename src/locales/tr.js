@@ -68,9 +68,9 @@ export default {
     ctaButton: 'İletişime Geç', ctaBank: 'Hesap Numaraları',
   },
   about: {
-    title: 'Hakkımızda', lead: 'Birlikte Adil Yaşam ve Dayanışma Derneği (BADER), “Müslüman Müslümanın kardeşidir” anlayışıyla çalışan; ihtiyaç sahiplerine uzanan ve öğrencileri bir araya getirmeyi amaçlayan bir derneğidir.',
+    title: 'Hakkımızda', lead: 'Birlikte Adil Yaşam ve Dayanışma Derneği (BADER), “Müslüman Müslümanın kardeşidir” anlayışını temel alarak insani yardım, dayanışma ve kardeşlik ilkeleri doğrultusunda faaliyet gösteren bir sivil toplum kuruluşudur.',
     whoTitle: 'Biz Kimiz?',
-    whoText: 'Millet ve etnik köken ayrımı yapmadan, gönüllülerimiz ve üyelerimizin desteğiyle ihtiyaç sahiplerine hizmet etmeyi hedefliyoruz. Aynı zamanda Türk ve uluslararası öğrencilerin bir araya geldiği ortak bir buluşma noktası olmayı amaçlıyoruz.',
+    whoTexts: ['Derneğimiz; ihtiyaç sahibi birey ve ailelere destek olmayı, mazlum ve mağdur topluluklara insani yardım ulaştırmayı, ulusal ve uluslararası düzeyde dayanışma kültürünü güçlendirmeyi amaçlamaktadır.', 'Aynı zamanda Türkiye’de eğitim gören uluslararası öğrencileri bir araya getirerek aralarında kardeşlik, birlik ve beraberlik bilincini geliştirmeyi; sosyal, kültürel ve insani alanlarda ortak çalışmalar yürütmelerine katkı sağlamayı hedeflemektedir.', 'BADER, insan onurunu esas alan, ayrım gözetmeksizin ihtiyaç sahiplerine ulaşmayı ve daha adil, paylaşımcı ve dayanışmacı bir yaşamın inşasına katkıda bulunmayı temel sorumluluğu olarak görmektedir.'],
     historyTitle: 'Yolculuğumuz',
     history: [
       { year: 'Ekim 2017', text: 'Gönüllüleri bir araya getirerek çalışmalara başladık.' },
