@@ -63,30 +63,79 @@ export default function CategoryPage() {
   const others = CATEGORIES.filter((c) => c !== cat).slice(idx % 6, (idx % 6) + 3);
   const extraScene = { water: 'children', mosque: 'children', orphan: 'school', food: 'qurban', humanitarian: 'tents' }[cat.key] || cat.scene;
 
-  const videoIdx = VIDEOS.findIndex((v) => v.cat === cat.key);
+  const videoIdx = VIDEOS.findIndex((v) => v.cat === cat.key || (cat.key === 'sponsor' && v.key === 'orphanage'));
   const real = [2, 3, 4].map((n) => `cat-${cat.key}-${n}`).filter((sl) => PHOTOS[sl]);
   const blocks = {
     intro: () => (
       <section key="intro" className="py-16">
-        <div className="container-x grid items-center gap-12 lg:grid-cols-2">
-          <div className="space-y-4">
+        <div className="container-x grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className={`space-y-5 ${real.length > 0 ? 'lg:col-span-5' : 'lg:col-span-8'}`}>
             {!cat.listed && <PendingNotice />}
             {t(`${k}.intro`).map((p, i) => <p key={i} className={i === 0 ? 'text-xl text-pine-900' : 'text-lg text-ink-soft'}>{p}</p>)}
           </div>
           {real.length > 0 ? (
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-4 lg:col-span-7">
               {real.map((sl, j) => <div key={sl} className={`overflow-hidden rounded-2xl zoom-img ${real.length === 1 || (real.length === 3 && j === 0) || (real.length === 2 && false) ? 'col-span-2 aspect-[16/10]' : 'aspect-[4/5]'}`}><Img slot={sl} alt="" /></div>)}
             </div>
-          ) : (
-          <div className="grid grid-cols-2 gap-4">
-            <div className="col-span-2 aspect-[16/9] overflow-hidden rounded-2xl zoom-img"><Img slot={`cat-${cat.key}-2`} scene={cat.scene} seed={idx + 1} alt="" /></div>
-            <div className="aspect-[4/3] overflow-hidden rounded-xl zoom-img"><Img slot={`cat-${cat.key}-3`} scene={extraScene} seed={idx + 2} alt="" /></div>
-            <div className="aspect-[4/3] overflow-hidden rounded-xl zoom-img"><Img slot={`cat-${cat.key}-4`} scene={cat.scene} seed={idx + 5} alt="" /></div>
-          </div>
-          )}
+          ) : null}
         </div>
       </section>
     ),
+    program: () => {
+      const p = `${k}.program`;
+      const wa = `https://wa.me/905399441387?text=${encodeURIComponent(t('common.whatsappSponsor'))}`;
+      return (
+        <section key="program" className="bg-white py-16">
+          <div className="container-x">
+            <SectionHeading eyebrow={t(`${p}.eyebrow`)} title={t(`${p}.title`)} text={t(`${p}.lead`)} />
+            <div className="grid gap-6 lg:grid-cols-12">
+              <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+                {t(`${p}.stats`).map((s, i) => (
+                  <div key={i} className="border border-sand-200 bg-sand-50 p-6">
+                    <p className="font-display text-5xl font-semibold text-pine-800">{s.value}</p>
+                    <p className="mt-2 text-ink-soft">{s.label}</p>
+                  </div>
+                ))}
+                <div className="border border-sand-200 bg-sand-50 p-6 sm:col-span-2">
+                  <p className="mb-3 font-semibold text-pine-900">{t(`${p}.aimsTitle`)}</p>
+                  <ul className="grid gap-2 sm:grid-cols-3">
+                    {t(`${p}.aims`).map((a, i) => <li key={i} className="text-ink-soft">{a}</li>)}
+                  </ul>
+                </div>
+              </div>
+              <div className="bg-pine-800 p-8 text-white lg:col-span-5">
+                <p className="eyebrow !text-crimson-300">{t(`${p}.priceLabel`)}</p>
+                <p className="mt-3 font-display text-6xl font-semibold">{t(`${p}.amount`)}</p>
+                <p className="mt-1 text-lg text-white/85">{t(`${p}.per`)} · {t(`${p}.day`)}</p>
+                <p className="mt-4 text-white/80">{t(`${p}.year`)}</p>
+              </div>
+            </div>
+            <h3 className="mb-6 mt-14 text-2xl font-semibold text-pine-900">{t(`${p}.howTitle`)}</h3>
+            <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+              {t(`${p}.how`).map((h, i) => (
+                <li key={i} className="border border-sand-200 bg-sand-50 p-6">
+                  <h4 className="font-semibold text-pine-900">{h.t}</h4><p className="mt-1 text-sm text-ink-soft">{h.d}</p>
+                </li>
+              ))}
+            </ul>
+            <h3 className="mb-6 mt-14 text-2xl font-semibold text-pine-900">{t(`${p}.joinTitle`)}</h3>
+            <ol className="grid gap-5 md:grid-cols-3">
+              {t(`${p}.join`).map((s, i) => (
+                <li key={i} className="border border-sand-200 bg-white p-6">
+                  <span className="font-display text-4xl font-semibold text-pine-800">{i + 1}</span>
+                  <p className="mt-2 text-pine-900">{s}</p>
+                </li>
+              ))}
+            </ol>
+            <p className="mt-4 text-sm text-ink-soft">{t(`${p}.note`)}</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a href={wa} target="_blank" rel="noopener noreferrer" className="btn btn-red">{t(`${p}.cta`)}</a>
+              <Link to={lp('/bank-accounts')} className="btn btn-outline">{t(`${p}.bank`)}</Link>
+            </div>
+          </div>
+        </section>
+      );
+    },
     items: () => (
       <section key="items" className="bg-white py-16">
         <div className="container-x">
@@ -109,7 +158,7 @@ export default function CategoryPage() {
           <ol className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {t(`${k}.steps`).map((s, i) => (
               <li key={i} className="relative rounded-xl border border-sand-200 bg-white p-6">
-                <span className="font-display text-4xl font-semibold text-azure-700">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
+                <span className="font-display text-4xl font-semibold text-pine-800">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
                 <h3 className="mt-2 font-semibold text-pine-900">{s.t}</h3><p className="mt-1 text-sm text-ink-soft">{s.d}</p>
               </li>
             ))}
@@ -121,7 +170,7 @@ export default function CategoryPage() {
       <section key="gallery" className="py-16">
         <div className="container-x">
           <SectionHeading title={t('home.galleryTitle')} />
-          <Gallery count={4} masonry={false} />
+          <Gallery count={3} masonry={false} />
         </div>
       </section>
     ),
@@ -153,14 +202,23 @@ export default function CategoryPage() {
         <Fragment key={b}>
           {blocks[b]()}
           {i === 0 && videoIdx >= 0 && (
-            <section className="bg-white py-14"><div className="container-x"><h2 className="mb-6 text-2xl font-semibold text-pine-900">{t('videos.watchTitle')}</h2><div className="max-w-3xl"><VideoPlayer index={videoIdx} headingLevel="h3" /></div></div></section>
+            <section className="border-y border-sand-200 bg-white py-16">
+              <div className="container-x grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
+                <div className="lg:col-span-5">
+                  <p className="eyebrow mb-4">{t('home.videoEyebrow')}</p>
+                  <h2 className="text-3xl font-semibold text-pine-900 md:text-4xl">{t('videos.items')[videoIdx].title}</h2>
+                  <p className="mt-5 text-lg text-ink-soft">{t('videos.items')[videoIdx].text}</p>
+                </div>
+                <div className="lg:col-span-7"><VideoPlayer index={videoIdx} showText={false} /></div>
+              </div>
+            </section>
           )}
         </Fragment>
       ))}
       <section className="bg-white py-16">
         <div className="container-x">
           <SectionHeading title={t('nav.allCategories')} />
-          <div className="grid gap-4 md:grid-cols-3">{others.map((c, i) => <CategoryTile key={c.key} cat={c} seed={i} />)}</div>
+          <div className="grid gap-x-10 md:grid-cols-2 lg:grid-cols-3">{others.map((c, i) => <CategoryTile key={c.key} cat={c} seed={i} />)}</div>
         </div>
       </section>
     </>

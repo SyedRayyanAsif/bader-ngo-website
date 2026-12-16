@@ -24,13 +24,13 @@ export function LangSwitch({ className = '' }) {
       lang={l}
       onClick={() => go(l)}
       aria-pressed={lang === l}
-      className={`rounded-sm px-3 py-1 text-sm font-semibold transition-colors ${lang === l ? 'bg-crimson-500 text-white' : 'text-white/85 hover:text-white'}`}
+      className={`rounded-sm px-3 py-1 text-sm font-semibold transition-colors ${lang === l ? 'bg-crimson-500 text-white' : 'text-ink-soft hover:text-pine-900'}`}
     >
       {label}
     </button>
   );
   return (
-    <div role="group" aria-label={t('common.language')} className={`inline-flex items-center rounded-sm bg-white/10 p-0.5 ring-1 ring-white/20 ${className}`}>
+    <div role="group" aria-label={t('common.language')} className={`inline-flex items-center rounded-sm p-0.5 ring-1 ring-sand-200 ${className}`}>
       {btn('en', 'English')}
       {btn('tr', 'Türkçe')}
     </div>
@@ -99,26 +99,26 @@ export default function Header() {
   const sub = 'block rounded-md px-3 py-2 text-sm text-ink hover:bg-pine-50 hover:text-pine-800';
 
   return (
-    <header ref={wrap} className={`sticky top-0 z-40 bg-white transition-shadow ${scrolled ? 'shadow-lg shadow-pine-950/10' : 'border-b border-sand-200'}`}>
-      <div className="bg-pine-950 text-sm text-white/85">
+    <header ref={wrap} className={`sticky top-0 z-40 bg-sand-50 ${scrolled ? 'border-b border-sand-200' : 'border-b border-transparent'}`}>
+      <div className="border-b border-sand-200 text-sm text-ink-soft">
         <div className="container-x flex items-center justify-between gap-4 py-1.5">
           <div className="hidden items-center gap-5 md:flex">
-            <a href="tel:+905399441387" className="flex items-center gap-1.5 hover:text-white"><Phone className="h-3.5 w-3.5" aria-hidden="true" />+90 539 944 13 87</a>
-            <a href="mailto:info@bader.org.tr" className="flex items-center gap-1.5 hover:text-white"><Mail className="h-3.5 w-3.5" aria-hidden="true" />info@bader.org.tr</a>
+            <a href="tel:+905399441387" className="flex items-center gap-1.5 hover:text-pine-900"><Phone className="h-3.5 w-3.5" aria-hidden="true" />+90 539 944 13 87</a>
+            <a href="mailto:info@bader.org.tr" className="flex items-center gap-1.5 hover:text-pine-900"><Mail className="h-3.5 w-3.5" aria-hidden="true" />info@bader.org.tr</a>
           </div>
           <div className="ms-auto"><LangSwitch /></div>
         </div>
       </div>
 
-      <div className="container-x flex items-center justify-between py-3">
+      <div className="container-x flex items-center justify-between py-4">
         <Link to={lp('')} className="flex items-center gap-3" aria-label="BADER">
-          <LogoMark className="h-14 w-14" />
+          <LogoMark className="h-12 w-12" />
           <span className="leading-tight">
-            <span className="block font-display text-2xl font-semibold tracking-wide text-pine-900">BADER</span>
+            <span className="block font-display text-xl font-semibold tracking-[0.12em] text-pine-900">BADER</span>
           </span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
           <NavLink to={lp('')} end className={link}>{t('nav.home')}</NavLink>
           <Dropdown id="about" label={t('nav.about')} open={open} setOpen={setOpen}>
             <div className="w-56">
@@ -129,6 +129,7 @@ export default function Header() {
             </div>
           </Dropdown>
           <NavLink to={lp('/activities')} className={link}>{t('nav.activities')}</NavLink>
+          <NavLink to={lp('/students')} className={link}>{t('nav.students')}</NavLink>
           <NavLink to={lp('/volunteer')} className={link}>{t('nav.volunteer')}</NavLink>
           <Dropdown id="donate" label={t('nav.donate')} open={open} setOpen={setOpen} panelClass="w-[640px]">
             <p className="px-3 pb-2 pt-1 text-xs font-semibold uppercase tracking-wider text-crimson-700">{t('nav.allCategories')}</p>
@@ -156,14 +157,14 @@ export default function Header() {
 
         <div className="flex items-center gap-2">
           <Link to={lp('/donate')} className="btn btn-red !px-4 !py-2.5 text-sm md:text-base"><Heart className="h-4 w-4" aria-hidden="true" />{t('common.donate')}</Link>
-          <button type="button" className="grid h-11 w-11 place-items-center rounded-md text-pine-900 hover:bg-pine-50 lg:hidden" aria-expanded={mobile} aria-controls="mobile-nav" aria-label={mobile ? t('common.closeMenu') : t('common.openMenu')} onClick={() => setMobile((v) => !v)}>
+          <button type="button" className="grid h-11 w-11 place-items-center rounded-md text-pine-900 hover:bg-pine-50 xl:hidden" aria-expanded={mobile} aria-controls="mobile-nav" aria-label={mobile ? t('common.closeMenu') : t('common.openMenu')} onClick={() => setMobile((v) => !v)}>
             {mobile ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
       </div>
 
       {mobile && (
-        <nav id="mobile-nav" aria-label="Mobile" className="absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-7rem)] overflow-y-auto border-t border-sand-200 bg-white px-5 pb-10 pt-4 shadow-2xl lg:hidden">
+        <nav id="mobile-nav" aria-label="Mobile" className="absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-7rem)] overflow-y-auto border-t border-sand-200 bg-white px-5 pb-10 pt-4 shadow-2xl xl:hidden">
           <ul className="space-y-1 text-lg">
             <li><Link to={lp('')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.home')}</Link></li>
             <li><Link to={lp('/about')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.about')}</Link></li>
@@ -173,6 +174,7 @@ export default function Header() {
               <Link to={lp('/mission')} className="block px-3 py-2">{t('nav.mission')}</Link>
             </li>
             <li><Link to={lp('/activities')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.activities')}</Link></li>
+            <li><Link to={lp('/students')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.students')}</Link></li>
             <li><Link to={lp('/volunteer')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.volunteer')}</Link></li>
             <li>
               <button type="button" aria-expanded={mDonate} onClick={() => setMDonate((v) => !v)} className="flex w-full items-center justify-between rounded px-3 py-3 font-medium text-pine-900">

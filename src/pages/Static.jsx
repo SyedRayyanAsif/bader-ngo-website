@@ -14,12 +14,9 @@ export function About() {
   usePageTitle(t('about.title'), t('about.lead'));
   return (
     <>
-      <PageHero title={t('about.title')} lead={t('about.lead')} scene="hands" seed={1} slot="about-hero" crumbs={[{ label: t('nav.about') }]} />
+      <PageHero plain center title={t('about.title')} lead={t('about.lead')} scene="hands" seed={1} slot="about-hero" crumbs={[{ label: t('nav.about') }]} />
       <section className="py-16">
-        <div className="container-x grid items-center gap-12 lg:grid-cols-2">
-          <div><SectionHeading title={t('about.whoTitle')} /><p className="-mt-6 text-lg text-ink-soft">{t('about.whoText')}</p></div>
-          <div className="aspect-[4/3] overflow-hidden rounded-2xl zoom-img"><Img slot="about-1" scene="globe" seed={2} alt="" /></div>
-        </div>
+        <div className="container-x"><SectionHeading center title={t('about.whoTitle')} text={t('about.whoText')} /></div>
       </section>
       <section className="bg-white py-16">
         <div className="container-x">
@@ -47,6 +44,13 @@ export function About() {
               {t('about.doItems').map((it, i) => (<li key={i} className="flex items-center gap-3"><span className="grid h-6 w-6 place-items-center rounded-full bg-pine-100 text-pine-700"><Check className="h-4 w-4" aria-hidden="true" /></span>{it}</li>))}
             </ul>
           </div>
+        </div>
+      </section>
+      <section className="border-y border-sand-200 py-16">
+        <div className="container-x mx-auto max-w-3xl text-center">
+          <SectionHeading center title={t('home.student.title')} text={t('home.student.text')} />
+          <p className="text-sm text-ink-soft">{t('home.student.note')}</p>
+          <Link to={lp('/students')} className="btn btn-red mt-6">{t('home.student.cta')}</Link>
         </div>
       </section>
       <section className="bg-pine-900 py-14 text-center text-white">
@@ -91,7 +95,7 @@ export function Mission() {
           <ol className="space-y-6">
             {t('mission.items').map((it, i) => (
               <li key={i} className="flex gap-5 rounded-xl border border-sand-200 bg-white p-6 md:p-8">
-                <span className="font-display text-5xl font-semibold leading-none text-azure-700">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
+                <span className="font-display text-5xl font-semibold leading-none text-pine-800">{new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'tr-TR').format(i + 1)}</span>
                 <p className="text-lg text-pine-900 md:text-xl">{it}</p>
               </li>
             ))}
@@ -112,7 +116,7 @@ export function Board() {
   ];
   return (
     <>
-      <PageHero title={t('board.title')} lead={t('board.lead')} scene="sponsor" seed={1} slot="board-hero" crumbs={[{ label: t('nav.about') }, { label: t('board.title') }]} />
+      <PageHero plain title={t('board.title')} lead={t('board.lead')} scene="sponsor" seed={1} slot="board-hero" crumbs={[{ label: t('nav.about') }, { label: t('board.title') }]} />
       <section className="py-16">
         <div className="container-x">
           <ul className="grid gap-6 md:grid-cols-3">

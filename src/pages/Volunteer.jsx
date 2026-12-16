@@ -4,6 +4,8 @@ import { AlertTriangle, CheckCircle2, Check } from 'lucide-react';
 import { usePageTitle } from '../lib/lp';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
+import VideoPlayer from '../components/VideoPlayer';
+import { videoIndex } from '../data/videos';
 
 const TO = 'info@bader.org.tr';
 const AREA_KEYS = ['events', 'social', 'translation', 'field', 'tutoring', 'admin'];
@@ -61,6 +63,8 @@ export function Volunteer() {
             <ul className="space-y-2">
               {AREA_KEYS.map((k) => <li key={k} className="flex gap-3"><Check className="mt-1 h-5 w-5 shrink-0 text-pine-700" aria-hidden="true" />{t(`volunteer.areas.${k}`)}</li>)}
             </ul>
+            <h2 className="mb-3 mt-10 text-xl font-semibold text-pine-900">{t('videos.watchTitle')}</h2>
+            <VideoPlayer index={videoIndex('orphanage')} headingLevel="h3" />
           </div>
           <form onSubmit={submit} noValidate className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8 lg:col-span-3">
             <h2 className="text-2xl font-semibold text-pine-900">{t('volunteer.formTitle')}</h2>

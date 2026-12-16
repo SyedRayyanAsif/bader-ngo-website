@@ -27,7 +27,7 @@ export function News({ type }) {
     <>
       <PageHero title={title} lead={lead} scene={isNews ? 'globe' : 'sponsor'} seed={6} slot={`${type}-hero`} crumbs={[{ label: title }]} />
       <section className="py-16">
-        <div className="container-x grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="container-x grid gap-x-10 gap-y-4 md:grid-cols-2 lg:grid-cols-3">
           {items.map((n, i) => <NewsCard key={n.id} item={n} featured={i === 0} />)}
         </div>
       </section>

@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { MapPin, Phone, Mail, Clock, Navigation, Copy, Check, AlertTriangle, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, MessageCircle, Navigation, Copy, Check, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { usePageTitle, useLang } from '../lib/lp';
 import PageHero from '../components/PageHero';
-import { ORG_NAME, ADDRESS, PHONE, EMAILS, MAP_EMBED, MAP_DIRECTIONS, MAP_OPEN } from '../data/contact';
+import { ORG_NAME, ADDRESS, PHONE, WHATSAPP, EMAILS, MAP_EMBED, MAP_DIRECTIONS, MAP_OPEN } from '../data/contact';
 
 const input = 'w-full rounded-lg border border-sand-200 bg-white px-4 py-3 focus:border-pine-600 focus:outline-none focus:ring-2 focus:ring-pine-600/30';
 
@@ -27,6 +27,7 @@ export function Contact() {
   const rows = [
     [MapPin, t('contact.address'), <><span className="block" lang="tr">{ORG_NAME}</span><address className="not-italic" lang="tr">{ADDRESS}</address></>],
     [Phone, t('contact.phone'), <a key="p" className="hover:underline" href={PHONE.href}>{PHONE.label}</a>],
+    [MessageCircle, 'WhatsApp', <a key="w" className="hover:underline" href={WHATSAPP.href} target="_blank" rel="noopener noreferrer">{WHATSAPP.label}</a>],
     [Mail, t('contact.emails'), <span key="m" className="flex flex-col">{EMAILS.map((e) => <a key={e} className="break-all hover:underline" href={`mailto:${e}`}>{e}</a>)}</span>],
     [Clock, t('contact.hours'), t('contact.hoursValue')],
   ];
@@ -81,9 +82,19 @@ export function Contact() {
 }
 
 const IBANS = [
-  { bank: 'Ziraat Katılım', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR21 0020 9000 0155 9167 0000 01', orphan: false },
-  { bank: 'Albaraka Türk Katılım Bankası', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR08 0020 3000 0981 1804 0000 01', orphan: true },
+  { bank: 'Ziraat Katılım', logo: 'images/banks/ziraat-katilim.png', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR21 0020 9000 0155 9167 0000 01', orphan: false },
+  { bank: 'Albaraka Türk Katılım Bankası', logo: 'images/banks/albaraka-turk.png', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR08 0020 3000 0981 1804 0000 01', orphan: true },
 ];
+
+function BankName({ src, name }) {
+  const [ok, setOk] = useState(true);
+  return (
+    <div className="flex items-center gap-4">
+      {ok && <img src={`${import.meta.env.BASE_URL}${src}`} alt="" onError={() => setOk(false)} className="h-10 w-auto max-w-[220px] object-contain" />}
+      <h2 className={ok ? 'sr-only' : 'text-xl font-semibold text-pine-900'}>{name}</h2>
+    </div>
+  );
+}
 
 export function Bank() {
   const { t } = useTranslation();
@@ -94,14 +105,14 @@ export function Bank() {
   };
   return (
     <>
-      <PageHero title={t('bank.title')} lead={t('bank.lead')} scene="coins" seed={1} slot="bank-hero" crumbs={[{ label: t('bank.title') }]} />
+      <PageHero plain title={t('bank.title')} lead={t('bank.lead')} scene="coins" seed={1} slot="bank-hero" crumbs={[{ label: t('bank.title') }]} />
       <section className="py-16">
         <div className="container-x max-w-4xl">
           <div className="grid gap-6">
             {IBANS.map((a, i) => (
               <article key={i} className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <h2 className="text-xl font-semibold text-pine-900">{a.bank}</h2>
+                  <BankName src={a.logo} name={a.bank} />
                   {a.orphan && <span className="rounded-sm bg-crimson-500/20 px-3 py-1 text-sm font-semibold text-crimson-700">{t('bank.onlyOrphans')}</span>}
                 </div>
                 <dl className="mt-5 space-y-4">

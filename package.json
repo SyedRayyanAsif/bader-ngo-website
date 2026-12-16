@@ -5,8 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "dev:v2": "vite --config v2/vite.config.js",
-    "build": "vite build && vite build --config v2/vite.config.js",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {

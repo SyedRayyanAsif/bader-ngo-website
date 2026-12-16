@@ -7,6 +7,16 @@
 const P = (src, w, h, pos = 'center') => ({ src, w, h, pos });
 
 export const IMG = {
+  activitiesGroup: P('images/activities/activities-children-group-school-courtyard.jpg', 2000, 924, 'center 40%'),
+  iftar24Group: P('images/ramadan-2024/iftar-2024-children-with-meals-and-banner.jpg', 1040, 585, 'center 40%'),
+  iftar24Boys: P('images/ramadan-2024/iftar-2024-three-boys-with-meal-boxes.jpg', 1280, 960, 'center 35%'),
+  iftar24Hall: P('images/ramadan-2024/iftar-2024-children-seated-for-iftar.jpg', 1280, 960, 'center 50%'),
+  iftar24Girls: P('images/ramadan-2024/iftar-2024-girls-holding-banner.jpg', 1040, 585, 'center 30%'),
+  heroMeals: P('images/hero/ramadan-meals-volunteer.jpg', 1920, 1079, 'center 50%'),
+  heroWater: P('images/hero/water-tanker-distribution-gaza.jpg', 1920, 1080, 'center 50%'),
+  iftarSign: P('images/ramadan/iftar-programme-2025-sign-and-rows.jpg', 1280, 960, 'center 55%'),
+  iftarRows: P('images/ramadan/iftar-boys-seated-along-red-mat.jpg', 1280, 960, 'center 40%'),
+  iftarMeals: P('images/ramadan/iftar-three-boys-with-meal-boxes.jpg', 1280, 960, 'center 35%'),
   orphanGroup: P('images/orphans/children-group-peace-signs.jpg', 1280, 960, 'center 35%'),
   orphanMan: P('images/orphans/man-holding-young-child.jpg', 1600, 1200, 'center 35%'),
   sponsorBanner: P('images/orphan-sponsorship/sponsorship-distribution-2024-banner.jpg', 1280, 960, 'center 40%'),
@@ -26,12 +36,15 @@ export const IMG = {
 };
 
 /** Gallery order (captions live in locales: gallery.photos, same order). */
-export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer, IMG.water, IMG.qurban, IMG.quran, IMG.mosqueHall];
+export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer, IMG.water, IMG.qurban, IMG.quran, IMG.mosqueHall, IMG.iftar24Group, IMG.iftar24Boys, IMG.iftar24Hall, IMG.iftar24Girls];
 
+IMG.studentsClass = P('images/students/students-classroom-children.jpg', 1600, 1067);
+IMG.studentsMobile = P('images/students/students-mobile-school-children.jpg', 1600, 1067);
 export const PHOTOS = {
   // homepage slideshow
-  hero: IMG.orphanGroup, 'hero-2': IMG.sponsorBanner, 'hero-3': IMG.sponsorBoys, 'hero-4': IMG.sponsorChildren,
+  hero: IMG.heroMeals, 'hero-2': IMG.heroWater,
   // donation categories (only subjects that match the photo)
+  'cat-ramadan': IMG.iftarSign, 'cat-ramadan-2': IMG.iftarRows, 'cat-ramadan-3': IMG.iftarMeals,
   'cat-orphan': IMG.orphanGroup, 'cat-orphan-2': IMG.orphanMan,
   'cat-sponsor': IMG.sponsorBanner, 'cat-sponsor-2': IMG.sponsorHandover, 'cat-sponsor-3': IMG.sponsorChildren, 'cat-sponsor-4': IMG.sponsorBoys,
   'cat-food': { ...IMG.foodBoy, pos: 'center 4%' }, 'cat-food-2': IMG.foodOil, 'cat-food-3': IMG.foodVolunteer,
@@ -44,7 +57,14 @@ Object.assign(PHOTOS, { 'news-sponsor': IMG.sponsorBanner, 'news-su': IMG.water,
 // Page banners: real photographs (landscape) so every page opens with a full-width photo.
 Object.assign(PHOTOS, {
   'donate-hero': IMG.orphanGroup, 'vision-hero': IMG.orphanGroup, 'mission-hero': IMG.sponsorChildren, 'board-hero': IMG.sponsorBoys,
-  'activities-hero': IMG.sponsorChildren, 'contact-hero': IMG.orphanMan, 'gallery-hero': IMG.orphanGroup, 'news-hero': IMG.sponsorBoys,
+  'activities-hero': IMG.activitiesGroup, 'contact-hero': IMG.orphanMan, 'gallery-hero': IMG.orphanGroup, 'news-hero': IMG.sponsorBoys,
   'announcement-hero': IMG.sponsorBanner, 'announcements-hero': IMG.sponsorBanner, 'videos-hero': IMG.sponsorChildren, 'blog-hero': IMG.orphanMan, 'faq-hero': IMG.orphanMan, 'bank-hero': IMG.sponsorBoys,
 });
 export const LOGO_FILE = 'logo.png';
+
+// Heroes for the donation categories that had no photograph yet
+Object.assign(PHOTOS, {
+  'cat-general': IMG.iftar24Hall, 'cat-zakat': IMG.iftar24Boys, 'cat-sadaqah': IMG.iftar24Girls, 'cat-humanitarian': IMG.iftar24Group,
+  'cat-emergency': IMG.newsDeprem, 'cat-education': IMG.mosqueHall, 'cat-health': IMG.orphanMan,
+});
+Object.assign(PHOTOS, { 'students-1': IMG.studentsClass, 'students-2': IMG.studentsMobile });

@@ -6,9 +6,11 @@ import { LANGS, getStoredLang, storeLang } from './i18n';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import StickyDonate from './components/StickyDonate';
+import WhatsAppButton from './components/WhatsAppButton';
 import Home from './pages/Home';
 import { About, Vision, Mission, Board } from './pages/Static';
 import Activities from './pages/Activities';
+import Students from './pages/Students';
 import CategoryPage, { DonateIndex } from './pages/Donate';
 import { News, NewsDetail, GalleryPage, Videos, Faq } from './pages/Media';
 import { BlogList, BlogPost } from './pages/Blog';
@@ -40,6 +42,7 @@ function LangLayout() {
       <main id="main" className="flex-1"><Outlet /></main>
       <Footer />
       <StickyDonate />
+      <WhatsAppButton />
     </div>
   );
 }
@@ -57,6 +60,7 @@ export default function App() {
           <Route path="mission" element={<Mission />} />
           <Route path="board" element={<Board />} />
           <Route path="activities" element={<Activities />} />
+          <Route path="students" element={<Students />} />
           <Route path="donate" element={<DonateIndex />} />
           <Route path="donate/:slug" element={<CategoryPage />} />
           <Route path="news" element={<News type="news" />} />

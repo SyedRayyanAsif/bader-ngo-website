@@ -1,18 +1,21 @@
-import Img from './Img';
+import Img, { photoUrl } from './Img';
+import { PHOTOS } from '../data/photos';
 import Breadcrumbs from './Breadcrumbs';
 
-export default function PageHero({ title, lead, scene = 'hero', seed = 0, slot, crumbs = [], tall = false, children }) {
+/** Inner page header: title and lead on the left, photograph on the right. */
+export default function PageHero({ title, lead, scene = 'hero', seed = 0, slot, crumbs = [], plain = false, center = false, children }) {
   return (
-    <section className={`relative isolate overflow-hidden bg-pine-900 ${tall ? 'min-h-[420px] md:min-h-[520px]' : 'min-h-[340px] md:min-h-[420px]'}`}>
-      <div className="absolute inset-0 -z-10 zoom-img"><Img slot={slot} scene={scene} seed={seed} alt="" eager /></div>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/95 via-black/70 to-black/30 md:bg-gradient-to-r md:from-black/85 md:via-black/50 md:to-black/10" />
-      <div className={`container-x min-h-[inherit] py-10 md:py-14 flex flex-col justify-end`}>
-        <div>
-          <Breadcrumbs items={crumbs} light />
-          <h1 className="reveal max-w-3xl text-3xl font-semibold text-white md:text-5xl">{title}</h1>
-          {lead && <p className="reveal mt-4 max-w-2xl text-base text-white/85 md:text-lg" style={{ animationDelay: '.1s' }}>{lead}</p>}
+    <section className="border-b border-sand-200">
+      <div className={`container-x grid items-center gap-8 py-10 md:py-14 ${plain ? '' : 'lg:grid-cols-12 lg:gap-14'}`}>
+        <div className={plain ? (center ? 'mx-auto max-w-3xl text-center [&_ol]:justify-center' : 'max-w-3xl') : 'lg:col-span-5'}>
+          <Breadcrumbs items={crumbs} />
+          <h1 className="reveal text-4xl font-semibold text-pine-900 md:text-6xl">{title}</h1>
+          {lead && <p className={`reveal mt-5 max-w-xl text-lg text-ink-soft ${center ? 'mx-auto' : ''}`} style={{ animationDelay: '.1s' }}>{lead}</p>}
           {children && <div className="mt-6">{children}</div>}
         </div>
+        {plain ? null : PHOTOS[slot]
+          ? <div className="lg:col-span-7"><img src={photoUrl(PHOTOS[slot])} width={PHOTOS[slot].w} height={PHOTOS[slot].h} alt="" decoding="async" className="max-h-[540px] w-full object-cover" style={{ objectPosition: PHOTOS[slot].pos }} /></div>
+          : <div className="aspect-[5/4] overflow-hidden bg-sand-100 lg:col-span-7"><Img slot={slot} scene={scene} seed={seed} alt="" eager /></div>}
       </div>
     </section>
   );
