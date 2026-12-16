@@ -127,10 +127,10 @@ export default function Header() {
         <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
           <Dropdown id="about" label={t('nav.about')} to={lp('/about')} open={open} setOpen={setOpen}>
             <div className="w-56">
+              <Link to={lp('/board')} className={sub}>{t('nav.board')}</Link>
               <Link to={lp('/about')} className={sub}>{t('nav.about')}</Link>
               <Link to={lp('/mission')} className={sub}>{t('nav.mission')}</Link>
               <Link to={lp('/vision')} className={sub}>{t('nav.vision')}</Link>
-              <Link to={lp('/board')} className={sub}>{t('nav.board')}</Link>
             </div>
           </Dropdown>
           <Dropdown id="projects" label={t('nav.activities')} to={lp('/activities')} open={open} setOpen={setOpen} panelClass="w-[640px]">
@@ -178,10 +178,10 @@ export default function Header() {
           <ul className="space-y-1 text-lg">
             <li><Link to={lp('/about')} className="block rounded px-3 py-3 font-medium text-pine-900">{t('nav.about')}</Link></li>
             <li className="ps-4 text-base text-ink-soft">
+              <Link to={lp('/board')} className="block px-3 py-2">{t('nav.board')}</Link>
               <Link to={lp('/about')} className="block px-3 py-2">{t('nav.about')}</Link>
               <Link to={lp('/mission')} className="block px-3 py-2">{t('nav.mission')}</Link>
               <Link to={lp('/vision')} className="block px-3 py-2">{t('nav.vision')}</Link>
-              <Link to={lp('/board')} className="block px-3 py-2">{t('nav.board')}</Link>
             </li>
             <li>
               <div className="flex items-center justify-between">
