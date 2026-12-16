@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Users, GraduationCap, Compass, Globe } from 'lucide-react';
-import StudentArt from '../components/StudentArt';
+import Img from '../components/Img';
 import { useLp, usePageTitle } from '../lib/lp';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
@@ -16,12 +16,13 @@ export default function Students() {
     <>
       <PageHero plain center title={t('students.title')} lead={t('students.lead')} crumbs={[{ label: t('nav.students') }]} />
       <section className="py-16">
-        <div className="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
-          <div>
-            <SectionHeading title={t('students.introTitle')} />
-            {t('students.introText').map((p, i) => <p key={i} className="mt-4 text-lg text-ink-soft">{p}</p>)}
-          </div>
-          <StudentArt label={t('students.artLabel')} className="w-full" />
+        <div className="container-x mx-auto max-w-3xl text-center">
+          <SectionHeading center title={t('students.introTitle')} />
+          {t('students.introText').map((p, i) => <p key={i} className="mt-4 text-lg text-ink-soft">{p}</p>)}
+        </div>
+        <div className="container-x mt-12 grid gap-4 md:grid-cols-2">
+          <div className="aspect-[3/2] overflow-hidden"><Img slot="students-1" alt={t('students.photo1')} /></div>
+          <div className="aspect-[3/2] overflow-hidden"><Img slot="students-2" alt={t('students.photo2')} /></div>
         </div>
       </section>
       <section className="bg-white py-16">

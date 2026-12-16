@@ -89,7 +89,7 @@ export default {
     projectsTitle: 'What we aim to offer international students',
     projects: [{ t: 'Educational support', d: 'Helping students develop and prepare for their future.' }, { t: 'Guidance', d: 'Support for students who are new to Türkiye.' }, { t: 'Cultural exchange', d: 'Students from different countries learn from each other.' }, { t: 'Social activities', d: 'Shared activities that build brotherhood and solidarity.' }],
     note: 'Details, place and schedule of the programs will be announced by BADER.',
-    joinTitle: 'Join us', joinText: 'If you are a student, or want to support this work, write to us.', joinCta: 'Volunteer', contactCta: 'Get in touch', artLabel: 'Students from different countries, connected',
+    joinTitle: 'Join us', joinText: 'If you are a student, or want to support this work, write to us.', joinCta: 'Volunteer', contactCta: 'Get in touch', photo1: 'Children smiling in a classroom', photo2: 'Children and a young man beside a chalkboard',
   },
   vision: {
     title: 'Our Vision',

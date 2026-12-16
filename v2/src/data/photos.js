@@ -38,6 +38,8 @@ export const IMG = {
 /** Gallery order (captions live in locales: gallery.photos, same order). */
 export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer, IMG.water, IMG.qurban, IMG.quran, IMG.mosqueHall, IMG.iftar24Group, IMG.iftar24Boys, IMG.iftar24Hall, IMG.iftar24Girls];
 
+IMG.studentsClass = P('images/students/students-classroom-children.jpg', 1600, 1067);
+IMG.studentsMobile = P('images/students/students-mobile-school-children.jpg', 1600, 1067);
 export const PHOTOS = {
   // homepage slideshow
   hero: IMG.heroMeals, 'hero-2': IMG.heroWater,
@@ -65,3 +67,4 @@ Object.assign(PHOTOS, {
   'cat-general': IMG.iftar24Hall, 'cat-zakat': IMG.iftar24Boys, 'cat-sadaqah': IMG.iftar24Girls, 'cat-humanitarian': IMG.iftar24Group,
   'cat-emergency': IMG.newsDeprem, 'cat-education': IMG.mosqueHall, 'cat-health': IMG.orphanMan,
 });
+Object.assign(PHOTOS, { 'students-1': IMG.studentsClass, 'students-2': IMG.studentsMobile });

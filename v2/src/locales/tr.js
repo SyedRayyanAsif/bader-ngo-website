@@ -89,7 +89,7 @@ export default {
     projectsTitle: 'Uluslararası öğrencilere sunmayı hedeflediklerimiz',
     projects: [{ t: 'Eğitim desteği', d: 'Öğrencilerin gelişmesine ve geleceğe hazırlanmasına yardım.' }, { t: 'Rehberlik', d: 'Türkiye’ye yeni gelen öğrencilere destek.' }, { t: 'Kültürel paylaşım', d: 'Farklı ülkelerden öğrenciler birbirinden öğrenir.' }, { t: 'Sosyal faaliyetler', d: 'Kardeşlik ve dayanışmayı güçlendiren ortak etkinlikler.' }],
     note: 'Programların ayrıntıları, yeri ve takvimi BADER tarafından duyurulacaktır.',
-    joinTitle: 'Siz de katılın', joinText: 'Öğrenciyseniz ya da bu çalışmaya destek olmak istiyorsanız bize yazın.', joinCta: 'Gönüllü ol', contactCta: 'Bize ulaşın', artLabel: 'Farklı ülkelerden birbirine bağlı öğrenciler',
+    joinTitle: 'Siz de katılın', joinText: 'Öğrenciyseniz ya da bu çalışmaya destek olmak istiyorsanız bize yazın.', joinCta: 'Gönüllü ol', contactCta: 'Bize ulaşın', photo1: 'Sınıfta gülümseyen çocuklar', photo2: 'Yazı tahtasının yanında çocuklar ve genç bir erkek',
   },
   vision: {
     title: 'Vizyonumuz',
