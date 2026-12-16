@@ -19,16 +19,16 @@ export default {
   },
   nav: {
     home: 'Anasayfa', about: 'Hakkımızda', vision: 'Vizyonumuz', mission: 'Misyonumuz', board: 'Yönetim Kurulu',
-    activities: 'Faaliyetlerimiz', donate: 'Bağış Yap', news: 'Haberler', announcements: 'Duyurular', gallery: 'Fotoğraf Galerisi',
+    activities: 'Projelerimiz', donate: 'Katkıda Bulun', programs: 'Programlarımız', guidance: 'Rehberlik ve Uyum', events: 'Etkinlikler', apply: 'Başvuru', sponsorMenu: 'Yetime Sponsor Ol', news: 'Haberler', announcements: 'Duyurular', gallery: 'Fotoğraf Galerisi',
     blog: 'Blog', videos: 'Videolar', volunteer: 'Gönüllü Ol', faq: 'Sıkça Sorulan Sorular', contact: 'İletişim', bank: 'Hesap Numaralarımız', media: 'Medya',
-    students: 'Öğrenciler', allCategories: 'Tüm bağış kategorileri', quick: 'Hızlı bağış',
+    students: 'Uluslararası Öğrenciler', allCategories: 'Tüm bağış kategorileri', quick: 'Hızlı bağış',
   },
   home: {
     stripText: 'Her bağış, bir ihtiyaç sahibine umut olur.',
     heroEyebrow: 'Birlikte Adil Yaşam ve Dayanışma',
     heroTitle: 'Birlik olunca yükler hafifler, umutlar çoğalır.',
     heroText: 'BADER: Ayrım gözetmeden ihtiyaç sahiplerine uzanan iyilik eli. Bir su kuyusu, bir kurban, bir yetim tebessümü… İyiliğe ortak olmak için siz de destek olun.',
-    heroSecondary: 'Faaliyetlerimiz',
+    heroSecondary: 'Projelerimiz',
     heroSlides: [
       { kicker: 'Ramazan Yemekleri', title: 'Ramazan yemeklerini hazırlayan BADER gönüllüsü', scene: 'children', cat: 'ramadan' },
       { kicker: 'Su Dağıtımı', title: 'Gazze\'de tanker ile su dağıtımı, 2026', scene: 'sponsor', cat: 'water' },
@@ -68,9 +68,9 @@ export default {
     ctaButton: 'İletişime Geç', ctaBank: 'Hesap Numaraları',
   },
   about: {
-    title: 'Hakkımızda', lead: 'Birlikte Adil Yaşam ve Dayanışma Derneği (BADER), “Müslüman Müslümanın kardeşidir” anlayışını temel alarak insani yardım, dayanışma ve kardeşlik ilkeleri doğrultusunda faaliyet gösteren bir sivil toplum kuruluşudur.',
+    title: 'Hakkımızda', lead: 'Birlikte Adil Yaşam ve Dayanışma Derneği (BADER), “Müslüman Müslümanın kardeşidir” anlayışını temel alarak insani yardım, dayanışma ve kardeşlik ilkeleri doğrultusunda faaliyet gösteren bir sivil toplum kuruluşudur.', leadText: ['Derneğimiz; ihtiyaç sahibi birey ve ailelere destek olmayı, mazlum ve mağdur topluluklara insani yardım ulaştırmayı, ulusal ve uluslararası düzeyde dayanışma kültürünü güçlendirmeyi amaçlamaktadır.'],
     whoTitle: 'Biz Kimiz?',
-    whoTexts: ['Derneğimiz; ihtiyaç sahibi birey ve ailelere destek olmayı, mazlum ve mağdur topluluklara insani yardım ulaştırmayı, ulusal ve uluslararası düzeyde dayanışma kültürünü güçlendirmeyi amaçlamaktadır.', 'Aynı zamanda Türkiye’de eğitim gören uluslararası öğrencileri bir araya getirerek aralarında kardeşlik, birlik ve beraberlik bilincini geliştirmeyi; sosyal, kültürel ve insani alanlarda ortak çalışmalar yürütmelerine katkı sağlamayı hedeflemektedir.', 'BADER, insan onurunu esas alan, ayrım gözetmeksizin ihtiyaç sahiplerine ulaşmayı ve daha adil, paylaşımcı ve dayanışmacı bir yaşamın inşasına katkıda bulunmayı temel sorumluluğu olarak görmektedir.'],
+    whoTexts: ['Aynı zamanda Türkiye’de eğitim gören uluslararası öğrencileri bir araya getirerek aralarında kardeşlik, birlik ve beraberlik bilincini geliştirmeyi; sosyal, kültürel ve insani alanlarda ortak çalışmalar yürütmelerine katkı sağlamayı hedeflemektedir.', 'BADER, insan onurunu esas alan, ayrım gözetmeksizin ihtiyaç sahiplerine ulaşmayı ve daha adil, paylaşımcı ve dayanışmacı bir yaşamın inşasına katkıda bulunmayı temel sorumluluğu olarak görmektedir.'],
     historyTitle: 'Yolculuğumuz',
     history: [
       { year: 'Ekim 2017', text: 'Gönüllüleri bir araya getirerek çalışmalara başladık.' },
@@ -89,6 +89,12 @@ export default {
     projectsTitle: 'Uluslararası öğrencilere sunmayı hedeflediklerimiz',
     projects: [{ t: 'Eğitim desteği', d: 'Öğrencilerin gelişmesine ve geleceğe hazırlanmasına yardım.' }, { t: 'Rehberlik', d: 'Türkiye’ye yeni gelen öğrencilere destek.' }, { t: 'Kültürel paylaşım', d: 'Farklı ülkelerden öğrenciler birbirinden öğrenir.' }, { t: 'Sosyal faaliyetler', d: 'Kardeşlik ve dayanışmayı güçlendiren ortak etkinlikler.' }],
     note: 'Programların ayrıntıları, yeri ve takvimi BADER tarafından duyurulacaktır.',
+    sub: {
+      guidance: { title: 'Rehberlik ve Uyum', lead: 'Türkiye’ye gelen uluslararası öğrencilerin eğitim hayatına ve sosyal çevreye uyumunu desteklemeyi amaçlıyoruz.', text: ['Eğitim desteği ve rehberlik ile uluslararası öğrencilerin kendilerini desteklenmiş hissettiği, karşılıklı dayanışmayla geliştiği ve geleceğe daha hazır çıktığı kapsayıcı bir ortam oluşturmayı hedefliyoruz.'] },
+      events: { title: 'Etkinlikler', lead: 'Farklı ülkelerden öğrencileri kültürel paylaşım ve sosyal faaliyetlerle bir araya getirmeyi hedefliyoruz.', text: ['Sosyal, kültürel ve insani alanlardaki ortak çalışmalarla kardeşlik, birlik ve beraberlik bilincini geliştirmek istiyoruz.'] },
+      apply: { title: 'Başvuru', lead: 'Uluslararası öğrenci programlarına katılmak ya da bu çalışmaya destek olmak için bize ulaşın.', text: ['Başvuru koşulları ve tarihleri BADER tarafından duyurulacaktır. Şimdilik WhatsApp, e posta veya gönüllü formu ile bize yazabilirsiniz.'] },
+      note: 'Ayrıntılar, yer ve takvim BADER tarafından duyurulacaktır.', whatsapp: 'WhatsApp’tan yazın', email: 'E posta gönderin', volunteer: 'Gönüllü formu', msg: 'Merhaba BADER, uluslararası öğrenci programları hakkında bilgi almak istiyorum.',
+    },
     joinTitle: 'Siz de katılın', joinText: 'Öğrenciyseniz ya da bu çalışmaya destek olmak istiyorsanız bize yazın.', joinCta: 'Gönüllü ol', contactCta: 'Bize ulaşın', photo1: 'Sınıfta gülümseyen çocuklar', photo2: 'Yazı tahtasının yanında çocuklar ve genç bir erkek',
   },
   vision: {
@@ -116,9 +122,9 @@ export default {
     note: 'Kurul üyelerinin listesi BADER’in mevcut sitesinden alınmıştır. Güncel liste BADER tarafından doğrulanmalıdır.',
   },
   activities: {
-    title: 'Faaliyetlerimiz', lead: 'Su kuyusundan Kur’an ikramına, yetim yardımından kurbana kadar BADER’in tüm çalışma alanları.',
-    listed: 'BADER faaliyetleri', preview: 'Tasarım önizlemesi için eklenen kategoriler',
-    previewText: 'Bu kategoriler BADER’in mevcut faaliyet listesinde yer almaz; BADER onayladığı takdirde yayına alınır.',
+    title: 'Projelerimiz', lead: 'Su kuyusundan Kur’an dağıtımına, yetim yardımından kurban eti dağıtımına kadar BADER’in tüm projeleri.',
+    listed: 'Projelerimiz', preview: 'Diğer bağış alanları',
+    previewText: 'Menüde yer almayan diğer bağış alanlarımız.',
   },
   donate: {
     title: 'Bağış Yap', lead: 'Kategorinizi seçin, tutarı belirleyin ve birkaç adımda bağışınızı tamamlayın. Bu bir gösterim akışıdır; gerçek ödeme alınmaz.',
@@ -237,7 +243,7 @@ export default {
       faq: [{ q: 'Genel bağışım nereye gider?', a: 'Genel bağışlar, derneğin öncelikli gördüğü yardım alanlarına yönlendirilir. Ayrıntılar BADER tarafından onaylanacaktır.' }, { q: 'Aylık bağışı durdurabilir miyim?', a: 'Gerçek sistemde düzenli bağış istenildiği zaman durdurulabilir. Bu sayfa bir tasarım önizlemesidir.' }],
     },
     qurban: {
-      name: 'Kurban Bağışı', short: 'Paylaşmanın bereketi', tagline: 'Kurbanınız sofrası boş kalan bir aileye ulaşsın',
+      name: 'Kurban Eti Dağıtımı', short: 'Paylaşmanın bereketi', tagline: 'Kurbanınız sofrası boş kalan bir aileye ulaşsın',
       intro: ['Kurban, Kurban Bayramı’nda Allah’a yaklaşmak niyetiyle kesilen ve etinin ihtiyaç sahipleriyle paylaşıldığı bir ibadettir.', 'BADER’in Kurban Yardımı faaliyeti, bu ibadetin ihtiyaç sahipleriyle buluşmasına aracı olmayı amaçlar. Kurban türleri ve hisse bedelleri BADER tarafından duyurulacaktır.'],
       stepsTitle: 'Kurban bağışı nasıl ilerler?', steps: [{ t: 'Niyet ve bağış', d: 'Kurban bağışınızı yapın ve niyetinizi bildirin.' }, { t: 'Kesim', d: 'Kurbanlıklar, dinî usullere uygun biçimde kesilir.' }, { t: 'Dağıtım', d: 'Et, ihtiyaç sahibi ailelere ulaştırılır.' }],
       itemsTitle: 'Kurban türleri', items: [{ t: 'Küçükbaş kurban', d: 'Bir kişi adına tek hisse olarak kesilen koyun veya keçi.' }, { t: 'Büyükbaş hisse', d: 'Birden fazla kişinin ortak olabildiği büyükbaş kurban.' }, { t: 'Vekâlet ile kurban', d: 'Kurbanınızı dernek aracılığıyla ihtiyaç duyulan yerde kestirin.' }],
@@ -263,7 +269,7 @@ export default {
       faq: [{ q: 'Su kuyusunun maliyeti nedir?', a: 'Kuyu türüne göre değişir. Güncel tutarlar BADER tarafından duyurulacaktır; sayfadaki tutarlar gösterim amaçlıdır.' }, { q: 'Kuyuların yeri nerede?', a: 'Bangladeş’in çeşitli bölgeleri ve Arakanlı mülteci kampları.' }],
     },
     mosque: {
-      name: 'Camii Yapımı', short: 'Secdenin değeceği yer', tagline: 'Bir cami, bir topluluğun kalbi olur',
+      name: 'Cami Yapımı', short: 'Secdenin değeceği yer', tagline: 'Bir cami, bir topluluğun kalbi olur',
       intro: ['Cami, yalnızca ibadet edilen bir mekân değil; öğrenmenin, dayanışmanın ve kardeşliğin merkezidir.', 'BADER’in Camii Yapımı faaliyetine destek olarak ibadet edecek bir yer arayan topluluklara kapı açabilirsiniz. Projelerin yeri ve bedelleri BADER tarafından duyurulacaktır.'],
       stepsTitle: 'İnşaat aşamaları', steps: [{ t: 'Arsa ve proje', d: 'Uygun alan belirlenir, plan hazırlanır.' }, { t: 'Temel ve kaba inşaat', d: 'Temel atılır, duvarlar ve çatı yükselir.' }, { t: 'İnce işler', d: 'Kubbe, minare, mihrap ve zemin tamamlanır.' }, { t: 'Açılış', d: 'Cami, cemaate açılır.' }],
       itemsTitle: 'Nasıl katkı sağlayabilirsiniz?', items: [{ t: 'Tuğla bağışı', d: 'Küçük bir tutarla caminin bir parçası olun.' }, { t: 'Bölüm bağışı', d: 'Şadırvan, mihrap ya da halı gibi bir bölümü üstlenin.' }, { t: 'Tam cami', d: 'Aile veya grup olarak bir camiin tamamına ortak olun.' }],
@@ -290,7 +296,7 @@ export default {
       faq: [{ q: 'Sponsorluk ne kadar sürer?', a: 'Sponsorluk 12 aylık bir programdır. Aylık 750 TL, yıllık 9.000 TL olan bedel 2027 boyunca sabittir.' }, { q: 'Hangi hesaba yatırmalıyım?', a: 'Yetimlere özel hesap bilgisi Hesap Numaralarımız sayfasındadır. Havale açıklamasına çocuğun adını ve soyadını yazın.' }, { q: 'Çocuğum hakkında nasıl haber alırım?', a: 'Üç ayda bir fotoğraflı haber iletilir. İmkân ve izinler doğrultusunda yılda en az bir görüntülü görüşme yapılabilir.' }],
     },
     quran: {
-      name: 'Kur’an-ı Kerim Yardımı', short: 'Hidayet rehberini ulaştırın', tagline: 'Ümmetin çocukları Kur’an’dan mahrum kalmasın',
+      name: 'Kur’an-ı Kerim Dağıtımı', short: 'Hidayet rehberini ulaştırın', tagline: 'Ümmetin çocukları Kur’an’dan mahrum kalmasın',
       intro: ['Derneğimiz, bilgiye ve Allah yoluna adanmış bir hayata gönül veren kalplerin yetişmesi için Kur’an-ı Kerim hediye etmeyi sürdürmektedir. Bazı topluluklar Kur’an ihtiyacını bile karşılayamamakta, dilediklerinde okuyamamaktadırlar.', '“Gerçekten onlara, inanan bir toplum için yol gösterici ve rahmet olarak ilim üzere açıkladığımız bir kitap getirdik.” Kur’an, takva sahibi ve inanan her topluma verilebilecek en güzel hediyedir.'],
       itemsTitle: 'Neye destek olursunuz?', items: [{ t: 'Kur’an-ı Kerim hediyesi', d: 'İhtiyaç duyan kişilere ve topluluklara mushaf ulaştırılması.' }, { t: 'Öğrenme imkânı', d: 'Okumayı ve anlamayı kolaylaştıran eğitim çalışmaları.' }, { t: 'Çocuklara ulaşmak', d: 'Ümmetin çocuklarının Kur’an’la buluşması.' }],
       faq: [{ q: 'Bir Kur’an’ın bedeli nedir?', a: 'Güncel bedel BADER tarafından duyurulacaktır; sayfadaki tutarlar gösterim amaçlıdır.' }, { q: 'Kur’anlar nerelere gönderiliyor?', a: 'Bölgeler BADER tarafından onaylandıktan sonra yayımlanacaktır.' }],
@@ -303,7 +309,7 @@ export default {
       faq: [{ q: 'Koli içeriği nedir?', a: 'İçerik BADER tarafından belirlenecektir.' }, { q: 'Ramazan dışında da destek olabilir miyim?', a: 'Elbette. Genel Bağış ve Gıda Yardımı sayfalarını kullanabilirsiniz.' }],
     },
     food: {
-      name: 'Gıda Yardımı', short: 'Sofralara umut', tagline: 'Hiçbir sofra boş kalmasın',
+      name: 'Gıda Dağıtımı', short: 'Sofralara umut', tagline: 'Hiçbir sofra boş kalmasın',
       intro: ['Gıda ve barınma desteği, BADER’in çalışma alanları arasında yer alır. Gıda yardımı, ihtiyaç sahibi ailelerin temel beslenme ihtiyacını karşılamaya yöneliktir.', 'Nisan 2023 tarihli “Deprem Gıda Yardımı” haberimiz, bu alandaki çalışmalarımızdan birini anlatır.'],
       itemsTitle: 'Gıda yardımı çeşitleri', items: [{ t: 'Gıda kolisi', d: 'Temel gıda maddelerinden oluşan aile kolisi.' }, { t: 'Sıcak yemek', d: 'İhtiyaç sahiplerine sıcak yemek ikramı.' }, { t: 'Ekmek ve temel gıda', d: 'Her gün ihtiyaç duyulan temel gıdalar.' }],
       faq: [{ q: 'Gıda kolisi ne kadar?', a: 'Güncel tutar BADER tarafından duyurulacaktır; sayfadaki tutarlar gösterim amaçlıdır.' }, { q: 'Düzenli gıda desteği verebilir miyim?', a: 'Evet; aylık seçeneğiyle düzenli destek olabilirsiniz.' }],

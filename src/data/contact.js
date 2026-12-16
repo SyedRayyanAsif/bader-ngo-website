@@ -1,6 +1,7 @@
 // Official BADER contact details, supplied by the client. Keep exactly as given.
 export const ORG_NAME = 'Birlikte Adil Yaşam ve Dayanışma Derneği (BADER)';
-export const ADDRESS = 'Nida Sitesi, Kalenderhane Mahallesi, Ankara Caddesi No: 50, 42050 Karatay / Konya, Türkiye';
+export const ADDRESS = 'Kalenderhane Mahallesi, Ankara Caddesi No: 50/D, 42250 Karatay / Konya, Türkiye';
+export const WEBSITE = { label: 'bader.org.tr', href: 'https://bader.org.tr' };
 export const PHONE = { label: '+90 539 944 13 87', href: 'tel:+905399441387' };
 // NOTE: the client also supplied "bader.org.tr1@gmail..com". It has a double dot, so it cannot receive mail,
 // and it was removed from the display. info@bader.org.tr is the address shown on the official site.

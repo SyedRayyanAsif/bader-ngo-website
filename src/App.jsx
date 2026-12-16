@@ -11,6 +11,7 @@ import Home from './pages/Home';
 import { About, Vision, Mission, Board } from './pages/Static';
 import Activities from './pages/Activities';
 import Students from './pages/Students';
+import StudentsSub from './pages/StudentsSub';
 import CategoryPage, { DonateIndex } from './pages/Donate';
 import { News, NewsDetail, GalleryPage, Videos, Faq } from './pages/Media';
 import { BlogList, BlogPost } from './pages/Blog';
@@ -37,7 +38,6 @@ function LangLayout() {
   return (
     <div className="flex min-h-screen flex-col">
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:start-3 focus:top-3 focus:z-[100] focus:rounded focus:bg-crimson-500 focus:px-4 focus:py-2 focus:font-semibold focus:text-white">{t('common.skip')}</a>
-      <div className="bg-clay px-4 py-1.5 text-center text-xs font-medium text-white md:text-sm">{t('demo.ribbon')}</div>
       <Header />
       <main id="main" className="flex-1"><Outlet /></main>
       <Footer />
@@ -61,6 +61,9 @@ export default function App() {
           <Route path="board" element={<Board />} />
           <Route path="activities" element={<Activities />} />
           <Route path="students" element={<Students />} />
+          <Route path="students/guidance" element={<StudentsSub kind="guidance" />} />
+          <Route path="students/events" element={<StudentsSub kind="events" />} />
+          <Route path="students/apply" element={<StudentsSub kind="apply" />} />
           <Route path="donate" element={<DonateIndex />} />
           <Route path="donate/:slug" element={<CategoryPage />} />
           <Route path="news" element={<News type="news" />} />

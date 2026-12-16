@@ -19,16 +19,16 @@ export default {
   },
   nav: {
     home: 'Home', about: 'About Us', vision: 'Our Vision', mission: 'Our Mission', board: 'Board of Directors',
-    activities: 'Our Activities', donate: 'Donate', news: 'News', announcements: 'Announcements', gallery: 'Photo Gallery',
+    activities: 'Our Projects', donate: 'Contribute', programs: 'Our Programs', guidance: 'Guidance and Integration', events: 'Events', apply: 'Apply', sponsorMenu: 'Sponsor an Orphan', news: 'News', announcements: 'Announcements', gallery: 'Photo Gallery',
     videos: 'Videos', blog: 'Blog', volunteer: 'Volunteer', faq: 'FAQ', contact: 'Contact', bank: 'Our Bank Accounts', media: 'Media',
-    students: 'Students', allCategories: 'All donation categories', quick: 'Quick donate',
+    students: 'International Students', allCategories: 'All donation categories', quick: 'Quick donate',
   },
   home: {
     stripText: 'Every donation brings hope to a person in need.',
     heroEyebrow: 'Living Justly Together in Solidarity',
     heroTitle: 'When we unite, burdens grow lighter and hope grows stronger.',
     heroText: 'BADER: a helping hand that reaches people in need without distinction. A water well, a Qurban, an orphan’s smile… Support us and share in the good.',
-    heroSecondary: 'Our Activities',
+    heroSecondary: 'Our Projects',
     heroSlides: [
       { kicker: 'Ramadan Meals', title: 'A BADER volunteer preparing Ramadan meals', scene: 'children', cat: 'ramadan' },
       { kicker: 'Water Distribution', title: 'Water tanker distribution in Gaza, 2026', scene: 'sponsor', cat: 'water' },
@@ -68,9 +68,9 @@ export default {
     ctaButton: 'Get in Touch', ctaBank: 'Bank Accounts',
   },
   about: {
-    title: 'About Us', lead: 'The Birlikte Adil Yaşam ve Dayanışma Derneği (BADER) is a civil society organisation that works on the principles of humanitarian aid, solidarity and brotherhood, based on the understanding that “a Muslim is the brother of a Muslim”.',
+    title: 'About Us', lead: 'The Birlikte Adil Yaşam ve Dayanışma Derneği (BADER) is a civil society organisation that works on the principles of humanitarian aid, solidarity and brotherhood, based on the understanding that “a Muslim is the brother of a Muslim”.', leadText: ['Our association aims to support individuals and families in need, deliver humanitarian aid to oppressed and aggrieved communities, and strengthen a culture of solidarity at national and international level.'],
     whoTitle: 'Who Are We?',
-    whoTexts: ['Our association aims to support individuals and families in need, deliver humanitarian aid to oppressed and aggrieved communities, and strengthen a culture of solidarity at national and international level.', 'At the same time, it aims to bring together international students who study in Türkiye, to develop a sense of brotherhood, unity and togetherness among them, and to help them carry out joint work in social, cultural and humanitarian fields.', 'BADER sees it as its core responsibility to put human dignity first, to reach people in need without discrimination, and to contribute to building a fairer, more sharing and more supportive way of life.'],
+    whoTexts: ['At the same time, it aims to bring together international students who study in Türkiye, to develop a sense of brotherhood, unity and togetherness among them, and to help them carry out joint work in social, cultural and humanitarian fields.', 'BADER sees it as its core responsibility to put human dignity first, to reach people in need without discrimination, and to contribute to building a fairer, more sharing and more supportive way of life.'],
     historyTitle: 'Our Journey',
     history: [
       { year: 'October 2017', text: 'We began our work by bringing volunteers together.' },
@@ -89,6 +89,12 @@ export default {
     projectsTitle: 'What we aim to offer international students',
     projects: [{ t: 'Educational support', d: 'Helping students develop and prepare for their future.' }, { t: 'Guidance', d: 'Support for students who are new to Türkiye.' }, { t: 'Cultural exchange', d: 'Students from different countries learn from each other.' }, { t: 'Social activities', d: 'Shared activities that build brotherhood and solidarity.' }],
     note: 'Details, place and schedule of the programs will be announced by BADER.',
+    sub: {
+      guidance: { title: 'Guidance and Integration', lead: 'We aim to support international students who come to Türkiye in adapting to student life and their social surroundings.', text: ['Through educational support and guidance, we aim to create an inclusive environment where international students feel supported, develop through mutual solidarity, and are better prepared for their future.'] },
+      events: { title: 'Events', lead: 'We aim to bring together students from different countries through cultural exchange and social activities.', text: ['Through joint work in social, cultural and humanitarian fields, we want to develop a sense of brotherhood, unity and togetherness.'] },
+      apply: { title: 'Apply', lead: 'Get in touch to join the international student programs or to support this work.', text: ['Application conditions and dates will be announced by BADER. For now you can write to us on WhatsApp, by email or through the volunteer form.'] },
+      note: 'Details, place and schedule will be announced by BADER.', whatsapp: 'Write on WhatsApp', email: 'Send an email', volunteer: 'Volunteer form', msg: 'Hello BADER, I would like information about the international student programs.',
+    },
     joinTitle: 'Join us', joinText: 'If you are a student, or want to support this work, write to us.', joinCta: 'Volunteer', contactCta: 'Get in touch', photo1: 'Children smiling in a classroom', photo2: 'Children and a young man beside a chalkboard',
   },
   vision: {
@@ -116,9 +122,9 @@ export default {
     note: 'The list of board members is taken from BADER’s current website. The up-to-date list must be verified by BADER.',
   },
   activities: {
-    title: 'Our Activities', lead: 'All of BADER’s areas of work, from water wells to Quran aid and from orphan support to Qurban.',
-    listed: 'BADER activities', preview: 'Categories added for the design preview',
-    previewText: 'These categories are not in BADER’s current list of activities; they will be published if BADER approves them.',
+    title: 'Our Projects', lead: 'All of BADER’s projects, from water wells to Quran distribution and from orphan aid to Qurban meat distribution.',
+    listed: 'Our projects', preview: 'Other donation areas',
+    previewText: 'Our other donation areas that are not in the menu.',
   },
   donate: {
     title: 'Donate', lead: 'Choose your category, set the amount and complete your donation in a few steps. This is a demonstration flow; no real payment is taken.',
@@ -237,7 +243,7 @@ export default {
       faq: [{ q: 'Where does my general donation go?', a: 'General donations are directed to the aid areas the association considers a priority. Details will be confirmed by BADER.' }, { q: 'Can I stop a monthly donation?', a: 'In a real system, a regular donation can be stopped at any time. This page is a design preview.' }],
     },
     qurban: {
-      name: 'Qurban Donation', short: 'The blessing of sharing', tagline: 'Let your Qurban reach a family with an empty table',
+      name: 'Qurban Meat Distribution', short: 'The blessing of sharing', tagline: 'Let your Qurban reach a family with an empty table',
       intro: ['Qurban is an act of worship performed at Eid al-Adha, in which an animal is sacrificed to draw closer to God and its meat is shared with people in need.', 'BADER’s Qurban Aid activity aims to help this act of worship reach people in need. Qurban types and share prices will be announced by BADER.'],
       stepsTitle: 'How does a Qurban donation proceed?', steps: [{ t: 'Intention and donation', d: 'Make your Qurban donation and state your intention.' }, { t: 'Slaughter', d: 'The animals are slaughtered in accordance with religious rules.' }, { t: 'Distribution', d: 'The meat is delivered to families in need.' }],
       itemsTitle: 'Qurban types', items: [{ t: 'Small livestock Qurban', d: 'A sheep or goat sacrificed as a single share on behalf of one person.' }, { t: 'Large livestock share', d: 'A large animal Qurban in which several people can take part.' }, { t: 'Qurban by proxy', d: 'Have your Qurban performed through the association where it is needed.' }],
@@ -290,7 +296,7 @@ export default {
       faq: [{ q: 'How long does sponsorship last?', a: 'Sponsorship is a 12 month programme. The amount of 750 TL a month, 9,000 TL a year, stays fixed throughout 2027.' }, { q: 'Which account should I pay into?', a: 'The special account for orphans is on the Our Bank Accounts page. Write the child’s first and last name in the transfer description.' }, { q: 'How will I hear about my child?', a: 'You receive photo news every three months. Subject to circumstances and permissions, a video call can be held at least once a year.' }],
     },
     quran: {
-      name: 'Quran Aid', short: 'Deliver the book of guidance', tagline: 'Let the children of the ummah not be deprived of the Quran',
+      name: 'Quran Distribution', short: 'Deliver the book of guidance', tagline: 'Let the children of the ummah not be deprived of the Quran',
       intro: ['Our association continues to gift copies of the Quran to nurture hearts devoted to knowledge and to a life lived in God’s path. Some communities cannot even meet their need for the Quran and are unable to read it whenever they wish.', '“Indeed, We have brought them a Book which We have explained in detail with knowledge, as guidance and mercy for a people who believe.” The Quran is the finest gift for every people who are mindful and believe.'],
       itemsTitle: 'What do you support?', items: [{ t: 'Gifting the Quran', d: 'Delivering copies of the Quran to people and communities in need.' }, { t: 'Opportunities to learn', d: 'Educational work that makes reading and understanding easier.' }, { t: 'Reaching children', d: 'Bringing the children of the ummah together with the Quran.' }],
       faq: [{ q: 'How much does one Quran cost?', a: 'The current price will be announced by BADER; the amounts on this page are for demonstration.' }, { q: 'Where are the Qurans sent?', a: 'Regions will be published once confirmed by BADER.' }],
@@ -303,7 +309,7 @@ export default {
       faq: [{ q: 'What is in the parcel?', a: 'The contents will be decided by BADER.' }, { q: 'Can I help outside Ramadan too?', a: 'Of course. You can use the General Donation and Food Aid pages.' }],
     },
     food: {
-      name: 'Food Aid', short: 'Hope for the table', tagline: 'Let no table stay empty',
+      name: 'Food Distribution', short: 'Hope for the table', tagline: 'Let no table stay empty',
       intro: ['Food and shelter support are among BADER’s areas of work. Food aid aims to meet the basic nutritional needs of families in need.', 'Our news item “Earthquake Food Aid”, dated April 2023, describes one of our activities in this area.'],
       itemsTitle: 'Types of food aid', items: [{ t: 'Food parcel', d: 'A family parcel of basic foodstuffs.' }, { t: 'Hot meal', d: 'Hot meals served to people in need.' }, { t: 'Bread and staples', d: 'Basic foods needed every day.' }],
       faq: [{ q: 'How much is a food parcel?', a: 'The current amount will be announced by BADER; the amounts on this page are for demonstration.' }, { q: 'Can I give regular food support?', a: 'Yes; you can give regular support through the monthly option.' }],
