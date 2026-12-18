@@ -106,24 +106,11 @@ export default function CategoryPage() {
         <section key="program" className="bg-white py-16">
           <div className="container-x">
             <SectionHeading eyebrow={t(`${p}.eyebrow`)} title={t(`${p}.title`)} text={t(`${p}.lead`)} />
-            <div className="mb-12 grid items-start gap-8 lg:grid-cols-12 lg:gap-12">
-              <div className="lg:col-span-7">
-                <h3 className="text-2xl font-semibold text-pine-900">{t(`${p}.story.title`)}</h3>
-                <p className="mt-3 text-lg text-ink-soft">{t(`${p}.story.intro`)}</p>
-                {t(`${p}.story.parts`).map((x, i) => (
-                  <div key={i} className="mt-6">
-                    <h4 className="font-semibold text-pine-900">{x.h}</h4>
-                    <p className="mt-1 text-ink-soft">{x.p}</p>
-                  </div>
-                ))}
-                <p className="mt-6 text-lg font-semibold text-crimson-700">{t(`${p}.story.closing`)}</p>
-              </div>
-              <div className="grid gap-4 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
-                {[IMG.programHall, IMG.programParcels].map((ph, k) => (
-                  <img key={k} src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t(`${p}.photoAlts`)[k]} loading="lazy" decoding="async"
-                    style={{ objectPosition: ph.pos }} className="aspect-[16/10] w-full object-cover lg:max-h-60" />
-                ))}
-              </div>
+            <div className="mb-10 grid grid-cols-2 gap-4">
+              {[IMG.programHall, IMG.programParcels].map((ph, k) => (
+                <img key={k} src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t(`${p}.photoAlts`)[k]} loading="lazy" decoding="async"
+                  style={{ objectPosition: ph.pos }} className="aspect-[16/10] w-full object-cover md:max-h-56" />
+              ))}
             </div>
             <div className="grid gap-6 lg:grid-cols-12">
               <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
@@ -244,6 +231,15 @@ export default function CategoryPage() {
     <>
       <PageHero tall title={heroTitle} lead={heroLead} scene={cat.scene} seed={idx} slot={`cat-${cat.key}`}
         crumbs={[{ label: t('nav.donate'), to: lp('/donate') }, { label: heroTitle }]}>
+        {cat.key === 'sponsor' && (
+          <div className="mb-8 space-y-4 text-ink-soft">
+            <p className="text-lg">{t('cats.sponsor.program.story.intro')}</p>
+            {t('cats.sponsor.program.story.parts').map((x, i) => (
+              <div key={i}><h2 className="text-base font-semibold text-pine-900">{x.h}</h2><p className="mt-1">{x.p}</p></div>
+            ))}
+            <p className="text-lg font-semibold text-crimson-700">{t('cats.sponsor.program.story.closing')}</p>
+          </div>
+        )}
         <a href="#donate" className="btn btn-red">{t('common.donateNow')}</a>
       </PageHero>
       {cat.blocks.map((b, i) => (
