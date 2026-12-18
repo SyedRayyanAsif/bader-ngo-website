@@ -64,9 +64,11 @@ export default function CategoryPage() {
   const copyIban = async () => {
     try { await navigator.clipboard.writeText(ORPHAN_BANK.iban.replace(/\s/g, '')); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard blocked */ }
   };
-  usePageTitle(cat ? t(`cats.${cat.key}.name`) : '', cat ? t(`cats.${cat.key}.intro`)[0] : '');
+  usePageTitle(cat ? t(cat.key === 'sponsor' ? 'nav.sponsorMenu' : `cats.${cat.key}.name`) : '', cat ? t(`cats.${cat.key}.intro`)[0] : '');
   if (!cat) return <NotFound />;
   const k = `cats.${cat.key}`;
+  const heroTitle = cat.key === 'sponsor' ? t('nav.sponsorMenu') : t(`${k}.name`);
+  const heroLead = cat.key === 'sponsor' ? t(`${k}.name`) : t(`${k}.tagline`);
   const idx = CATEGORIES.indexOf(cat);
   const others = CATEGORIES.filter((c) => c !== cat).slice(idx % 6, (idx % 6) + 3);
   const extraScene = { water: 'children', mosque: 'children', orphan: 'school', food: 'qurban', humanitarian: 'tents' }[cat.key] || cat.scene;
@@ -227,8 +229,8 @@ export default function CategoryPage() {
 
   return (
     <>
-      <PageHero tall title={t(`${k}.name`)} lead={t(`${k}.tagline`)} scene={cat.scene} seed={idx} slot={`cat-${cat.key}`}
-        crumbs={[{ label: t('nav.donate'), to: lp('/donate') }, { label: t(`${k}.name`) }]}>
+      <PageHero tall title={heroTitle} lead={heroLead} scene={cat.scene} seed={idx} slot={`cat-${cat.key}`}
+        crumbs={[{ label: t('nav.donate'), to: lp('/donate') }, { label: heroTitle }]}>
         <a href="#donate" className="btn btn-red">{t('common.donateNow')}</a>
       </PageHero>
       {cat.blocks.map((b, i) => (
