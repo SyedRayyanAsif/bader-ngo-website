@@ -106,11 +106,24 @@ export default function CategoryPage() {
         <section key="program" className="bg-white py-16">
           <div className="container-x">
             <SectionHeading eyebrow={t(`${p}.eyebrow`)} title={t(`${p}.title`)} text={t(`${p}.lead`)} />
-            <div className="mb-10 grid gap-4 md:grid-cols-5">
-              {[[IMG.programHall, 'md:col-span-2', 0], [IMG.programParcels, 'md:col-span-3', 1]].map(([ph, cls, k]) => (
-                <img key={k} src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t(`${p}.photoAlts`)[k]} loading="lazy" decoding="async"
-                  style={{ objectPosition: ph.pos }} className={`aspect-[4/3] w-full object-cover md:aspect-auto md:h-72 ${cls}`} />
-              ))}
+            <div className="mb-12 grid items-start gap-8 lg:grid-cols-12 lg:gap-12">
+              <div className="lg:col-span-7">
+                <h3 className="text-2xl font-semibold text-pine-900">{t(`${p}.story.title`)}</h3>
+                <p className="mt-3 text-lg text-ink-soft">{t(`${p}.story.intro`)}</p>
+                {t(`${p}.story.parts`).map((x, i) => (
+                  <div key={i} className="mt-6">
+                    <h4 className="font-semibold text-pine-900">{x.h}</h4>
+                    <p className="mt-1 text-ink-soft">{x.p}</p>
+                  </div>
+                ))}
+                <p className="mt-6 text-lg font-semibold text-crimson-700">{t(`${p}.story.closing`)}</p>
+              </div>
+              <div className="grid gap-4 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
+                {[IMG.programHall, IMG.programParcels].map((ph, k) => (
+                  <img key={k} src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t(`${p}.photoAlts`)[k]} loading="lazy" decoding="async"
+                    style={{ objectPosition: ph.pos }} className="aspect-[16/10] w-full object-cover lg:max-h-60" />
+                ))}
+              </div>
             </div>
             <div className="grid gap-6 lg:grid-cols-12">
               <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
