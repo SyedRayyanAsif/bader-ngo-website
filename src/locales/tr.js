@@ -194,6 +194,7 @@ export default {
     ],
   },
   volunteer: {
+    photoAlts: ['Üniversite öğrencileri ve BADER gönüllüleri bir araya geldi', 'Kardeşlik buluşmasında sahnede toplu fotoğraf', 'Gönüllüler ve öğrenciler etkinlikte bir arada'],
     title: 'BADER ile gönüllü olun', lead: 'Türkiye\'nin farklı üniversitelerindeki öğrenciler gönüllü çalışmalarımıza katılabilir.',
     introTitle: 'Zamanınızı verin, bir hayata dokunun',
     intro: ['BADER gönüllülerle yürür. Türkiye\'de bir üniversitede okuyorsanız ve yardım çalışmalarımıza katılmak istiyorsanız buradan başvurabilirsiniz.', 'Başvurunuzu inceleyip uygun bir çalışma için sizinle e-posta veya telefonla iletişime geçeceğiz.'],

@@ -35,6 +35,10 @@ export const IMG = {
 };
 
 /** Gallery order (captions live in locales: gallery.photos, same order). */
+IMG.volunteerStage = P('images/volunteer/volunteer-event-stage-group.jpg', 1242, 820, 'center 60%');
+IMG.volunteerGroup = P('images/volunteer/volunteer-event-group-with-child.jpg', 630, 300, 'center 35%');
+IMG.volunteerMeeting = P('images/volunteer/volunteer-student-meeting-group.jpg', 2048, 1150, 'center 55%');
+
 export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer, IMG.water, IMG.qurban, IMG.quran, IMG.mosqueHall, IMG.iftar24Group, IMG.iftar24Boys, IMG.iftar24Hall, IMG.iftar24Girls];
 
 IMG.studentsClass = P('images/students/students-classroom-children.jpg', 1600, 1067);
@@ -49,7 +53,7 @@ export const PHOTOS = {
   'cat-food': { ...IMG.foodBoy, pos: 'center 4%' }, 'cat-food-2': IMG.foodOil, 'cat-food-3': IMG.foodVolunteer,
   // homepage and about
   'home-about': IMG.sponsorHandover, 'home-banner-orphan': IMG.sponsorChildren,
-  'volunteer-hero': IMG.mosqueHall, 'about-hero': IMG.sponsorBanner, 'about-1': IMG.sponsorBanner, 'about-2': IMG.foodVolunteer,
+  'about-hero': IMG.sponsorBanner, 'about-1': IMG.sponsorBanner, 'about-2': IMG.foodVolunteer,
 };
 // News: only where the photo matches the story
 Object.assign(PHOTOS, { 'news-sponsor': IMG.sponsorBanner, 'news-su': IMG.water, 'news-deprem': IMG.newsDeprem, 'news-konya': IMG.newsKonya, 'news-malatya': IMG.newsMalatya, 'cat-water': IMG.water, 'cat-qurban': IMG.qurban, 'cat-quran': IMG.quran, 'cat-mosque': IMG.mosqueHall });

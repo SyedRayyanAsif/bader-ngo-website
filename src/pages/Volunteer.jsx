@@ -6,6 +6,10 @@ import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
 import VideoPlayer from '../components/VideoPlayer';
 import { videoIndex } from '../data/videos';
+import { IMG } from '../data/photos';
+import { photoUrl } from '../components/Img';
+
+const VOL_PHOTOS = [IMG.volunteerMeeting, IMG.volunteerStage, IMG.volunteerGroup];
 
 const TO = 'info@bader.org.tr';
 const AREA_KEYS = ['events', 'social', 'translation', 'field', 'tutoring', 'admin'];
@@ -53,7 +57,15 @@ export function Volunteer() {
 
   return (
     <>
-      <PageHero title={t('volunteer.title')} lead={t('volunteer.lead')} scene="hands" seed={4} slot="volunteer-hero" crumbs={[{ label: t('nav.volunteer') }]} />
+      <PageHero plain title={t('volunteer.title')} lead={t('volunteer.lead')} crumbs={[{ label: t('nav.volunteer') }]} />
+      <section className="pt-10">
+        <div className="container-x grid gap-4 sm:grid-cols-3">
+          {VOL_PHOTOS.map((p, k) => (
+            <img key={k} src={photoUrl(p)} width={p.w} height={p.h} alt={t('volunteer.photoAlts')[k]} loading={k === 0 ? 'eager' : 'lazy'} decoding="async"
+              style={{ objectPosition: p.pos }} className="aspect-[4/3] w-full object-cover" />
+          ))}
+        </div>
+      </section>
       <section className="py-16">
         <div className="container-x grid gap-10 lg:grid-cols-5">
           <div className="lg:col-span-2">

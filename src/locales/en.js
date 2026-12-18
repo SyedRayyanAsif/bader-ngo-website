@@ -194,6 +194,7 @@ export default {
     ],
   },
   volunteer: {
+    photoAlts: ['University students and BADER volunteers meeting together', 'Group photo on stage at a brotherhood meeting', 'Volunteers and students together at an event'],
     title: 'Volunteer with BADER', lead: 'University students across Türkiye are welcome to join our voluntary work.',
     introTitle: 'Give your time, change a life',
     intro: ['BADER is run by volunteers. If you study at a university in Türkiye and want to take part in our aid work, you can apply here.', 'We will read your application and contact you by email or phone about the next suitable activity.'],
