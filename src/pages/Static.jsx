@@ -14,13 +14,9 @@ export function About() {
   usePageTitle(t('about.title'), t('about.lead'));
   return (
     <>
-      <PageHero plain center title={t('about.title')} lead={<>{t('about.lead')}<br /><br />{t('about.leadText.0')}</>} scene="hands" seed={1} slot="about-hero" crumbs={[{ label: t('nav.about') }]} />
-      <section className="py-16">
-        <div className="container-x mx-auto max-w-3xl text-center">
-          <SectionHeading center title={t('about.whoTitle')} />
-          {t('about.whoTexts').map((p, i) => <p key={i} className="mt-4 text-lg text-ink-soft">{p}</p>)}
-        </div>
-      </section>
+      <PageHero plain center title={t('about.title')} scene="hands" seed={1} slot="about-hero" crumbs={[{ label: t('nav.about') }]}>
+        {[t('about.lead'), ...t('about.leadText'), ...t('about.whoTexts')].map((p, i) => <p key={i} className="mt-4 text-lg text-ink-soft">{p}</p>)}
+      </PageHero>
       <section className="bg-white py-16">
         <div className="container-x">
           <SectionHeading title={t('about.historyTitle')} />

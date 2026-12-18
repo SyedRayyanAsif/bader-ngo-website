@@ -12,8 +12,7 @@ export const IMG = {
   iftar24Boys: P('images/ramadan-2024/iftar-2024-three-boys-with-meal-boxes.jpg', 1280, 960, 'center 35%'),
   iftar24Hall: P('images/ramadan-2024/iftar-2024-children-seated-for-iftar.jpg', 1280, 960, 'center 50%'),
   iftar24Girls: P('images/ramadan-2024/iftar-2024-girls-holding-banner.jpg', 1040, 585, 'center 30%'),
-  heroMeals: P('images/hero/ramadan-meals-volunteer.jpg', 1920, 1079, 'center 50%'),
-  heroWater: P('images/hero/water-tanker-distribution-gaza.jpg', 1920, 1080, 'center 50%'),
+  heroOrphan: P('images/hero/orphan-clothing-distribution-bangladesh-2024.jpg', 1280, 853, '38% 50%'),
   iftarSign: P('images/ramadan/iftar-programme-2025-sign-and-rows.jpg', 1280, 960, 'center 55%'),
   iftarRows: P('images/ramadan/iftar-boys-seated-along-red-mat.jpg', 1280, 960, 'center 40%'),
   iftarMeals: P('images/ramadan/iftar-three-boys-with-meal-boxes.jpg', 1280, 960, 'center 35%'),
@@ -42,7 +41,7 @@ IMG.studentsClass = P('images/students/students-classroom-children.jpg', 1600, 1
 IMG.studentsMobile = P('images/students/students-mobile-school-children.jpg', 1600, 1067);
 export const PHOTOS = {
   // homepage slideshow
-  hero: IMG.heroMeals, 'hero-2': IMG.heroWater,
+  hero: IMG.heroOrphan,
   // donation categories (only subjects that match the photo)
   'cat-ramadan': IMG.iftarSign, 'cat-ramadan-2': IMG.iftarRows, 'cat-ramadan-3': IMG.iftarMeals,
   'cat-orphan': IMG.orphanGroup, 'cat-orphan-2': IMG.orphanMan,

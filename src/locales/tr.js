@@ -29,6 +29,7 @@ export default {
     heroTitle: 'Birlik olunca yükler hafifler, umutlar çoğalır.',
     heroText: 'BADER: Ayrım gözetmeden ihtiyaç sahiplerine uzanan iyilik eli. Bir su kuyusu, bir kurban, bir yetim tebessümü… İyiliğe ortak olmak için siz de destek olun.',
     heroSecondary: 'Projelerimiz',
+    heroAlt: 'BADER gönüllüsü, yetim çocuklara kıyafet ve gıda yardımı dağıtıyor',
     heroSlides: [
       { kicker: 'Ramazan Yemekleri', title: 'Ramazan yemeklerini hazırlayan BADER gönüllüsü', scene: 'children', cat: 'ramadan' },
       { kicker: 'Su Dağıtımı', title: 'Gazze\'de tanker ile su dağıtımı, 2026', scene: 'sponsor', cat: 'water' },

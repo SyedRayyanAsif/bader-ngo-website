@@ -29,6 +29,7 @@ export default {
     heroTitle: 'When we unite, burdens grow lighter and hope grows stronger.',
     heroText: 'BADER: a helping hand that reaches people in need without distinction. A water well, a Qurban, an orphan’s smile… Support us and share in the good.',
     heroSecondary: 'Our Projects',
+    heroAlt: 'A BADER volunteer handing out clothes and food aid to orphaned children',
     heroSlides: [
       { kicker: 'Ramadan Meals', title: 'A BADER volunteer preparing Ramadan meals', scene: 'children', cat: 'ramadan' },
       { kicker: 'Water Distribution', title: 'Water tanker distribution in Gaza, 2026', scene: 'sponsor', cat: 'water' },
