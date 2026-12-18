@@ -234,7 +234,7 @@ export default function CategoryPage() {
       {cat.blocks.map((b, i) => (
         <Fragment key={b}>
           {blocks[b]()}
-          {i === 0 && videoIdx >= 0 && (
+          {i === (cat.videoLast ? cat.blocks.length - 1 : 0) && videoIdx >= 0 && (
             <section className="border-y border-sand-200 bg-white py-16">
               <div className="container-x grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
                 <div className="lg:col-span-5">
