@@ -64,11 +64,11 @@ export default function CategoryPage() {
   const copyIban = async () => {
     try { await navigator.clipboard.writeText(ORPHAN_BANK.iban.replace(/\s/g, '')); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard blocked */ }
   };
-  usePageTitle(cat ? t(cat.key === 'sponsor' ? 'nav.sponsorMenu' : `cats.${cat.key}.name`) : '', cat ? t(`cats.${cat.key}.intro`)[0] : '');
+  usePageTitle(cat ? t(`cats.${cat.key}.name`) : '', cat ? t(`cats.${cat.key}.intro`)[0] : '');
   if (!cat) return <NotFound />;
   const k = `cats.${cat.key}`;
-  const heroTitle = cat.key === 'sponsor' ? t('nav.sponsorMenu') : t(`${k}.name`);
-  const heroLead = cat.key === 'sponsor' ? t(`${k}.name`) : t(`${k}.tagline`);
+  const heroTitle = t(`${k}.name`);
+  const heroLead = cat.key === 'sponsor' ? '' : t(`${k}.tagline`);
   const idx = CATEGORIES.indexOf(cat);
   const others = CATEGORIES.filter((c) => c !== cat).slice(idx % 6, (idx % 6) + 3);
   const extraScene = { water: 'children', mosque: 'children', orphan: 'school', food: 'qurban', humanitarian: 'tents' }[cat.key] || cat.scene;
@@ -232,7 +232,7 @@ export default function CategoryPage() {
       <PageHero tall title={heroTitle} lead={heroLead} scene={cat.scene} seed={idx} slot={`cat-${cat.key}`}
         crumbs={[{ label: t('nav.donate'), to: lp('/donate') }, { label: heroTitle }]}>
         {cat.key === 'sponsor' && (
-          <div className="mb-8 space-y-4 text-ink-soft">
+          <div className="space-y-4 text-ink-soft">
             <p className="text-lg">{t('cats.sponsor.program.story.intro')}</p>
             {t('cats.sponsor.program.story.parts').map((x, i) => (
               <div key={i}><h2 className="text-base font-semibold text-pine-900">{x.h}</h2><p className="mt-1">{x.p}</p></div>
@@ -240,7 +240,7 @@ export default function CategoryPage() {
             <p className="text-lg font-semibold text-crimson-700">{t('cats.sponsor.program.story.closing')}</p>
           </div>
         )}
-        <a href="#donate" className="btn btn-red">{t('common.donateNow')}</a>
+        {cat.key !== 'sponsor' && <a href="#donate" className="btn btn-red">{t('common.donateNow')}</a>}
       </PageHero>
       {cat.blocks.map((b, i) => (
         <Fragment key={b}>
