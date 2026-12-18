@@ -287,6 +287,7 @@ export default {
       name: 'Yetim Hamiliği', short: 'Bir yetime sponsor olun', tagline: 'Bir yetimin yanında olmak, bir geleceğe omuz vermektir',
       intro: ['Yetim hamiliği, bir yetimin ihtiyaçlarına düzenli olarak destek olmaktır. Bir yetim, bir emanet; bir destek, bir gelecektir.', 'Her çocuk sevgiyle büyümeyi, eğitim almayı, güven içinde yaşamayı ve güzel bir geleceğe sahip olmayı hak eder. BADER olarak 2027 Yetim Hamiliği Programımız kapsamında yetim çocuklarımızın yanında olmaya, temel ihtiyaçlarına katkı sunmaya ve geleceklerine umut olmaya devam ediyoruz.'],
       program: {
+        photoAlts: ['Yetim çocuklarla bir BADER gönüllüsü', 'Yetim çocuklar, kendilerine verilen yardım paketleriyle'],
         eyebrow: '2027 Yetim Hamiliği Programı', title: 'Bir çocuğun hamisi olmak', lead: 'Bu program yalnızca maddi bir yardım değil; bir çocuğun hayatında güven, sevgi, dayanışma ve kardeşlik bağı oluşturmaktır.',
         stats: [{ value: '50', label: '2019’da 50 çocukla başladık' }, { value: '1.000', label: '2027 hedefimiz: 1.000 yetim çocuğa ulaşmak' }],
         aimsTitle: 'Amacımız', aims: ['Temel ihtiyaçlara katkı sunmak', 'Gıda, giyim ve eğitimi desteklemek', 'Güvene dayalı bir dayanışma kurmak'],

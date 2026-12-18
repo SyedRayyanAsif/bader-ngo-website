@@ -39,6 +39,9 @@ IMG.volunteerStage = P('images/volunteer/volunteer-event-stage-group.jpg', 1242,
 IMG.volunteerGroup = P('images/volunteer/volunteer-event-group-with-child.jpg', 630, 300, 'center 35%');
 IMG.volunteerMeeting = P('images/volunteer/volunteer-student-meeting-group.jpg', 2048, 1150, 'center 55%');
 
+IMG.programHall = P('images/orphan-sponsorship/program-children-hall-volunteer.jpg', 1600, 969, 'center 40%');
+IMG.programParcels = P('images/orphan-sponsorship/program-children-with-parcels.jpg', 1205, 640, 'center 50%');
+
 export const GALLERY = [IMG.orphanGroup, IMG.orphanMan, IMG.sponsorBanner, IMG.sponsorChildren, IMG.sponsorBoys, IMG.sponsorHandover, IMG.foodBoy, IMG.foodOil, IMG.foodVolunteer, IMG.water, IMG.qurban, IMG.quran, IMG.mosqueHall, IMG.iftar24Group, IMG.iftar24Boys, IMG.iftar24Hall, IMG.iftar24Girls];
 
 IMG.studentsClass = P('images/students/students-classroom-children.jpg', 1600, 1067);

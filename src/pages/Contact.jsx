@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { MapPin, Phone, Mail, Clock, MessageCircle, Navigation, Copy, Check, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { usePageTitle, useLang } from '../lib/lp';
 import PageHero from '../components/PageHero';
-import { ORG_NAME, ADDRESS, PHONE, WHATSAPP, EMAILS, MAP_EMBED, MAP_DIRECTIONS, MAP_OPEN } from '../data/contact';
+import { ORG_NAME, ADDRESS, PHONE, WHATSAPP, EMAILS, MAP_EMBED, MAP_DIRECTIONS, MAP_OPEN, ORPHAN_BANK } from '../data/contact';
 
 const input = 'w-full rounded-lg border border-sand-200 bg-white px-4 py-3 focus:border-pine-600 focus:outline-none focus:ring-2 focus:ring-pine-600/30';
 
@@ -83,7 +83,7 @@ export function Contact() {
 
 const IBANS = [
   { bank: 'Ziraat Katılım', logo: 'images/banks/ziraat-katilim.png', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR21 0020 9000 0155 9167 0000 01', orphan: false },
-  { bank: 'Albaraka Türk Katılım Bankası', logo: 'images/banks/albaraka-turk.png', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: 'TR08 0020 3000 0981 1804 0000 01', orphan: true },
+  { bank: 'Albaraka Türk Katılım Bankası', logo: 'images/banks/albaraka-turk.png', holder: 'BİRLİKTE ADİL YAŞAM VE DAYANIŞMA DERNEĞİ', iban: ORPHAN_BANK.iban, orphan: true },
 ];
 
 function BankName({ src, name }) {

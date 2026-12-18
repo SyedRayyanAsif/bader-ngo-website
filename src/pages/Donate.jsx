@@ -1,11 +1,14 @@
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Check } from 'lucide-react';
+import { useState } from 'react';
+import { Check, Copy } from 'lucide-react';
 import { CATEGORIES, bySlug } from '../data/categories';
 import { useLp, usePageTitle } from '../lib/lp';
 import PageHero from '../components/PageHero';
 import SectionHeading from '../components/SectionHeading';
-import { PHOTOS } from '../data/photos';
+import { PHOTOS, IMG } from '../data/photos';
+import { photoUrl } from '../components/Img';
+import { ORPHAN_BANK } from '../data/contact';
 import VideoPlayer from '../components/VideoPlayer';
 import { VIDEOS } from '../data/videos';
 import { Fragment } from 'react';
@@ -56,6 +59,10 @@ export default function CategoryPage() {
   const { t } = useTranslation();
   const lp = useLp();
   const cat = bySlug(slug);
+  const [copied, setCopied] = useState(false);
+  const copyIban = async () => {
+    try { await navigator.clipboard.writeText(ORPHAN_BANK.iban.replace(/\s/g, '')); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard blocked */ }
+  };
   usePageTitle(cat ? t(`cats.${cat.key}.name`) : '', cat ? t(`cats.${cat.key}.intro`)[0] : '');
   if (!cat) return <NotFound />;
   const k = `cats.${cat.key}`;
@@ -88,6 +95,12 @@ export default function CategoryPage() {
         <section key="program" className="bg-white py-16">
           <div className="container-x">
             <SectionHeading eyebrow={t(`${p}.eyebrow`)} title={t(`${p}.title`)} text={t(`${p}.lead`)} />
+            <div className="mb-10 grid gap-4 md:grid-cols-5">
+              {[[IMG.programHall, 'md:col-span-2', 0], [IMG.programParcels, 'md:col-span-3', 1]].map(([ph, cls, k]) => (
+                <img key={k} src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t(`${p}.photoAlts`)[k]} loading="lazy" decoding="async"
+                  style={{ objectPosition: ph.pos }} className={`aspect-[4/3] w-full object-cover md:aspect-auto md:h-72 ${cls}`} />
+              ))}
+            </div>
             <div className="grid gap-6 lg:grid-cols-12">
               <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
                 {t(`${p}.stats`).map((s, i) => (
@@ -127,7 +140,18 @@ export default function CategoryPage() {
                 </li>
               ))}
             </ol>
-            <p className="mt-4 text-sm text-ink-soft">{t(`${p}.note`)}</p>
+            <div className="mt-6 bg-pine-800 p-6 text-white md:p-8">
+              <dl className="grid gap-4 sm:grid-cols-2">
+                <div><dt className="text-sm text-white/75">{t('bank.bankName')}</dt><dd className="font-semibold">{ORPHAN_BANK.bank}</dd></div>
+                <div><dt className="text-sm text-white/75">{t('bank.holder')}</dt><dd lang="tr" className="font-semibold">{ORPHAN_BANK.holder}</dd></div>
+              </dl>
+              <div className="mt-4 flex flex-wrap items-center gap-3 bg-white p-3 text-ink">
+                <span className="text-sm text-ink-soft">{t('bank.iban')}</span>
+                <code dir="ltr" className="font-mono text-base font-semibold text-pine-900 md:text-xl">{ORPHAN_BANK.iban}</code>
+                <button type="button" onClick={copyIban} className="btn btn-outline !py-2 text-sm">{copied ? <Check className="h-4 w-4" aria-hidden="true" /> : <Copy className="h-4 w-4" aria-hidden="true" />}{copied ? t('common.copied') : t('common.copy')}</button>
+              </div>
+              <p className="mt-3 text-sm text-white/85">{t(`${p}.note`)}</p>
+            </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={wa} target="_blank" rel="noopener noreferrer" className="btn btn-red">{t(`${p}.cta`)}</a>
               <Link to={lp('/bank-accounts')} className="btn btn-outline">{t(`${p}.bank`)}</Link>

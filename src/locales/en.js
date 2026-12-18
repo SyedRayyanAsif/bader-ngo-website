@@ -287,6 +287,7 @@ export default {
       name: 'Orphan Sponsorship', short: 'Sponsor an orphan', tagline: 'Standing by an orphan means carrying a future on your shoulder',
       intro: ['Orphan sponsorship means regularly supporting an orphan’s needs. An orphan is a trust; one act of support is a future.', 'Every child deserves to grow up with love, to receive an education, to live in safety and to have a good future. Through our 2027 Orphan Sponsorship Programme, BADER continues to stand by orphaned children, contribute to their basic needs and be a hope for their future.'],
       program: {
+        photoAlts: ['A BADER volunteer with orphaned children', 'Orphaned children with their aid parcels'],
         eyebrow: '2027 Orphan Sponsorship Programme', title: 'Becoming a child’s sponsor', lead: 'This programme is not only financial aid. It builds trust, love, solidarity and a bond of brotherhood in a child’s life.',
         stats: [{ value: '50', label: 'We started in 2019 with 50 children' }, { value: '1,000', label: 'Our 2027 goal: to reach 1,000 orphaned children' }],
         aimsTitle: 'Our aims', aims: ['Contribute to basic needs', 'Support food, clothing and education', 'Build a solidarity based on trust'],
