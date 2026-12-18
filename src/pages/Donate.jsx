@@ -20,6 +20,7 @@ import Gallery from '../components/Gallery';
 import { CategoryTile } from '../components/Cards';
 import CatIcon from '../components/CatIcon';
 import NotFound from './NotFound';
+import { VolunteerForm } from './Volunteer';
 
 export function DonateIndex() {
   const { t } = useTranslation();
@@ -88,8 +89,16 @@ export default function CategoryPage() {
         </div>
       </section>
     ),
+    volunteer: () => (
+      <section key="volunteer" className="py-16">
+        <div className="container-x mx-auto max-w-4xl">
+          <SectionHeading title={t('volunteer.orphanTitle')} text={t('volunteer.orphanText')} />
+          <VolunteerForm />
+        </div>
+      </section>
+    ),
     program: () => {
-      const p = `${k}.program`;
+      const p = 'cats.sponsor.program';
       const wa = `https://wa.me/905399441387?text=${encodeURIComponent(t('common.whatsappSponsor'))}`;
       return (
         <section key="program" className="bg-white py-16">

@@ -14,9 +14,8 @@ const AREA_KEYS = ['events', 'social', 'translation', 'field', 'tutoring', 'admi
 const input = 'w-full rounded-lg border border-sand-200 bg-white px-4 py-3 focus:border-pine-600 focus:outline-none focus:ring-2 focus:ring-pine-600/30';
 const empty = { name: '', email: '', phone: '', city: '', university: '', department: '', year: '', areas: [], availability: '', motivation: '', consent: false };
 
-export function Volunteer() {
+export function VolunteerForm({ className = '' }) {
   const { t } = useTranslation();
-  usePageTitle(t('volunteer.title'), t('volunteer.lead'));
   const [f, setF] = useState(empty);
   const [err, setErr] = useState({});
   const [sent, setSent] = useState(false);
@@ -54,6 +53,54 @@ export function Volunteer() {
   );
 
   return (
+    <form onSubmit={submit} noValidate className={`rounded-2xl border border-sand-200 bg-white p-6 md:p-8 ${className}`}>
+      <h2 className="text-2xl font-semibold text-pine-900">{t('volunteer.formTitle')}</h2>
+      <p className="mb-5 mt-1 text-sm text-ink-soft">{t('volunteer.required')}</p>
+      {sent && <p role="status" className="mb-5 flex gap-2 rounded-lg bg-pine-50 p-4 text-pine-900"><CheckCircle2 className="h-5 w-5 shrink-0 text-pine-700" aria-hidden="true" /><span>{t('volunteer.sent')} <a className="font-semibold underline" href={`mailto:${TO}`}>{TO}</a> {t('volunteer.sentEnd')}</span></p>}
+      <div className="space-y-5">
+        <div className="grid gap-5 sm:grid-cols-2">
+          {field('name', t('volunteer.name'), { req: true, ac: 'name' })}
+          {field('email', t('volunteer.email'), { req: true, type: 'email', ac: 'email' })}
+          {field('phone', t('volunteer.phone'), { req: true, type: 'tel', ac: 'tel' })}
+          {field('city', t('volunteer.city'), { ac: 'address-level2' })}
+          {field('university', t('volunteer.university'), { req: true })}
+          {field('department', t('volunteer.department'))}
+        </div>
+        <div>
+          <label htmlFor="v-year" className="mb-1.5 block text-sm font-semibold">{t('volunteer.year')} *</label>
+          <select id="v-year" className={input} value={f.year} onChange={set('year')} aria-invalid={!!err.year} aria-describedby={err.year ? 'v-year-err' : undefined}>
+            <option value="">{t('volunteer.choose')}</option>
+            {t('volunteer.years').map((y, i) => <option key={y} value={i}>{y}</option>)}
+          </select>
+          <E id="year" />
+        </div>
+        <fieldset>
+          <legend className="mb-2 text-sm font-semibold">{t('volunteer.areasLabel')}</legend>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {AREA_KEYS.map((k) => (
+              <label key={k} className="flex items-center gap-3 border border-sand-200 px-3 py-2.5">
+                <input type="checkbox" checked={f.areas.includes(k)} onChange={() => toggle(k)} className="h-4 w-4 accent-pine-800" />
+                <span className="text-sm">{t(`volunteer.areas.${k}`)}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <div><label htmlFor="v-avail" className="mb-1.5 block text-sm font-semibold">{t('volunteer.availability')}</label><input id="v-avail" className={input} value={f.availability} onChange={set('availability')} /></div>
+        <div><label htmlFor="v-why" className="mb-1.5 block text-sm font-semibold">{t('volunteer.motivation')}</label><textarea id="v-why" rows={5} className={input} value={f.motivation} onChange={set('motivation')} /></div>
+        <div>
+          <label className="flex items-start gap-3 text-sm"><input type="checkbox" checked={f.consent} onChange={(e) => setF({ ...f, consent: e.target.checked })} className="mt-1 h-4 w-4 accent-pine-800" aria-invalid={!!err.consent} aria-describedby={err.consent ? 'v-consent-err' : undefined} />{t('volunteer.consent')} *</label>
+          <E id="consent" />
+        </div>
+        <button type="submit" className="btn btn-red">{t('volunteer.submit')}</button>
+      </div>
+    </form>
+  );
+}
+
+export function Volunteer() {
+  const { t } = useTranslation();
+  usePageTitle(t('volunteer.title'), t('volunteer.lead'));
+  return (
     <>
       <PageHero plain title={t('volunteer.title')} lead={t('volunteer.lead')} crumbs={[{ label: t('nav.volunteer') }]} />
       <section className="pt-10">
@@ -74,47 +121,7 @@ export function Volunteer() {
               {AREA_KEYS.map((k) => <li key={k} className="flex gap-3"><Check className="mt-1 h-5 w-5 shrink-0 text-pine-700" aria-hidden="true" />{t(`volunteer.areas.${k}`)}</li>)}
             </ul>
           </div>
-          <form onSubmit={submit} noValidate className="rounded-2xl border border-sand-200 bg-white p-6 md:p-8 lg:col-span-3">
-            <h2 className="text-2xl font-semibold text-pine-900">{t('volunteer.formTitle')}</h2>
-            <p className="mb-5 mt-1 text-sm text-ink-soft">{t('volunteer.required')}</p>
-            {sent && <p role="status" className="mb-5 flex gap-2 rounded-lg bg-pine-50 p-4 text-pine-900"><CheckCircle2 className="h-5 w-5 shrink-0 text-pine-700" aria-hidden="true" /><span>{t('volunteer.sent')} <a className="font-semibold underline" href={`mailto:${TO}`}>{TO}</a> {t('volunteer.sentEnd')}</span></p>}
-            <div className="space-y-5">
-              <div className="grid gap-5 sm:grid-cols-2">
-                {field('name', t('volunteer.name'), { req: true, ac: 'name' })}
-                {field('email', t('volunteer.email'), { req: true, type: 'email', ac: 'email' })}
-                {field('phone', t('volunteer.phone'), { req: true, type: 'tel', ac: 'tel' })}
-                {field('city', t('volunteer.city'), { ac: 'address-level2' })}
-                {field('university', t('volunteer.university'), { req: true })}
-                {field('department', t('volunteer.department'))}
-              </div>
-              <div>
-                <label htmlFor="v-year" className="mb-1.5 block text-sm font-semibold">{t('volunteer.year')} *</label>
-                <select id="v-year" className={input} value={f.year} onChange={set('year')} aria-invalid={!!err.year} aria-describedby={err.year ? 'v-year-err' : undefined}>
-                  <option value="">{t('volunteer.choose')}</option>
-                  {t('volunteer.years').map((y, i) => <option key={y} value={i}>{y}</option>)}
-                </select>
-                <E id="year" />
-              </div>
-              <fieldset>
-                <legend className="mb-2 text-sm font-semibold">{t('volunteer.areasLabel')}</legend>
-                <div className="grid gap-2 sm:grid-cols-2">
-                  {AREA_KEYS.map((k) => (
-                    <label key={k} className="flex items-center gap-3 border border-sand-200 px-3 py-2.5">
-                      <input type="checkbox" checked={f.areas.includes(k)} onChange={() => toggle(k)} className="h-4 w-4 accent-pine-800" />
-                      <span className="text-sm">{t(`volunteer.areas.${k}`)}</span>
-                    </label>
-                  ))}
-                </div>
-              </fieldset>
-              <div><label htmlFor="v-avail" className="mb-1.5 block text-sm font-semibold">{t('volunteer.availability')}</label><input id="v-avail" className={input} value={f.availability} onChange={set('availability')} /></div>
-              <div><label htmlFor="v-why" className="mb-1.5 block text-sm font-semibold">{t('volunteer.motivation')}</label><textarea id="v-why" rows={5} className={input} value={f.motivation} onChange={set('motivation')} /></div>
-              <div>
-                <label className="flex items-start gap-3 text-sm"><input type="checkbox" checked={f.consent} onChange={(e) => setF({ ...f, consent: e.target.checked })} className="mt-1 h-4 w-4 accent-pine-800" aria-invalid={!!err.consent} aria-describedby={err.consent ? 'v-consent-err' : undefined} />{t('volunteer.consent')} *</label>
-                <E id="consent" />
-              </div>
-              <button type="submit" className="btn btn-red">{t('volunteer.submit')}</button>
-            </div>
-          </form>
+          <VolunteerForm className="lg:col-span-3" />
         </div>
       </section>
     </>

@@ -194,6 +194,7 @@ export default {
     ],
   },
   volunteer: {
+    orphanTitle: 'Yetimler için gönüllü olun', orphanText: 'Yetim çocuklara destek olmak için gönüllü başvuru formunu doldurun. Ekibimiz sizinle iletişime geçecektir.',
     photoAlts: ['Üniversite öğrencileri ve BADER gönüllüleri bir araya geldi', 'Kardeşlik buluşmasında sahnede toplu fotoğraf', 'Gönüllüler ve öğrenciler etkinlikte bir arada'],
     title: 'BADER ile gönüllü olun', lead: 'Türkiye\'nin farklı üniversitelerindeki öğrenciler gönüllü çalışmalarımıza katılabilir.',
     introTitle: 'Zamanınızı verin, bir hayata dokunun',

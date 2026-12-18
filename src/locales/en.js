@@ -194,6 +194,7 @@ export default {
     ],
   },
   volunteer: {
+    orphanTitle: 'Volunteer for orphaned children', orphanText: 'Fill in the volunteer form to help orphaned children. Our team will contact you.',
     photoAlts: ['University students and BADER volunteers meeting together', 'Group photo on stage at a brotherhood meeting', 'Volunteers and students together at an event'],
     title: 'Volunteer with BADER', lead: 'University students across Türkiye are welcome to join our voluntary work.',
     introTitle: 'Give your time, change a life',
