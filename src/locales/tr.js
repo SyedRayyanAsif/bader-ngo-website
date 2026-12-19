@@ -31,6 +31,7 @@ export default {
     heroSecondary: 'Projelerimiz',
     heroAlt: 'BADER gönüllüsü, yetim çocuklara kıyafet ve gıda yardımı dağıtıyor',
     heroSlides: [
+      { kicker: 'Yetim Hamiliği', title: 'BADER gönüllüsü, yetim çocuklara kıyafet ve gıda yardımı dağıtıyor', scene: 'children', cat: 'sponsor' },
       { kicker: 'Ramazan Yemekleri', title: 'Ramazan yemeklerini hazırlayan BADER gönüllüsü', scene: 'children', cat: 'ramadan' },
       { kicker: 'Su Dağıtımı', title: 'Gazze\'de tanker ile su dağıtımı, 2026', scene: 'sponsor', cat: 'water' },
     ],

@@ -31,6 +31,7 @@ export default {
     heroSecondary: 'Our Projects',
     heroAlt: 'A BADER volunteer handing out clothes and food aid to orphaned children',
     heroSlides: [
+      { kicker: 'Orphan Sponsorship', title: 'A BADER volunteer handing out clothes and food aid to orphaned children', scene: 'children', cat: 'sponsor' },
       { kicker: 'Ramadan Meals', title: 'A BADER volunteer preparing Ramadan meals', scene: 'children', cat: 'ramadan' },
       { kicker: 'Water Distribution', title: 'Water tanker distribution in Gaza, 2026', scene: 'sponsor', cat: 'water' },
     ],
