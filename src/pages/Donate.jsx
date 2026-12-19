@@ -100,6 +100,19 @@ export default function CategoryPage() {
         </div>
       </section>
     ),
+    poster: () => {
+      const ph = IMG[{ water: 'posterWater', food: 'posterFood', qurban: 'posterQurban' }[cat.key]];
+      if (!ph) return null;
+      return (
+        <section key="poster" className="border-y border-sand-200 bg-white py-12">
+          <div className="container-x">
+            <a href={photoUrl(ph)} target="_blank" rel="noreferrer" className={`mx-auto block ${ph.w > ph.h ? 'max-w-3xl' : 'max-w-md'}`}>
+              <img src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t(`posters.${cat.key}`)} loading="lazy" decoding="async" className="h-auto w-full border border-sand-200" />
+            </a>
+          </div>
+        </section>
+      );
+    },
     sponsorForm: () => (
       <section key="sponsorForm" id="sponsor-form" className="scroll-mt-24 bg-white py-16">
         <div className="container-x mx-auto max-w-3xl">

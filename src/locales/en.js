@@ -198,6 +198,11 @@ export default {
       { q: 'What are your working hours?', a: 'Monday to Saturday, 09:00 to 16:00.' },
     ],
   },
+  posters: {
+    water: 'BADER water charity poster: Water is the source of life. Hand pump well 350 USD, large tap 900 USD, ablution fountain 1,000 USD (Asia price).',
+    food: 'BADER Orphan Meal poster: the cost of one orphan child’s meal is 120 TL.',
+    qurban: 'BADER Qurban Organisation poster: the cost of one qurban is 7,000 TL.',
+  },
   sponsorForm: {
     required: 'Fields marked * are required',
     type: 'Sponsorship Type', types: ['Individual', 'Corporate'],

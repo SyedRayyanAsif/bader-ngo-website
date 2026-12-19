@@ -198,6 +198,11 @@ export default {
       { q: 'Çalışma saatleriniz nedir?', a: 'Pazartesi – Cumartesi, 09:00 – 16:00.' },
     ],
   },
+  posters: {
+    water: 'BADER su hayratı afişi: Su hayatın kaynağıdır. Tulumba kuyusu 350 $, büyük çeşme 900 $, şadırvan 1.000 $ (Asya bedeli).',
+    food: 'BADER Yetim Sofrası afişi: 1 yetim çocuğun yemek bedeli 120 TL.',
+    qurban: 'BADER Kurban Organizasyonu afişi: kurban bedeli 7.000 TL.',
+  },
   sponsorForm: {
     required: '* ile işaretli alanlar zorunludur',
     type: 'Sponsorluk Türü', types: ['Bireysel', 'Kurumsal'],
