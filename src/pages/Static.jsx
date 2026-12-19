@@ -11,11 +11,13 @@ import Img from '../components/Img';
 export function About() {
   const { t } = useTranslation();
   const lp = useLp();
-  usePageTitle(t('about.title'), t('about.lead'));
+  usePageTitle(t('about.title'), t('about.whoTexts')[0]);
   return (
     <>
       <PageHero plain center title={t('about.title')} scene="hands" seed={1} slot="about-hero" crumbs={[{ label: t('nav.about') }]}>
-        {[t('about.lead'), ...t('about.leadText'), ...t('about.whoTexts')].map((p, i) => <p key={i} className="mt-4 text-lg text-ink-soft">{p}</p>)}
+        <h2 className="mt-2 text-2xl font-semibold text-pine-900">{t('about.whoTitle')}</h2>
+        <p className="mt-1 text-lg font-semibold text-crimson-600">{t('about.lead')}</p>
+        {t('about.whoTexts').map((p, i) => <p key={i} className="mt-4 text-lg text-ink-soft">{p}</p>)}
       </PageHero>
       <section className="bg-white py-16">
         <div className="container-x">

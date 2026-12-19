@@ -69,9 +69,14 @@ export default {
     ctaButton: 'İletişime Geç', ctaBank: 'Hesap Numaraları',
   },
   about: {
-    title: 'Hakkımızda', lead: 'Birlikte Adil Yaşam ve Dayanışma Derneği (BADER), “Müslüman Müslümanın kardeşidir” anlayışını temel alarak insani yardım, dayanışma ve kardeşlik ilkeleri doğrultusunda faaliyet gösteren bir sivil toplum kuruluşudur.', leadText: ['Derneğimiz; ihtiyaç sahibi birey ve ailelere destek olmayı, mazlum ve mağdur topluluklara insani yardım ulaştırmayı, ulusal ve uluslararası düzeyde dayanışma kültürünü güçlendirmeyi amaçlamaktadır.'],
+    title: 'Hakkımızda', lead: 'Kardeşlik, dayanışma ve insan onuru için.',
     whoTitle: 'Biz Kimiz?',
-    whoTexts: ['Aynı zamanda Türkiye’de eğitim gören uluslararası öğrencileri bir araya getirerek aralarında kardeşlik, birlik ve beraberlik bilincini geliştirmeyi; sosyal, kültürel ve insani alanlarda ortak çalışmalar yürütmelerine katkı sağlamayı hedeflemektedir.', 'BADER, insan onurunu esas alan, ayrım gözetmeksizin ihtiyaç sahiplerine ulaşmayı ve daha adil, paylaşımcı ve dayanışmacı bir yaşamın inşasına katkıda bulunmayı temel sorumluluğu olarak görmektedir.'],
+    whoTexts: [
+      'Birlikte Adil Yaşam ve Dayanışma Derneği (BADER), insan onurunu merkeze alan, kardeşlik ve dayanışma değerleriyle hareket eden bir sivil toplum kuruluşudur. “Müslüman Müslümanın kardeşidir” anlayışından ilham alan derneğimiz, 2019 yılında resmen kurulmuş olup insani yardım ve dayanışma alanında faaliyet göstermektedir.',
+      'Başta Arakan ve Bangladeş olmak üzere dünyanın mazlum coğrafyalarında; ihtiyaç sahibi birey ve ailelere kalıcı destek sunmayı, mağdur topluluklara insani yardım ulaştırmayı ve ulusal ve uluslararası düzeyde dayanışma kültürünü güçlendirmeyi amaçlıyoruz.',
+      'Türkiye’de eğitim gören uluslararası öğrencileri ortak bir çatı altında buluşturuyor, aralarında kardeşlik, birlik ve beraberlik bilincini geliştiriyoruz. Sosyal, kültürel ve insani alanlarda yürüttükleri ortak çalışmalara destek oluyoruz.',
+      'Temel sorumluluğumuz; ayrım gözetmeksizin ihtiyaç sahiplerine ulaşmak ve daha adil, paylaşımcı, dayanışmacı bir dünyanın inşasına katkı sunmaktır.',
+    ],
     historyTitle: 'Yolculuğumuz',
     history: [
       { year: 'Ekim 2017', text: 'Gönüllüleri bir araya getirerek çalışmalara başladık.' },
@@ -192,6 +197,20 @@ export default {
       { q: 'Gönüllü olabilir miyim?', a: 'Elbette. İletişim sayfasından bize ulaşabilir veya ofisimizi ziyaret edebilirsiniz.' },
       { q: 'Çalışma saatleriniz nedir?', a: 'Pazartesi – Cumartesi, 09:00 – 16:00.' },
     ],
+  },
+  sponsorForm: {
+    required: '* ile işaretli alanlar zorunludur',
+    type: 'Sponsorluk Türü', types: ['Bireysel', 'Kurumsal'],
+    person: 'Sponsor Kişi', phone: 'Sponsor Telefonu başına sıfır koyunuz', email: 'Sponsorluk Mail Adresi',
+    via: 'Yetim Bilgi Formu Gönderim Şekli', vias: ['E-Mail', 'Whatsapp'],
+    country: 'Ülke', address: 'Adres', count: 'Sponsor Olunan Yetim Adedi',
+    months: 'Sponsorluk Süresi', monthsList: ['12 Ay', '18 Ay', '24 Ay', '30 Ay', '36 Ay'], choose: 'Seçiniz',
+    ending: 'Sponsorluk Süresi Bittiğinde', endings: ['Devam Edilip Edilmeyeceği Sorulsun.', 'Yenilensin', 'Sonlandırılsın'],
+    amount: 'Bir Yetim İçin Aylık Bağış Miktarı', plan: 'Ödeme Planı', plans: ['Aylık Olarak', 'Tamamı Tek Seferde'],
+    note: 'Not', submit: 'Gönder',
+    errChoose: 'Lütfen bir seçenek işaretleyin.', errPerson: 'Lütfen adınızı yazın.', errPhone: 'Lütfen geçerli bir telefon numarası yazın.',
+    errEmail: 'Lütfen geçerli bir e-posta adresi yazın.', errCount: 'Lütfen en az 1 yazın.',
+    mailSubject: 'Yetime sponsor ol', sent: 'Teşekkürler. E-posta uygulamanızda formunuz hazır halde açılacaktır. Açılmazsa şu adrese yazın:', sentEnd: 've yukarıdaki bilgileri ekleyin.',
   },
   volunteer: {
     orphanTitle: 'Yetimler için gönüllü olun', orphanText: 'Yetim çocuklara destek olmak için gönüllü başvuru formunu doldurun. Ekibimiz sizinle iletişime geçecektir.',

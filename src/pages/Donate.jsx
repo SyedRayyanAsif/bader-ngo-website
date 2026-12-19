@@ -21,6 +21,7 @@ import { CategoryTile } from '../components/Cards';
 import CatIcon from '../components/CatIcon';
 import NotFound from './NotFound';
 import { VolunteerForm } from './Volunteer';
+import SponsorForm from '../components/SponsorForm';
 
 export function DonateIndex() {
   const { t } = useTranslation();
@@ -96,6 +97,14 @@ export default function CategoryPage() {
         <div className="container-x mx-auto max-w-4xl">
           <SectionHeading title={t('volunteer.orphanTitle')} text={t('volunteer.orphanText')} />
           <VolunteerForm />
+        </div>
+      </section>
+    ),
+    sponsorForm: () => (
+      <section key="sponsorForm" id="sponsor-form" className="scroll-mt-24 bg-white py-16">
+        <div className="container-x mx-auto max-w-3xl">
+          <SectionHeading title={t('nav.sponsorMenu')} center />
+          <SponsorForm />
         </div>
       </section>
     ),

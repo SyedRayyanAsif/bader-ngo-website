@@ -69,9 +69,14 @@ export default {
     ctaButton: 'Get in Touch', ctaBank: 'Bank Accounts',
   },
   about: {
-    title: 'About Us', lead: 'The Birlikte Adil Yaşam ve Dayanışma Derneği (BADER) is a civil society organisation that works on the principles of humanitarian aid, solidarity and brotherhood, based on the understanding that “a Muslim is the brother of a Muslim”.', leadText: ['Our association aims to support individuals and families in need, deliver humanitarian aid to oppressed and aggrieved communities, and strengthen a culture of solidarity at national and international level.'],
+    title: 'About Us', lead: 'For brotherhood, solidarity and human dignity.',
     whoTitle: 'Who Are We?',
-    whoTexts: ['At the same time, it aims to bring together international students who study in Türkiye, to develop a sense of brotherhood, unity and togetherness among them, and to help them carry out joint work in social, cultural and humanitarian fields.', 'BADER sees it as its core responsibility to put human dignity first, to reach people in need without discrimination, and to contribute to building a fairer, more sharing and more supportive way of life.'],
+    whoTexts: [
+      'The Birlikte Adil Yaşam ve Dayanışma Derneği (BADER) is a civil society organisation that puts human dignity at the centre and acts on the values of brotherhood and solidarity. Inspired by the saying “A Muslim is the brother of a Muslim”, our association was formally founded in 2019 and works in the field of humanitarian aid and solidarity.',
+      'Above all in Arakan and Bangladesh, and in the oppressed regions of the world, we aim to give lasting support to people and families in need, to bring humanitarian aid to communities that have suffered, and to strengthen a culture of solidarity at national and international level.',
+      'We bring together international students who study in Türkiye under one roof and build a sense of brotherhood, unity and togetherness among them. We support the joint work they do in social, cultural and humanitarian fields.',
+      'Our main responsibility is to reach people in need without discrimination and to help build a fairer, more sharing and more united world.',
+    ],
     historyTitle: 'Our Journey',
     history: [
       { year: 'October 2017', text: 'We began our work by bringing volunteers together.' },
@@ -192,6 +197,20 @@ export default {
       { q: 'Can I volunteer?', a: 'Of course. You can reach us through the Contact page or visit our office.' },
       { q: 'What are your working hours?', a: 'Monday to Saturday, 09:00 to 16:00.' },
     ],
+  },
+  sponsorForm: {
+    required: 'Fields marked * are required',
+    type: 'Sponsorship Type', types: ['Individual', 'Corporate'],
+    person: 'Sponsor Name', phone: 'Sponsor Phone (put a zero at the start)', email: 'Sponsorship E-mail Address',
+    via: 'How should the orphan information form be sent?', vias: ['E-mail', 'WhatsApp'],
+    country: 'Country', address: 'Address', count: 'Number of Orphans Sponsored',
+    months: 'Sponsorship Period', monthsList: ['12 Months', '18 Months', '24 Months', '30 Months', '36 Months'], choose: 'Choose',
+    ending: 'When the Sponsorship Period Ends', endings: ['Ask whether to continue.', 'Renew', 'End'],
+    amount: 'Monthly Donation Amount per Orphan', plan: 'Payment Plan', plans: ['Monthly', 'All at once'],
+    note: 'Note', submit: 'Send',
+    errChoose: 'Please choose an option.', errPerson: 'Please enter your name.', errPhone: 'Please enter a valid phone number.',
+    errEmail: 'Please enter a valid e-mail address.', errCount: 'Please enter at least 1.',
+    mailSubject: 'Sponsor an orphan', sent: 'Thank you. Your e-mail app will open with your form ready. If it does not, write to', sentEnd: 'and add the details above.',
   },
   volunteer: {
     orphanTitle: 'Volunteer for orphaned children', orphanText: 'Fill in the volunteer form to help orphaned children. Our team will contact you.',
