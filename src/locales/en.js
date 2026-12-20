@@ -35,6 +35,7 @@ export default {
       { kicker: 'Ramadan Meals', title: 'A BADER volunteer preparing Ramadan meals', scene: 'children', cat: 'ramadan' },
       { kicker: 'Water Distribution', title: 'Water tanker distribution in Gaza, 2026', scene: 'sponsor', cat: 'water' },
     ],
+    waterPosterLink: 'Go to the water well donation page',
     slideshow: 'Featured photographs', slidePause: 'Pause slideshow', slidePlay: 'Play slideshow',
     catsEyebrow: 'Donation Categories', catsTitle: 'Which good work would you like to support?',
     catsText: 'Choose the area of help closest to your heart and share in the good.',
@@ -214,8 +215,6 @@ export default {
     ],
   },
   waterPumpPhotos: {
-    title: 'Hand pump wells: children and families with clean water',
-    lead: 'Bangladesh, 2024. Children filling buckets and villagers praying at the opening of a hand pump well.',
     alts: [
       'Children filling a red bucket with water from a hand pump well',
       'Children washing their hands and faces at the well',
@@ -223,9 +222,20 @@ export default {
       'Villagers praying beside the hand pump well',
     ],
   },
+  waterTypes: {
+    sub: 'The reward is immense',
+    title: 'Water is the source of life',
+    lead: 'Access to clean water is limited in the camps of Bangladesh and Arakan. By building a water well, become a source of hope for hundreds of people.',
+    rate: 'Asia Rate',
+    types: [
+      { t: 'Hand pump well', d: 'This well is suitable for use by two or three families. It has an approximate depth of 40–50 meters.', price: '350 USD' },
+      { t: 'Large water fountain', d: 'These fountains are generally established for our orphanages, mosques and madrasas.', price: '900 USD' },
+      { t: 'Ablution fountain', d: 'These facilities are generally established in our mosques, madrasas and communal areas.', price: '1,000 USD' },
+    ],
+    cesmeAlt: 'Water flowing from a large tap on a red wall, with metal water pots around it',
+    quote: 'Kindness is like water: it grows as it flows and becomes more blessed as it is shared.',
+  },
   waterPhotos: {
-    title: 'Ablution fountains: children and worshippers using the water',
-    lead: 'Bangladesh, 2025. Ablution fountains built by BADER donors, used by the mosque and madrasa community.',
     alts: [
       'A finished red ablution fountain in Bangladesh with a green water tank above it',
       'Children washing for prayer at the taps of the fountain',
@@ -330,7 +340,7 @@ export default {
       intro: ['BADER drills water wells in various regions of Bangladesh and in camps where Arakanese refugees live. Most beneficiaries are poor families and refugees in camps who lack clean water.', 'Individuals, families, groups of friends or relatives can fund a water well, ablution fountain or fountain together; or donate any amount under the “Water” heading.'],
       itemsTitle: 'Types of water service', items: [{ t: 'Hand-pump well', d: 'About 40 to 50 metres deep, and usually serves two or three families.' }, { t: 'Large fountain well', d: 'A deeper well, usually drilled in mountainous areas, serving several neighbourhoods.' }, { t: 'Ablution fountain', d: 'Usually installed at orphanages, mosques and madrasas.' }],
       stepsTitle: 'How is a water well built?', steps: [{ t: 'Donation', d: 'Donate on your own or with your loved ones.' }, { t: 'Site selection', d: 'The place with the greatest need is identified.' }, { t: 'Drilling and installation', d: 'The well is drilled and a pump or fountain is installed.' }, { t: 'Opened for use', d: 'The water is made available to families and communities.' }],
-      faq: [{ q: 'How much does a water well cost?', a: 'It varies by type of well. Current amounts will be announced by BADER; the amounts on this page are for demonstration.' }, { q: 'Where are the wells?', a: 'Various regions of Bangladesh and Arakanese refugee camps.' }],
+      faq: [{ q: 'How much does a water well cost?', a: 'Asia rate: hand pump well 350 USD, large water fountain 900 USD, ablution fountain 1,000 USD. The amount options in the donation form are for demonstration.' }, { q: 'Where are the wells?', a: 'Various regions of Bangladesh and Arakanese refugee camps.' }],
     },
     mosque: {
       name: 'Mosque Construction', short: 'A place for prostration', tagline: 'A mosque becomes the heart of a community',

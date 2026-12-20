@@ -45,6 +45,7 @@ export const IMG = {
   waterP2: P('images/water/hand-pump-well-children-washing.jpg', 1280, 960),
   waterP3: P('images/water/hand-pump-well-banner-bangladesh-2024.jpg', 1280, 960),
   waterP4: P('images/water/hand-pump-well-community-prayer.jpg', 1280, 960),
+  waterCesme: P('images/water/large-tap-well-red-wall.jpg', 301, 430),
   posterWater: P('images/posters/water-well-prices-poster.jpg', 1600, 1368),
   posterFood: P('images/posters/orphan-meal-poster.jpg', 820, 940),
   posterQurban: P('images/posters/qurban-organisation-poster.jpg', 820, 940),

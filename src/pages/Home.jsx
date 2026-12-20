@@ -4,7 +4,8 @@ import { ArrowRight, Heart, Quote, Play, Users, Globe, GraduationCap } from 'luc
 import { CATEGORIES, FEATURED, byKey } from '../data/categories';
 import { NEWS } from '../data/news';
 import { useLp, useLang, usePageTitle } from '../lib/lp';
-import Img from '../components/Img';
+import Img, { photoUrl } from '../components/Img';
+import { IMG } from '../data/photos';
 import SectionHeading from '../components/SectionHeading';
 import { CampaignBanner, CategoryTile, NewsCard } from '../components/Cards';
 import Gallery from '../components/Gallery';
@@ -47,6 +48,14 @@ export default function Home() {
             ))}
           </div>
           </div>
+        </div>
+      </section>
+
+      <section className="border-y border-sand-200 bg-white py-16">
+        <div className="container-x">
+          <Link to={lp('/donate/water-well')} className="mx-auto block max-w-4xl" aria-label={t('home.waterPosterLink')}>
+            <img src={photoUrl(IMG.posterWater)} width={IMG.posterWater.w} height={IMG.posterWater.h} alt={t('posters.water')} loading="lazy" decoding="async" className="h-auto w-full border border-sand-200" />
+          </Link>
         </div>
       </section>
 

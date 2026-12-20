@@ -35,6 +35,7 @@ export default {
       { kicker: 'Ramazan Yemekleri', title: 'Ramazan yemeklerini hazırlayan BADER gönüllüsü', scene: 'children', cat: 'ramadan' },
       { kicker: 'Su Dağıtımı', title: 'Gazze\'de tanker ile su dağıtımı, 2026', scene: 'sponsor', cat: 'water' },
     ],
+    waterPosterLink: 'Su kuyusu bağış sayfasına git',
     slideshow: 'Öne çıkan fotoğraflar', slidePause: 'Gösteriyi duraklat', slidePlay: 'Gösteriyi oynat',
     catsEyebrow: 'Bağış Kategorileri', catsTitle: 'Hangi iyiliğe destek olmak istersiniz?',
     catsText: 'Size en yakın gelen yardım alanını seçin, iyiliğe ortak olun.',
@@ -214,8 +215,6 @@ export default {
     ],
   },
   waterPumpPhotos: {
-    title: 'Tulumba kuyuları: çocuklar ve aileler temiz suya kavuştu',
-    lead: 'Bangladeş, 2024. Tulumba kuyusunun açılışında su dolduran çocuklar ve dua eden köylüler.',
     alts: [
       'Çocuklar tulumba kuyusundan kırmızı kovayı suyla dolduruyor',
       'Çocuklar kuyunun başında ellerini ve yüzlerini yıkıyor',
@@ -223,9 +222,20 @@ export default {
       'Köylüler tulumba kuyusunun başında dua ediyor',
     ],
   },
+  waterTypes: {
+    sub: 'Sevabı büyüktür',
+    title: 'Su hayatın kaynağıdır',
+    lead: 'Bangladeş ve Arakan kamplarında temiz suya erişim sınırlıdır. Bir su kuyusu açarak yüzlerce insana umut olun.',
+    rate: 'Asya Bedeli',
+    types: [
+      { t: 'Tulumba kuyu', d: 'Bu kuyumuz iki üç ailemizin kullanımına uygundur. Yaklaşık olarak 40 ile 50 metre derinliğe sahiptir.', price: '350 $' },
+      { t: 'Büyük çeşme', d: 'Bunları da genelde yetimhane, camilerimiz ve medreselerimize açıyoruz.', price: '900 $' },
+      { t: 'Şadırvan', d: 'Bunları da genelde camilerimize, medreselerimize ve toplu kullanım alanlarına açıyoruz.', price: '1.000 $' },
+    ],
+    cesmeAlt: 'Kırmızı duvarlı büyük çeşmeden akan su ve çevresinde metal su kapları',
+    quote: 'İyilik, akan su gibidir; durmadıkça çoğalır, paylaştıkça bereketlenir.',
+  },
   waterPhotos: {
-    title: 'Şadırvanlar: abdest alan çocuklar ve cemaat',
-    lead: 'Bangladeş, 2025. BADER bağışçılarının yaptırdığı şadırvanlar, cami ve medrese cemaatinin kullanımında.',
     alts: [
       'Bangladeş’te tamamlanan kırmızı şadırvan, üstte yeşil su deposu',
       'Çocuklar şadırvanın musluklarında abdest alıyor',
@@ -330,7 +340,7 @@ export default {
       intro: ['BADER, Bangladeş’in çeşitli bölgelerinde ve Arakanlı mültecilerin yaşadığı kamplarda su kuyuları açmaktadır. Yararlananların çoğu, temiz suya erişimi olmayan yoksul aileler ve kamplardaki mültecilerdir.', 'Bireyler, aileler, arkadaş grupları veya akrabalar birlikte bir su kuyusu, şadırvan ya da çeşme yaptırabilir; dilerse “Su” başlığı altında herhangi bir tutarla katkı sağlayabilir.'],
       itemsTitle: 'Su hizmeti türleri', items: [{ t: 'Tulumba kuyusu', d: 'Yaklaşık 40–50 metre derinliğindedir ve genellikle iki üç ailenin ihtiyacını karşılar.' }, { t: 'Büyük çeşme', d: 'Daha derin bir kuyudur; çoğunlukla dağlık bölgelerde açılır ve birkaç mahalleye hizmet verir.' }, { t: 'Şadırvan', d: 'Genellikle yetimhanelere, camilere ve medreselere kurulur.' }],
       stepsTitle: 'Bir su kuyusu nasıl açılır?', steps: [{ t: 'Bağış', d: 'Tek başınıza ya da sevdiklerinizle bağış yapın.' }, { t: 'Yer tespiti', d: 'İhtiyacın en yüksek olduğu yer belirlenir.' }, { t: 'Sondaj ve kurulum', d: 'Kuyu açılır, pompa veya çeşme kurulur.' }, { t: 'Kullanıma açılır', d: 'Su, aileler ve toplulukların hizmetine sunulur.' }],
-      faq: [{ q: 'Su kuyusunun maliyeti nedir?', a: 'Kuyu türüne göre değişir. Güncel tutarlar BADER tarafından duyurulacaktır; sayfadaki tutarlar gösterim amaçlıdır.' }, { q: 'Kuyuların yeri nerede?', a: 'Bangladeş’in çeşitli bölgeleri ve Arakanlı mülteci kampları.' }],
+      faq: [{ q: 'Su kuyusunun maliyeti nedir?', a: 'Asya bedeli: tulumba kuyu 350 $, büyük çeşme 900 $, şadırvan 1.000 $. Bağış formundaki tutar seçenekleri gösterim amaçlıdır.' }, { q: 'Kuyuların yeri nerede?', a: 'Bangladeş’in çeşitli bölgeleri ve Arakanlı mülteci kampları.' }],
     },
     mosque: {
       name: 'Cami Yapımı', short: 'Secdenin değeceği yer', tagline: 'Bir cami, bir topluluğun kalbi olur',

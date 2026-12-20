@@ -243,9 +243,46 @@ export default function CategoryPage() {
         </div>
       </section>
     ),
-    waterPhotos: () => photoSet('waterPhotos', ['waterS1', 'waterS2', 'waterS3', 'waterS4', 'waterS5', 'waterS6']),
-    waterPumpPhotos: () => photoSet('waterPumpPhotos', ['waterP1', 'waterP2', 'waterP3', 'waterP4']),
-    foodPhotos: () => photoSet('foodPhotos', ['foodF1', 'foodF2', 'foodF3', 'foodF4', 'foodF5', 'foodF6', 'foodF7', 'foodF8']),
+    waterTypes: () => {
+      const sets = [['waterP1', 'waterP2', 'waterP3', 'waterP4'], ['waterCesme'], ['waterS1', 'waterS2', 'waterS3', 'waterS4', 'waterS5', 'waterS6']];
+      const alts = [t('waterPumpPhotos.alts'), [t('waterTypes.cesmeAlt')], t('waterPhotos.alts')];
+      const cols = ['grid-cols-2', 'grid-cols-1 max-w-[16rem]', 'grid-cols-2 sm:grid-cols-3'];
+      return (
+        <section key="waterTypes" className="bg-white py-16">
+          <div className="container-x">
+            <SectionHeading eyebrow={t('waterTypes.sub')} title={t('waterTypes.title')} text={t('waterTypes.lead')} />
+            <div className="space-y-14">
+              {t('waterTypes.types').map((ty, n) => (
+                <article key={n} className="grid gap-8 border-t border-sand-200 pt-10 lg:grid-cols-12 lg:gap-12">
+                  <div className="lg:col-span-4">
+                    <p className="font-display text-4xl font-semibold text-pine-800">{n + 1}</p>
+                    <h3 className="mt-2 text-2xl font-semibold text-pine-900">{ty.t}</h3>
+                    <p className="mt-3 text-ink-soft">{ty.d}</p>
+                    <div className="mt-6 inline-block bg-pine-800 px-6 py-4 text-white">
+                      <p className="font-display text-4xl font-semibold">{ty.price}</p>
+                      <p className="text-sm text-white/85">{t('waterTypes.rate')}</p>
+                    </div>
+                  </div>
+                  <ul className={`grid gap-3 lg:col-span-8 ${cols[n]}`}>
+                    {sets[n].map((id, i) => {
+                      const ph = IMG[id];
+                      return (
+                        <li key={id}>
+                          <a href={photoUrl(ph)} target="_blank" rel="noreferrer" className="block overflow-hidden bg-sand-100">
+                            <img src={photoUrl(ph)} width={ph.w} height={ph.h} alt={alts[n][i]} loading="lazy" decoding="async" className={`h-full w-full object-cover ${n === 1 ? '' : 'aspect-[4/3]'}`} />
+                          </a>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </article>
+              ))}
+            </div>
+            <p className="mx-auto mt-14 max-w-3xl border-t border-sand-200 pt-8 text-center font-display text-xl italic text-pine-800">“{t('waterTypes.quote')}”</p>
+          </div>
+        </section>
+      );
+    },
     gallery: () => (
       <section key="gallery" className="py-16">
         <div className="container-x">
