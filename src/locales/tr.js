@@ -199,6 +199,20 @@ export default {
       { q: 'Çalışma saatleriniz nedir?', a: 'Pazartesi – Cumartesi, 09:00 – 16:00.' },
     ],
   },
+  foodPhotos: {
+    title: 'Gıda yardımı dağıtımından kareler',
+    lead: 'Bangladeş ve Arakan kamplarında erzak ve gıda kolisi dağıtımı.',
+    alts: [
+      'BADER yeleği giyen bir gönüllü, Bangladeş yazılı gıda yardım kolisini çadıra taşıyor',
+      'Kamptaki aileler dua ederken önlerinde gıda kolileri ve ayçiçek yağı şişeleri',
+      'İki kişi, “Erzak Dağıtım Bangladeş-Arakan 2026” afişini sıra sıra dizilmiş kolilerin önünde tutuyor',
+      'Mavi binanın önünde sıra sıra dizilmiş gıda yardım kolileri ve üzerlerinde ayçiçek yağı şişeleri',
+      'İki genç, “Erzak Dağıtım Bangladeş-Arakan 2026” afişini kolilerin önünde tutuyor',
+      'Gölgelik altında ayçiçek yağı şişeli beyaz erzak çuvalları',
+      'Yol boyunca çuvalların ve yağ şişelerinin başında dua eden dağıtım alıcıları',
+      'Ramazan için hazırlanmış bakliyat, şeker ve ayçiçek yağı yığınları',
+    ],
+  },
   waterPhotos: {
     title: 'Şadırvanlar: abdest alan çocuklar ve cemaat',
     lead: 'Bangladeş, 2025. BADER bağışçılarının yaptırdığı şadırvanlar, cami ve medrese cemaatinin kullanımında.',

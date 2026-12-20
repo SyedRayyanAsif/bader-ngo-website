@@ -76,6 +76,26 @@ export default function CategoryPage() {
 
   const videoIdx = VIDEOS.findIndex((v) => v.cat === cat.key || (cat.key === 'sponsor' && v.key === 'orphanage'));
   const real = [2, 3, 4].map((n) => `cat-${cat.key}-${n}`).filter((sl) => PHOTOS[sl]);
+  const photoSet = (key, ids) => (
+    <section key={key} className="py-16">
+      <div className="container-x">
+        <SectionHeading title={t(`${key}.title`)} text={t(`${key}.lead`)} />
+        <ul className={`grid grid-cols-2 gap-3 md:gap-4 ${ids.length % 4 === 0 ? 'md:grid-cols-4' : 'md:grid-cols-3'}`}>
+          {ids.map((id, i) => {
+            const ph = IMG[id];
+            return (
+              <li key={id} className={i === 0 && ids.length % 2 === 1 ? 'col-span-2 md:col-span-1' : ''}>
+                <a href={photoUrl(ph)} target="_blank" rel="noreferrer" className="block overflow-hidden bg-sand-100">
+                  <img src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t(`${key}.alts`)[i]} loading="lazy" decoding="async" style={{ objectPosition: ph.pos }} className="aspect-[4/3] h-full w-full object-cover" />
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
+
   const blocks = {
     intro: () => (
       <section key="intro" className="py-16">
@@ -223,25 +243,8 @@ export default function CategoryPage() {
         </div>
       </section>
     ),
-    waterPhotos: () => (
-      <section key="waterPhotos" className="py-16">
-        <div className="container-x">
-          <SectionHeading title={t('waterPhotos.title')} text={t('waterPhotos.lead')} />
-          <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
-            {['waterS1', 'waterS2', 'waterS3', 'waterS4', 'waterS5', 'waterS6'].map((id, i) => {
-              const ph = IMG[id];
-              return (
-                <li key={id} className={i === 0 ? 'col-span-2 md:col-span-1' : ''}>
-                  <a href={photoUrl(ph)} target="_blank" rel="noreferrer" className="block overflow-hidden bg-sand-100">
-                    <img src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t('waterPhotos.alts')[i]} loading="lazy" decoding="async" className="aspect-[4/3] h-full w-full object-cover" />
-                  </a>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </section>
-    ),
+    waterPhotos: () => photoSet('waterPhotos', ['waterS1', 'waterS2', 'waterS3', 'waterS4', 'waterS5', 'waterS6']),
+    foodPhotos: () => photoSet('foodPhotos', ['foodF1', 'foodF2', 'foodF3', 'foodF4', 'foodF5', 'foodF6', 'foodF7', 'foodF8']),
     gallery: () => (
       <section key="gallery" className="py-16">
         <div className="container-x">

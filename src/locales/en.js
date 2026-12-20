@@ -199,6 +199,20 @@ export default {
       { q: 'What are your working hours?', a: 'Monday to Saturday, 09:00 to 16:00.' },
     ],
   },
+  foodPhotos: {
+    title: 'Scenes from food aid distribution',
+    lead: 'Distribution of food parcels and supplies in the camps in Bangladesh and Arakan.',
+    alts: [
+      'A volunteer in a BADER vest carrying a food aid parcel marked Bangladesh into a tent',
+      'Families in the camp praying, with food parcels and bottles of cooking oil in front of them',
+      'Two men holding a “Food Distribution, Bangladesh-Arakan 2026” banner in front of rows of parcels',
+      'Rows of food aid parcels topped with cooking oil bottles in front of a blue building',
+      'Two young men holding a “Food Distribution, Bangladesh-Arakan 2026” banner in front of parcels',
+      'White sacks of supplies with bottles of cooking oil under a shelter',
+      'Recipients praying beside sacks and oil bottles along a camp road',
+      'Piles of pulses, sugar and cooking oil prepared for Ramadan',
+    ],
+  },
   waterPhotos: {
     title: 'Ablution fountains: children and worshippers using the water',
     lead: 'Bangladesh, 2025. Ablution fountains built by BADER donors, used by the mosque and madrasa community.',
