@@ -284,6 +284,7 @@ export default function CategoryPage() {
         </section>
       );
     },
+    emergencyPhotos: () => photoSet('emergencyPhotos', ['emerE1', 'emerE2', 'emerE3', 'emerE4']),
     foodPhotos: () => photoSet('foodPhotos', ['foodF1', 'foodF2', 'foodF3', 'foodF4', 'foodF5', 'foodF6', 'foodF7', 'foodF8']),
     gallery: () => (
       <section key="gallery" className="py-16">

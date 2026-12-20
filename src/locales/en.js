@@ -235,6 +235,16 @@ export default {
     cesmeAlt: 'Water flowing from a large tap on a red wall, with metal water pots around it',
     quote: 'Kindness is like water: it grows as it flows and becomes more blessed as it is shared.',
   },
+  emergencyPhotos: {
+    title: 'Emergency aid operation in Gaza',
+    lead: 'Palestine, 2023. Preparing emergency aid bags and medical supplies.',
+    alts: [
+      'Red emergency aid bags stacked up with Emergency Aid Operation in Gaza labels',
+      'A volunteer in a BADER vest placing medical supplies into the red bags',
+      'Close view of a red emergency aid bag with a BADER label',
+      'Gloves, bandages and other medical supplies on a table, with red emergency aid bags behind',
+    ],
+  },
   waterPhotos: {
     alts: [
       'A finished red ablution fountain in Bangladesh with a green water tank above it',

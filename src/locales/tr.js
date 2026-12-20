@@ -235,6 +235,16 @@ export default {
     cesmeAlt: 'Kırmızı duvarlı büyük çeşmeden akan su ve çevresinde metal su kapları',
     quote: 'İyilik, akan su gibidir; durmadıkça çoğalır, paylaştıkça bereketlenir.',
   },
+  emergencyPhotos: {
+    title: 'Gazze’de acil yardım organizasyonu',
+    lead: 'Filistin, 2023. Acil yardım çantaları ve tıbbi malzemelerin hazırlanması.',
+    alts: [
+      'Gazze’de acil yardım organizasyonu yazılı etiketlerle üst üste dizilmiş kırmızı acil yardım çantaları',
+      'BADER yeleği giyen bir gönüllü, kırmızı çantaların içine tıbbi malzeme yerleştiriyor',
+      'Üzerinde BADER etiketi olan kırmızı acil yardım çantasına yakın çekim',
+      'Masada eldiven, sargı bezi ve diğer tıbbi malzemeler, arkada kırmızı acil yardım çantaları',
+    ],
+  },
   waterPhotos: {
     alts: [
       'Bangladeş’te tamamlanan kırmızı şadırvan, üstte yeşil su deposu',
