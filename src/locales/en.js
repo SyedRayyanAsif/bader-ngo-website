@@ -213,6 +213,16 @@ export default {
       'Piles of pulses, sugar and cooking oil prepared for Ramadan',
     ],
   },
+  waterPumpPhotos: {
+    title: 'Hand pump wells: children and families with clean water',
+    lead: 'Bangladesh, 2024. Children filling buckets and villagers praying at the opening of a hand pump well.',
+    alts: [
+      'Children filling a red bucket with water from a hand pump well',
+      'Children washing their hands and faces at the well',
+      'A young man holding the BADER banner behind a hand pump well',
+      'Villagers praying beside the hand pump well',
+    ],
+  },
   waterPhotos: {
     title: 'Ablution fountains: children and worshippers using the water',
     lead: 'Bangladesh, 2025. Ablution fountains built by BADER donors, used by the mosque and madrasa community.',

@@ -213,6 +213,16 @@ export default {
       'Ramazan için hazırlanmış bakliyat, şeker ve ayçiçek yağı yığınları',
     ],
   },
+  waterPumpPhotos: {
+    title: 'Tulumba kuyuları: çocuklar ve aileler temiz suya kavuştu',
+    lead: 'Bangladeş, 2024. Tulumba kuyusunun açılışında su dolduran çocuklar ve dua eden köylüler.',
+    alts: [
+      'Çocuklar tulumba kuyusundan kırmızı kovayı suyla dolduruyor',
+      'Çocuklar kuyunun başında ellerini ve yüzlerini yıkıyor',
+      'Bir genç, tulumba kuyusunun arkasında BADER afişini tutuyor',
+      'Köylüler tulumba kuyusunun başında dua ediyor',
+    ],
+  },
   waterPhotos: {
     title: 'Şadırvanlar: abdest alan çocuklar ve cemaat',
     lead: 'Bangladeş, 2025. BADER bağışçılarının yaptırdığı şadırvanlar, cami ve medrese cemaatinin kullanımında.',
