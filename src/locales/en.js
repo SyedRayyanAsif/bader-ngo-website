@@ -317,23 +317,17 @@ export default {
       faq: [{ q: 'Where does my general donation go?', a: 'General donations are directed to the aid areas the association considers a priority. Details will be confirmed by BADER.' }, { q: 'Can I stop a monthly donation?', a: 'In a real system, a regular donation can be stopped at any time. This page is a design preview.' }],
     },
     qurban: {
-      name: 'Qurban Meat Distribution', short: 'The blessing of sharing', tagline: 'Let your Qurban reach a family with an empty table',
+      name: 'Qurbani Meat Distribution', short: 'The blessing of sharing', tagline: 'Let your Qurban reach a family with an empty table',
       intro: ['Qurban is an act of worship performed at Eid al-Adha, in which an animal is sacrificed to draw closer to God and its meat is shared with people in need.', 'BADER’s Qurban Aid activity aims to help this act of worship reach people in need. Qurban types and share prices will be announced by BADER.'],
       stepsTitle: 'How does a Qurban donation proceed?', steps: [{ t: 'Intention and donation', d: 'Make your Qurban donation and state your intention.' }, { t: 'Slaughter', d: 'The animals are slaughtered in accordance with religious rules.' }, { t: 'Distribution', d: 'The meat is delivered to families in need.' }],
       itemsTitle: 'Qurban types', items: [{ t: 'Small livestock Qurban', d: 'A sheep or goat sacrificed as a single share on behalf of one person.' }, { t: 'Large livestock share', d: 'A large animal Qurban in which several people can take part.' }, { t: 'Qurban by proxy', d: 'Have your Qurban performed through the association where it is needed.' }],
       faq: [{ q: 'What are the Qurban prices?', a: 'Current share prices will be announced by BADER. The amounts on this page are for demonstration.' }, { q: 'Where is my Qurban slaughtered?', a: 'Slaughter and distribution regions will be published on this page once confirmed by BADER.' }],
     },
     zakat: {
-      name: 'Zakat', short: 'Deliver the due to its rightful owner', tagline: 'Let your Zakat reach the rightful recipient with trust',
-      intro: ['Zakat is a financial act of worship made obligatory for Muslims who own wealth at or above the nisab threshold.', 'Zakat is given to the recipients named in the Quran. This page is a design preview prepared to help you pass on your Zakat easily.'],
-      itemsTitle: 'About Zakat', items: [{ t: 'Nisab', d: 'Zakat applies to wealth beyond your needs that reaches the nisab threshold.' }, { t: 'Recipients', d: 'The poor, the needy and the other categories named in the Quran are the recipients of Zakat.' }, { t: 'Timing', d: 'Zakat is given once a full year has passed over the wealth.' }],
-      faq: [{ q: 'How do I calculate my Zakat?', a: 'We recommend consulting a religious scholar or an authorised institution you trust for the calculation.' }, { q: 'Are Zakat and Sadaqah the same?', a: 'No. Zakat is an obligatory act of worship given to specific recipients; Sadaqah is a voluntary donation.' }],
-    },
-    sadaqah: {
-      name: 'Sadaqah', short: 'Small kindness, great blessing', tagline: 'A small Sadaqah opens a big door',
-      intro: ['Sadaqah is any kindness given voluntarily and without expecting anything in return.', 'Whatever the amount, Sadaqah meets a need and brings hearts closer together.'],
-      itemsTitle: 'Types of Sadaqah', items: [{ t: 'Daily Sadaqah', d: 'Set aside a small amount every day and share in a good deed.' }, { t: 'Ongoing Sadaqah', d: 'Contribute to a good cause that keeps on giving benefit.' }, { t: 'Vow and intention Sadaqah', d: 'Fulfil your intention through Sadaqah.' }],
-      faq: [{ q: 'Is there a minimum amount for Sadaqah?', a: 'No. Every amount is valuable.' }, { q: 'Can I give Sadaqah regularly?', a: 'Yes; you can see the monthly option in the demonstration flow.' }],
+      name: 'Zakat and Sadaqah', short: 'Deliver the due, share in a good deed', tagline: 'Let your Zakat and Sadaqah reach those who deserve them with trust',
+      intro: ['Zakat is a financial act of worship made obligatory for Muslims who own wealth at or above the nisab threshold, and it is given to the recipients named in the Quran.', 'Sadaqah is any kindness given voluntarily and without expecting anything in return. Whatever the amount, it meets a need and brings hearts closer together.'],
+      itemsTitle: 'About Zakat and Sadaqah', items: [{ t: 'Nisab', d: 'Zakat applies to wealth beyond your needs that reaches the nisab threshold.' }, { t: 'Recipients', d: 'The poor, the needy and the other categories named in the Quran are the recipients of Zakat.' }, { t: 'Timing', d: 'Zakat is given once a full year has passed over the wealth.' }, { t: 'Daily Sadaqah', d: 'Set aside a small amount every day and share in a good deed.' }, { t: 'Ongoing Sadaqah', d: 'Contribute to a good cause that keeps on giving benefit.' }, { t: 'Vow and intention Sadaqah', d: 'Fulfil your intention through Sadaqah.' }],
+      faq: [{ q: 'How do I calculate my Zakat?', a: 'We recommend consulting a religious scholar or an authorised institution you trust for the calculation.' }, { q: 'Are Zakat and Sadaqah the same?', a: 'No. Zakat is an obligatory act of worship given to specific recipients; Sadaqah is a voluntary donation.' }, { q: 'Is there a minimum amount for Sadaqah?', a: 'No. Every amount is valuable.' }, { q: 'Can I give Sadaqah regularly?', a: 'Yes; you can see the monthly option in the demonstration flow.' }],
     },
     water: {
       name: 'Water Wells', short: 'Access to clean water', tagline: 'One well can change the life of a neighbourhood',
@@ -378,7 +372,7 @@ export default {
       faq: [{ q: 'How much does one Quran cost?', a: 'The current price will be announced by BADER; the amounts on this page are for demonstration.' }, { q: 'Where are the Qurans sent?', a: 'Regions will be published once confirmed by BADER.' }],
     },
     ramadan: {
-      name: 'Ramadan Assistance', short: 'Blessings for every table', tagline: 'Let the blessing of Ramadan reach every table',
+      name: 'Ramadan Aid', short: 'Blessings for every table', tagline: 'Let the blessing of Ramadan reach every table',
       intro: ['Ramadan is the month in which sharing is felt most. Support such as food parcels and iftar meals brings joy to the table of a fasting family.', 'You can support BADER’s Ramadan activity. Campaign details will be announced by BADER each year.'],
       stepsTitle: 'How does Ramadan aid reach people?', steps: [{ t: 'Donation', d: 'Send your support before Ramadan begins.' }, { t: 'Preparation', d: 'Food and iftar supplies are prepared.' }, { t: 'Distribution', d: 'The aid is delivered to people in need.' }],
       itemsTitle: 'Ramadan campaigns', items: [{ t: 'Food parcel', d: 'A parcel that covers a family’s basic needs for the month.' }, { t: 'Iftar meal', d: 'Fasts broken together and tables shared.' }, { t: 'Fitr and fidya', d: 'Donations for acts of worship specific to Ramadan.' }],
@@ -391,7 +385,7 @@ export default {
       faq: [{ q: 'How much is a food parcel?', a: 'The current amount will be announced by BADER; the amounts on this page are for demonstration.' }, { q: 'Can I give regular food support?', a: 'Yes; you can give regular support through the monthly option.' }],
     },
     emergency: {
-      name: 'Emergency Relief', short: 'In disaster and crisis', tagline: 'In an emergency, fast support',
+      name: 'Emergency Aid', short: 'In disaster and crisis', tagline: 'In an emergency, fast support',
       intro: ['In disasters and crises such as earthquakes, floods and war, news spreads fast and needs grow even faster. Giving material and moral support to people affected by natural disasters is one of BADER’s areas of work.', 'Our news item “Earthquake Food Aid”, dated April 2023, is an example of this.'],
       stepsTitle: 'How does emergency relief reach people?', steps: [{ t: 'Needs assessment', d: 'The needs in the region are identified.' }, { t: 'Collecting donations', d: 'An appeal is made and support is collected.' }, { t: 'Shipment', d: 'Supplies and food are delivered to the region.' }],
       itemsTitle: 'Areas of emergency relief', items: [{ t: 'Food and water', d: 'Basic supplies needed on the first day.' }, { t: 'Shelter', d: 'Tents, blankets and temporary shelter.' }, { t: 'Warm clothing', d: 'Clothing that protects children and families on cold days.' }],
@@ -405,7 +399,7 @@ export default {
       faq: [{ q: 'Who does education support go to?', a: 'Details will be announced by BADER.' }, { q: 'How is it different from orphan sponsorship?', a: 'Education support is for general educational needs; orphan sponsorship is regular support for one orphan.' }],
     },
     health: {
-      name: 'Healthcare Assistance', short: 'Hands that reach toward healing', tagline: 'Access to healthcare is a right',
+      name: 'Medical Aid', short: 'Hands that reach toward healing', tagline: 'Access to healthcare is a right',
       intro: ['For people who cannot reach healthcare, support with medicine, examinations and treatment is vital.', 'This page is a design preview prepared to announce healthcare campaigns if BADER approves them.'],
       itemsTitle: 'Areas of healthcare assistance', items: [{ t: 'Medicine and supplies', d: 'Basic medicine and medical supplies.' }, { t: 'Examination and treatment', d: 'Support that makes it easier to get treatment.' }, { t: 'Preventive health', d: 'Awareness and basic services that prevent illness.' }],
       stepsTitle: 'How does support reach people?', steps: [{ t: 'Donation', d: 'Donate for healthcare assistance.' }, { t: 'Procurement', d: 'Medicine and supplies are procured.' }, { t: 'Delivery', d: 'The support is delivered to people in need.' }],

@@ -3,8 +3,7 @@
 export const CATEGORIES = [
   { key: 'general',   slug: 'general',             icon: 'HeartHandshake', scene: 'hands',    listed: false, amounts: [100, 250, 500, 1000], recurring: true,  blocks: ['intro', 'items', 'wizard', 'steps', 'faq'] },
   { key: 'qurban',    slug: 'qurban',              icon: 'Beef',           scene: 'qurban',   listed: true,  amounts: [500, 1000, 2500, 5000], recurring: false, blocks: ['intro', 'poster', 'steps', 'items', 'wizard', 'faq'] },
-  { key: 'zakat',     slug: 'zakat',               icon: 'Coins',          scene: 'coins',    listed: false, amounts: [250, 500, 1000, 2500], recurring: false, blocks: ['intro', 'items', 'faq', 'wizard'] },
-  { key: 'sadaqah',   slug: 'sadaqah',             icon: 'Sprout',         scene: 'heart',    listed: false, amounts: [50, 100, 250, 500],   recurring: true,  blocks: ['intro', 'wizard', 'items', 'faq'] },
+  { key: 'zakat',     slug: 'zakat',               icon: 'Coins',          scene: 'coins',    listed: false, amounts: [100, 250, 500, 1000], recurring: true , blocks: ['intro', 'items', 'faq', 'wizard'] },
   { key: 'water',     slug: 'water-well',          icon: 'Droplets',       scene: 'water',    listed: true,  amounts: [250, 500, 1000, 5000], recurring: false, blocks: ['intro', 'poster', 'waterTypes', 'wizard', 'steps', 'faq'] },
   { key: 'mosque',    slug: 'mosque',              icon: 'Landmark',       scene: 'mosque',   listed: true,  amounts: [250, 500, 1000, 2500], recurring: false, blocks: ['intro', 'steps', 'gallery', 'wizard', 'items', 'faq'] },
   { key: 'orphan',    slug: 'orphan-support',      icon: 'Baby',           scene: 'children', listed: true,  amounts: [100, 250, 500, 1000], recurring: true,  blocks: ['intro', 'program', 'items', 'volunteer', 'wizard', 'gallery', 'faq'] },

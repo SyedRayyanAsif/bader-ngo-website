@@ -1,4 +1,4 @@
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, Navigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
 import { Check, Copy } from 'lucide-react';
@@ -66,6 +66,7 @@ export default function CategoryPage() {
     try { await navigator.clipboard.writeText(ORPHAN_BANK.iban.replace(/\s/g, '')); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard blocked */ }
   };
   usePageTitle(cat ? t(`cats.${cat.key}.name`) : '', cat ? t(`cats.${cat.key}.intro`)[0] : '');
+  if (slug === 'sadaqah') return <Navigate to={lp('/donate/zakat')} replace />;
   if (!cat) return <NotFound />;
   const k = `cats.${cat.key}`;
   const heroTitle = t(`${k}.name`);
@@ -283,6 +284,7 @@ export default function CategoryPage() {
         </section>
       );
     },
+    foodPhotos: () => photoSet('foodPhotos', ['foodF1', 'foodF2', 'foodF3', 'foodF4', 'foodF5', 'foodF6', 'foodF7', 'foodF8']),
     gallery: () => (
       <section key="gallery" className="py-16">
         <div className="container-x">
@@ -326,7 +328,7 @@ export default function CategoryPage() {
       </PageHero>
       {cat.blocks.map((b, i) => (
         <Fragment key={b}>
-          {blocks[b]()}
+          {blocks[b]?.()}
           {i === (cat.videoLast ? cat.blocks.length - 1 : 0) && videoIdx >= 0 && (
             <section className="border-y border-sand-200 bg-white py-16">
               <div className="container-x grid items-start gap-10 lg:grid-cols-12 lg:gap-14">

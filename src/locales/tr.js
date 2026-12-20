@@ -324,16 +324,10 @@ export default {
       faq: [{ q: 'Kurban fiyatları nedir?', a: 'Güncel hisse bedelleri BADER tarafından açıklanacaktır. Sayfadaki tutarlar gösterim amaçlıdır.' }, { q: 'Kurbanım nerede kesilir?', a: 'Kesim ve dağıtım bölgeleri BADER tarafından onaylandıktan sonra bu sayfada yayımlanacaktır.' }],
     },
     zakat: {
-      name: 'Zekât', short: 'Hakkı sahibine ulaştırın', tagline: 'Zekâtınız hak sahibine güvenle ulaşsın',
-      intro: ['Zekât, nisap miktarı mala sahip olan Müslümanlara farz kılınan, mali bir ibadettir.', 'Zekât, Kur’an’da belirtilen hak sahiplerine verilir. Bu sayfa, zekâtınızı kolayca iletmeniz için hazırlanmış bir tasarım önizlemesidir.'],
-      itemsTitle: 'Zekât hakkında', items: [{ t: 'Nisap', d: 'Zekât, ihtiyaçlarınızdan fazla olan ve nisap miktarına ulaşan mal için gündeme gelir.' }, { t: 'Hak sahipleri', d: 'Fakirler, yoksullar ve Kur’an’da sayılan diğer sınıflar zekâtın hak sahipleridir.' }, { t: 'Zamanlama', d: 'Zekât, malın üzerinden bir yıl geçtikten sonra verilir.' }],
-      faq: [{ q: 'Zekâtımı nasıl hesaplarım?', a: 'Hesaplama için güvendiğiniz bir din görevlisine veya yetkili kuruma danışmanız önerilir.' }, { q: 'Zekât ile sadaka aynı mıdır?', a: 'Hayır. Zekât farz bir ibadettir ve belirli hak sahiplerine verilir; sadaka ise gönüllü bir bağıştır.' }],
-    },
-    sadaqah: {
-      name: 'Sadaka', short: 'Küçük iyilik, büyük bereket', tagline: 'Küçük bir sadaka, büyük bir kapı aralar',
-      intro: ['Sadaka, karşılık beklemeden ve gönüllü olarak verilen her türlü iyiliktir.', 'Tutarı ne olursa olsun, sadaka bir ihtiyacı giderir ve gönülleri birbirine yaklaştırır.'],
-      itemsTitle: 'Sadaka türleri', items: [{ t: 'Günlük sadaka', d: 'Her gün küçük bir tutarı ayırarak hayra ortak olun.' }, { t: 'Cariye sadaka', d: 'Sürekli fayda sağlayan bir hayra katkıda bulunun.' }, { t: 'Adak ve niyet sadakası', d: 'Niyetinizi sadaka ile yerine getirin.' }],
-      faq: [{ q: 'Sadaka için asgari tutar var mı?', a: 'Hayır. Her tutar kıymetlidir.' }, { q: 'Düzenli sadaka verebilir miyim?', a: 'Evet; gösterim akışında aylık seçeneği görebilirsiniz.' }],
+      name: 'Zekât ve Sadaka', short: 'Hakkı sahibine ulaştırın, hayra ortak olun', tagline: 'Zekâtınız ve sadakanız hak sahibine güvenle ulaşsın',
+      intro: ['Zekât, nisap miktarı mala sahip olan Müslümanlara farz kılınan, mali bir ibadettir ve Kur’an’da belirtilen hak sahiplerine verilir.', 'Sadaka ise karşılık beklemeden ve gönüllü olarak verilen her türlü iyiliktir. Tutarı ne olursa olsun, bir ihtiyacı giderir ve gönülleri birbirine yaklaştırır.'],
+      itemsTitle: 'Zekât ve sadaka hakkında', items: [{ t: 'Nisap', d: 'Zekât, ihtiyaçlarınızdan fazla olan ve nisap miktarına ulaşan mal için gündeme gelir.' }, { t: 'Hak sahipleri', d: 'Fakirler, yoksullar ve Kur’an’da sayılan diğer sınıflar zekâtın hak sahipleridir.' }, { t: 'Zamanlama', d: 'Zekât, malın üzerinden bir yıl geçtikten sonra verilir.' }, { t: 'Günlük sadaka', d: 'Her gün küçük bir tutarı ayırarak hayra ortak olun.' }, { t: 'Cariye sadaka', d: 'Sürekli fayda sağlayan bir hayra katkıda bulunun.' }, { t: 'Adak ve niyet sadakası', d: 'Niyetinizi sadaka ile yerine getirin.' }],
+      faq: [{ q: 'Zekâtımı nasıl hesaplarım?', a: 'Hesaplama için güvendiğiniz bir din görevlisine veya yetkili kuruma danışmanız önerilir.' }, { q: 'Zekât ile sadaka aynı mıdır?', a: 'Hayır. Zekât farz bir ibadettir ve belirli hak sahiplerine verilir; sadaka ise gönüllü bir bağıştır.' }, { q: 'Sadaka için asgari tutar var mı?', a: 'Hayır. Her tutar kıymetlidir.' }, { q: 'Düzenli sadaka verebilir miyim?', a: 'Evet; gösterim akışında aylık seçeneği görebilirsiniz.' }],
     },
     water: {
       name: 'Su Kuyusu', short: 'Temiz suya erişim', tagline: 'Bir kuyu, bir mahallenin hayatını değiştirir',
@@ -343,7 +337,7 @@ export default {
       faq: [{ q: 'Su kuyusunun maliyeti nedir?', a: 'Asya bedeli: tulumba kuyu 350 $, büyük çeşme 900 $, şadırvan 1.000 $. Bağış formundaki tutar seçenekleri gösterim amaçlıdır.' }, { q: 'Kuyuların yeri nerede?', a: 'Bangladeş’in çeşitli bölgeleri ve Arakanlı mülteci kampları.' }],
     },
     mosque: {
-      name: 'Cami Yapımı', short: 'Secdenin değeceği yer', tagline: 'Bir cami, bir topluluğun kalbi olur',
+      name: 'Cami Oluşturma', short: 'Secdenin değeceği yer', tagline: 'Bir cami, bir topluluğun kalbi olur',
       intro: ['Cami, yalnızca ibadet edilen bir mekân değil; öğrenmenin, dayanışmanın ve kardeşliğin merkezidir.', 'BADER’in Camii Yapımı faaliyetine destek olarak ibadet edecek bir yer arayan topluluklara kapı açabilirsiniz. Projelerin yeri ve bedelleri BADER tarafından duyurulacaktır.'],
       stepsTitle: 'İnşaat aşamaları', steps: [{ t: 'Arsa ve proje', d: 'Uygun alan belirlenir, plan hazırlanır.' }, { t: 'Temel ve kaba inşaat', d: 'Temel atılır, duvarlar ve çatı yükselir.' }, { t: 'İnce işler', d: 'Kubbe, minare, mihrap ve zemin tamamlanır.' }, { t: 'Açılış', d: 'Cami, cemaate açılır.' }],
       itemsTitle: 'Nasıl katkı sağlayabilirsiniz?', items: [{ t: 'Tuğla bağışı', d: 'Küçük bir tutarla caminin bir parçası olun.' }, { t: 'Bölüm bağışı', d: 'Şadırvan, mihrap ya da halı gibi bir bölümü üstlenin.' }, { t: 'Tam cami', d: 'Aile veya grup olarak bir camiin tamamına ortak olun.' }],

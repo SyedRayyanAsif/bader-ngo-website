@@ -6,7 +6,7 @@ import SectionHeading from '../components/SectionHeading';
 import { ProjectCard } from '../components/Cards';
 
 // Same order as the Projects menu.
-export const PROJECT_KEYS = ['emergency', 'food', 'water', 'health', 'orphan', 'mosque', 'quran', 'ramadan', 'qurban', 'zakat', 'sadaqah'];
+export const PROJECT_KEYS = ['emergency', 'food', 'water', 'health', 'orphan', 'mosque', 'quran', 'ramadan', 'qurban', 'zakat'];
 const OTHER_KEYS = ['general', 'education', 'humanitarian'];
 
 export default function Activities() {

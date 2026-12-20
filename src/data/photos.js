@@ -94,7 +94,7 @@ export const LOGO_FILE = 'logo.png';
 
 // Heroes for the donation categories that had no photograph yet
 Object.assign(PHOTOS, {
-  'cat-general': IMG.iftar24Hall, 'cat-zakat': IMG.iftar24Boys, 'cat-sadaqah': IMG.iftar24Girls, 'cat-humanitarian': IMG.iftar24Group,
+  'cat-general': IMG.iftar24Hall, 'cat-zakat': IMG.iftar24Boys, 'cat-humanitarian': IMG.iftar24Group,
   'cat-emergency': IMG.newsDeprem, 'cat-education': IMG.mosqueHall, 'cat-health': IMG.orphanMan,
 });
 Object.assign(PHOTOS, { 'students-1': IMG.studentsClass, 'students-2': IMG.studentsMobile });
