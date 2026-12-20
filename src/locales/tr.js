@@ -247,6 +247,18 @@ export default {
       'Beyaz takkeli erkek çocuklar, kampta rengârenk katlanmış battaniyeleri tutuyor',
     ],
   },
+  quranPhotos: {
+    title: 'Kur’an-ı Kerim ve rahle dağıtımı',
+    lead: 'Bangladeş, 2026. Yetim çocuklara Kur’an-ı Kerim ve rahle dağıtıldı.',
+    alts: [
+      'Yeşil bir salonda, mavi ve pembe Kur’an-ı Kerim ile ahşap rahle yığınlarının yanında oturan çocuklar',
+      'Kur’an-ı Kerim ve ahşap rahle yığınlarının önünde dağıtım pankartını tutan iki kişi',
+      'Kur’an-ı Kerim ve rahle dağıtımı pankartının önünde Kur’an tutan bir çocuk',
+      'Bir salonda, paketlenmiş Kur’an-ı Kerim ve rahleleri tutan sıralı çocuklar',
+      'Dağıtım pankartının önünde pembe Kur’an tutan, gülümseyen iki çocuk',
+      'Mavi cübbeli bir çocuk, dağıtım pankartının yanında Kur’an tutuyor',
+    ],
+  },
   emergencyPhotos: {
     title: 'Gazze’de acil yardım organizasyonu',
     lead: 'Filistin, 2023. Acil yardım çantaları ve tıbbi malzemelerin hazırlanması.',

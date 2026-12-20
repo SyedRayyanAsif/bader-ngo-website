@@ -247,6 +247,18 @@ export default {
       'Boys in white caps holding folded blankets of many colours in the camp',
     ],
   },
+  quranPhotos: {
+    title: 'Quran and stand distribution',
+    lead: 'Bangladesh, 2026. Quran copies and book stands (rahle) given to orphaned children.',
+    alts: [
+      'Children sitting in a green hall next to tall stacks of blue and pink Quran copies and wooden book stands',
+      'Two men holding a distribution banner behind stacks of Quran copies and wooden book stands',
+      'A boy holding a Quran in front of the Quran and rahle distribution banner',
+      'Rows of children holding wrapped Quran copies and book stands in a hall',
+      'Two smiling boys holding pink Qurans in front of the distribution banner',
+      'A boy in a blue robe holding a Quran next to the distribution banner',
+    ],
+  },
   emergencyPhotos: {
     title: 'Emergency aid operation in Gaza',
     lead: 'Palestine, 2023. Preparing emergency aid bags and medical supplies.',

@@ -285,6 +285,7 @@ export default function CategoryPage() {
       );
     },
     orphanPhotos: () => photoSet('orphanPhotos', ['orphB1', 'orphB2', 'orphB3', 'orphB4', 'orphB5']),
+    quranPhotos: () => photoSet('quranPhotos', ['quranQ1', 'quranQ2', 'quranQ3', 'quranQ4', 'quranQ5', 'quranQ6']),
     emergencyPhotos: () => photoSet('emergencyPhotos', ['emerE1', 'emerE2', 'emerE3', 'emerE4']),
     foodPhotos: () => photoSet('foodPhotos', ['foodF1', 'foodF2', 'foodF3', 'foodF4', 'foodF5', 'foodF6', 'foodF7', 'foodF8']),
     gallery: () => (
