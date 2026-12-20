@@ -223,7 +223,7 @@ export default function Home() {
             <Link to={lp('/videos')} className="mb-10 inline-flex items-center gap-1.5 border-b-2 border-crimson-500 pb-0.5 font-semibold text-pine-900">{t('common.viewAll')}<ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /></Link>
           </div>
           <div className="grid gap-8 md:grid-cols-3">
-            {VIDEOS.map((v, i) => (
+            {VIDEOS.slice(0, 3).map((v, i) => (
               <Link key={v.key} to={lp('/videos')} className="group block" aria-label={t('videos.items')[i].title}>
                 <span className="relative block aspect-video overflow-hidden bg-pine-900">
                   <img src={`${import.meta.env.BASE_URL}${v.poster}`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover transition-opacity duration-300 group-hover:opacity-90" />

@@ -188,6 +188,7 @@ export default {
     { title: 'Bir cami ve cemaati', text: 'Bir caminin, ibadet salonunun ve cemaatin havadan ve içeriden görüntüleri.' },
     { title: 'Yetimhane açılış', text: 'BADER gönüllüleri ve misafirler çocuk ve öğrencilerle buluşuyor, binayı geziyor.' },
     { title: 'BADER Bangladeş’te', text: 'Bangladeş’te bir BADER cami projesi ve şadırvanı.' },
+    { title: 'Yetimlere gıda yardımı', text: 'BADER gönüllüleri, yetim çocuklara gıda kolisi ve yardım malzemesi dağıtıyor.' },
   ] },
   faqPage: {
     title: 'Sıkça Sorulan Sorular', lead: 'Merak ettikleriniz için kısa yanıtlar.',

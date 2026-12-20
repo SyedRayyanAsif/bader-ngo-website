@@ -188,6 +188,7 @@ export default {
     { title: 'A mosque and its community', text: 'Aerial and interior footage of a mosque, its prayer hall and the congregation.' },
     { title: 'Visiting the orphanage', text: 'BADER volunteers and guests meet the children and students and tour the building.' },
     { title: 'BADER in Bangladesh', text: 'A BADER mosque project in Bangladesh, including its ablution fountain (şadırvan).' },
+    { title: 'Food aid for orphans', text: 'BADER volunteers hand out food parcels and aid supplies to orphaned children.' },
   ] },
   faqPage: {
     title: 'Frequently Asked Questions', lead: 'Short answers to what you may be wondering.',

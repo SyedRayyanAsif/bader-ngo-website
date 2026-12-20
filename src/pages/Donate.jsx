@@ -75,7 +75,7 @@ export default function CategoryPage() {
   const others = CATEGORIES.filter((c) => c !== cat).slice(idx % 6, (idx % 6) + 3);
   const extraScene = { water: 'children', mosque: 'children', orphan: 'school', food: 'qurban', humanitarian: 'tents' }[cat.key] || cat.scene;
 
-  const videoIdx = VIDEOS.findIndex((v) => v.cat === cat.key || (cat.key === 'sponsor' && v.key === 'orphanage'));
+  const videoIdxs = VIDEOS.map((v, i) => (v.cat === cat.key || (cat.key === 'sponsor' && v.key === 'orphanage') ? i : -1)).filter((i) => i >= 0);
   const real = [2, 3, 4].map((n) => `cat-${cat.key}-${n}`).filter((sl) => PHOTOS[sl]);
   const photoSet = (key, ids) => (
     <section key={key} className="py-16">
@@ -330,18 +330,18 @@ export default function CategoryPage() {
       {cat.blocks.map((b, i) => (
         <Fragment key={b}>
           {blocks[b]?.()}
-          {i === (cat.videoLast ? cat.blocks.length - 1 : 0) && videoIdx >= 0 && (
-            <section className="border-y border-sand-200 bg-white py-16">
+          {i === (cat.videoLast ? cat.blocks.length - 1 : 0) && videoIdxs.map((vi) => (
+            <section key={VIDEOS[vi].key} className="border-y border-sand-200 bg-white py-16">
               <div className="container-x grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
                 <div className="lg:col-span-5">
                   <p className="eyebrow mb-4">{t('home.videoEyebrow')}</p>
-                  <h2 className="text-3xl font-semibold text-pine-900 md:text-4xl">{t('videos.items')[videoIdx].title}</h2>
-                  <p className="mt-5 text-lg text-ink-soft">{t('videos.items')[videoIdx].text}</p>
+                  <h2 className="text-3xl font-semibold text-pine-900 md:text-4xl">{t('videos.items')[vi].title}</h2>
+                  <p className="mt-5 text-lg text-ink-soft">{t('videos.items')[vi].text}</p>
                 </div>
-                <div className="lg:col-span-7"><VideoPlayer index={videoIdx} showText={false} /></div>
+                <div className="lg:col-span-7"><VideoPlayer index={vi} showText={false} /></div>
               </div>
             </section>
-          )}
+          ))}
         </Fragment>
       ))}
       <section className="bg-white py-16">
