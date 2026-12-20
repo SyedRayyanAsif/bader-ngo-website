@@ -236,6 +236,17 @@ export default {
     cesmeAlt: 'Kırmızı duvarlı büyük çeşmeden akan su ve çevresinde metal su kapları',
     quote: 'İyilik, akan su gibidir; durmadıkça çoğalır, paylaştıkça bereketlenir.',
   },
+  orphanPhotos: {
+    title: 'Çocuklara battaniye dağıtımı',
+    lead: 'Bangladeş-Arakan Kampı, 2024. BADER gönüllüleri çocuklara battaniye dağıtıyor.',
+    alts: [
+      'Kampta daire şeklinde duran, battaniye taşıyan çocuklar; ortada BADER battaniye dağıtımı pankartı',
+      'Yeşil metal bir binanın önünde kırmızı, mavi ve yeşil battaniyeleri tutan kız ve erkek çocuklar',
+      'BADER gönüllüsü, başörtülü gülümseyen bir kıza kırmızı battaniye veriyor',
+      'BADER gönüllüsü, gülümseyen bir kıza lacivert battaniye veriyor; çevrede oturan çocuklar var',
+      'Beyaz takkeli erkek çocuklar, kampta rengârenk katlanmış battaniyeleri tutuyor',
+    ],
+  },
   emergencyPhotos: {
     title: 'Gazze’de acil yardım organizasyonu',
     lead: 'Filistin, 2023. Acil yardım çantaları ve tıbbi malzemelerin hazırlanması.',

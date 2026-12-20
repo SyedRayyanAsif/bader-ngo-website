@@ -236,6 +236,17 @@ export default {
     cesmeAlt: 'Water flowing from a large tap on a red wall, with metal water pots around it',
     quote: 'Kindness is like water: it grows as it flows and becomes more blessed as it is shared.',
   },
+  orphanPhotos: {
+    title: 'Blanket distribution to children',
+    lead: 'Bangladesh-Arakan camp, 2024. BADER volunteers hand out blankets to children.',
+    alts: [
+      'Children standing in a circle in the camp holding blankets, with a BADER blanket distribution banner in the middle',
+      'A row of girls and boys holding red, blue and green blankets in front of a green metal building',
+      'A BADER volunteer giving a red blanket to a smiling girl in a headscarf',
+      'A BADER volunteer giving a navy blue blanket to a smiling girl, with children sitting around',
+      'Boys in white caps holding folded blankets of many colours in the camp',
+    ],
+  },
   emergencyPhotos: {
     title: 'Emergency aid operation in Gaza',
     lead: 'Palestine, 2023. Preparing emergency aid bags and medical supplies.',
