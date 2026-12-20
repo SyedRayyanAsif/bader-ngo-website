@@ -223,6 +223,25 @@ export default function CategoryPage() {
         </div>
       </section>
     ),
+    waterPhotos: () => (
+      <section key="waterPhotos" className="py-16">
+        <div className="container-x">
+          <SectionHeading title={t('waterPhotos.title')} text={t('waterPhotos.lead')} />
+          <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
+            {['waterS1', 'waterS2', 'waterS3', 'waterS4', 'waterS5', 'waterS6'].map((id, i) => {
+              const ph = IMG[id];
+              return (
+                <li key={id} className={i === 0 ? 'col-span-2 md:col-span-1' : ''}>
+                  <a href={photoUrl(ph)} target="_blank" rel="noreferrer" className="block overflow-hidden bg-sand-100">
+                    <img src={photoUrl(ph)} width={ph.w} height={ph.h} alt={t('waterPhotos.alts')[i]} loading="lazy" decoding="async" className="aspect-[4/3] h-full w-full object-cover" />
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </section>
+    ),
     gallery: () => (
       <section key="gallery" className="py-16">
         <div className="container-x">

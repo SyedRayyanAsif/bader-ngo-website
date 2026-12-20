@@ -199,6 +199,18 @@ export default {
       { q: 'What are your working hours?', a: 'Monday to Saturday, 09:00 to 16:00.' },
     ],
   },
+  waterPhotos: {
+    title: 'Ablution fountains: children and worshippers using the water',
+    lead: 'Bangladesh, 2025. Ablution fountains built by BADER donors, used by the mosque and madrasa community.',
+    alts: [
+      'A finished red ablution fountain in Bangladesh with a green water tank above it',
+      'Children washing for prayer at the taps of the fountain',
+      'Children seated on both sides of the fountain with the community around them',
+      'A boy drinking water from his hands at the fountain',
+      'Children and adults around the fountain in front of a mosque',
+      'Two men holding the BADER banner behind the fountain',
+    ],
+  },
   posters: {
     water: 'BADER water charity poster: Water is the source of life. Hand pump well 350 USD, large tap 900 USD, ablution fountain 1,000 USD (Asia price).',
     food: 'BADER Orphan Meal poster: the cost of one orphan child’s meal is 120 TL.',

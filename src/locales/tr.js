@@ -199,6 +199,18 @@ export default {
       { q: 'Çalışma saatleriniz nedir?', a: 'Pazartesi – Cumartesi, 09:00 – 16:00.' },
     ],
   },
+  waterPhotos: {
+    title: 'Şadırvanlar: abdest alan çocuklar ve cemaat',
+    lead: 'Bangladeş, 2025. BADER bağışçılarının yaptırdığı şadırvanlar, cami ve medrese cemaatinin kullanımında.',
+    alts: [
+      'Bangladeş’te tamamlanan kırmızı şadırvan, üstte yeşil su deposu',
+      'Çocuklar şadırvanın musluklarında abdest alıyor',
+      'Şadırvanın iki yanında oturan çocuklar ve çevrede cemaat',
+      'Bir çocuk şadırvandan avuçlarıyla su içiyor',
+      'Camii önündeki şadırvanın çevresinde çocuklar ve büyükler',
+      'İki kişi şadırvanın arkasında BADER afişini tutuyor',
+    ],
+  },
   posters: {
     water: 'BADER su hayratı afişi: Su hayatın kaynağıdır. Tulumba kuyusu 350 $, büyük çeşme 900 $, şadırvan 1.000 $ (Asya bedeli).',
     food: 'BADER Yetim Sofrası afişi: 1 yetim çocuğun yemek bedeli 120 TL.',
